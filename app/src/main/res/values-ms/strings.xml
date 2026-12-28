@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="flat" formatted="false">Rata</string>
+<string name="bass" formatted="false">Bes</string>
+<string name="vocal" formatted="false">Vokal</string>
+<string name="rock" formatted="false">Rock</string>
+<string name="pop" formatted="false">Pop</string>
+<string name="treble" formatted="false">Trebel</string>
+<string name="eq" formatted="false">Penyama</string>
+<string name="eq_first" formatted="false">Mainkan sesuatu dahulu, kemudian buka penyama</string>
+<string name="eq_no" formatted="false">Penyama tidak berfungsi pada telefon ini</string>
+<string name="storage" formatted="false">Storan telefon</string>
+<string name="unknown" formatted="false">Artis tidak diketahui</string>
+<string name="folders" formatted="false">Folder</string>
+<string name="all_videos" formatted="false">Semua video</string>
+<string name="unfinished" formatted="false">Belum habis</string>
+<string name="songs" formatted="false">Lagu</string>
+<string name="albums" formatted="false">Album</string>
+<string name="artists" formatted="false">Artis</string>
+<string name="favs" formatted="false">Kegemaran</string>
+<string name="playlists" formatted="false">Senarai main</string>
+<string name="videos" formatted="false">Video</string>
+<string name="music" formatted="false">Muzik</string>
+<string name="search" formatted="false">Cari</string>
+<string name="sort" formatted="false">Isih</string>
+<string name="more" formatted="false">Lagi</string>
+<string name="allow" formatted="false">Benarkan akses</string>
+<string name="play_pause" formatted="false">Main atau jeda</string>
+<string name="next" formatted="false">Seterusnya</string>
+<string name="prev" formatted="false">Sebelumnya</string>
+<string name="back" formatted="false">Kembali</string>
+<string name="new_list" formatted="false">Senarai main baharu</string>
+<string name="shuffle_all" formatted="false">Rombak semua</string>
+<string name="loading" formatted="false">Memuatkan…</string>
+<string name="no_match" formatted="false">Tiada hasil</string>
+<string name="need_perm" formatted="false">Zappo memerlukan kebenaran untuk menunjukkan video dan muzik pada telefon anda</string>
+<string name="fav_empty" formatted="false">Tambah kegemaran daripada menu di sebelah lagu</string>
+<string name="unfin_empty" formatted="false">Video yang dihentikan separuh jalan muncul di sini</string>
+<string name="no_songs" formatted="false">Tiada lagu pada telefon ini</string>
+<string name="no_videos" formatted="false">Tiada video pada telefon ini</string>
+<string name="about_text" formatted="false">Pemain video dan muzik tanpa iklan. Tidak mengumpul data anda.</string>
+<string name="newest" formatted="false">Terbaharu dahulu</string>
+<string name="name" formatted="false">Nama</string>
+<string name="longest" formatted="false">Terpanjang dahulu</string>
+<string name="largest" formatted="false">Terbesar dahulu</string>
+<string name="open_file" formatted="false">Buka fail</string>
+<string name="open_link" formatted="false">Main pautan</string>
+<string name="play" formatted="false">Main</string>
+<string name="sleep" formatted="false">Pemasa tidur</string>
+<string name="refresh" formatted="false">Muat semula pustaka</string>
+<string name="about" formatted="false">Perihal</string>
+<string name="no_fm" formatted="false">Tiada pengurus fail ditemui</string>
+<string name="open_source" formatted="false">Sumber terbuka</string>
+<string name="language" formatted="false">Bahasa</string>
+<string name="system_lang" formatted="false">Bahasa telefon</string>
+<string name="deleted" formatted="false">Dipadam</string>
+<string name="create" formatted="false">Cipta</string>
+<string name="play_next" formatted="false">Main seterusnya</string>
+<string name="add_queue" formatted="false">Tambah pada giliran</string>
+<string name="fav_add" formatted="false">Tambah pada kegemaran</string>
+<string name="fav_rem" formatted="false">Buang daripada kegemaran</string>
+<string name="add_list" formatted="false">Tambah pada senarai main</string>
+<string name="remove_list" formatted="false">Buang daripada senarai main ini</string>
+<string name="delete_list" formatted="false">Padam senarai main</string>
+<string name="share" formatted="false">Kongsi</string>
+<string name="info" formatted="false">Butiran</string>
+<string name="delete" formatted="false">Padam daripada telefon</string>
+<string name="from_start" formatted="false">Main dari mula</string>
+<string name="audio_only" formatted="false">Main audio sahaja</string>
+<string name="added" formatted="false">Ditambah</string>
+<string name="file" formatted="false">Fail</string>
+<string name="folder" formatted="false">Folder</string>
+<string name="artist" formatted="false">Artis</string>
+<string name="album" formatted="false">Album</string>
+<string name="resolution" formatted="false">Resolusi</string>
+<string name="length" formatted="false">Tempoh</string>
+<string name="size" formatted="false">Saiz</string>
+<string name="date" formatted="false">Tarikh</string>
+<string name="delete_ask" formatted="false">Padam “%s” selama-lamanya?</string>
+<string name="yes_delete" formatted="false">Padam</string>
+<string name="cancel" formatted="false">Batal</string>
+<string name="delete_fail" formatted="false">Tidak dapat memadam</string>
+<string name="cant_play" formatted="false">Fail ini tidak dapat dimainkan</string>
+<string name="cant_open" formatted="false">Fail atau pautan tidak dapat dibuka</string>
+<string name="now_playing" formatted="false">Sedang dimainkan</string>
+<string name="queue" formatted="false">Giliran</string>
+<string name="shuffle" formatted="false">Rombak</string>
+<string name="repeat" formatted="false">Ulang</string>
+<string name="speed" formatted="false">Kelajuan</string>
+<string name="timer" formatted="false">Pemasa</string>
+<string name="subtitles" formatted="false">Sari kata</string>
+<string name="audio_track" formatted="false">Runut audio</string>
+<string name="lock" formatted="false">Kunci</string>
+<string name="unlock" formatted="false">Buka kunci</string>
+<string name="rotate" formatted="false">Putar skrin</string>
+<string name="fit" formatted="false">Muat</string>
+<string name="crop" formatted="false">Pangkas</string>
+<string name="stretch" formatted="false">Regang</string>
+<string name="audio" formatted="false">Audio</string>
+<string name="popup" formatted="false">Pop timbul</string>
+<string name="screenshot" formatted="false">Tangkapan skrin</string>
+<string name="start_over" formatted="false">Mula semula</string>
+<string name="ab_a" formatted="false">Titik mula ditetapkan. Ketik A-B sekali lagi di titik akhir</string>
+<string name="ab_more" formatted="false">Pilih titik selepas mula</string>
+<string name="ab_on" formatted="false">Bahagian ini akan diulang</string>
+<string name="ab_off" formatted="false">Ulangan A-B dimatikan</string>
+<string name="sw" formatted="false">Penyahkod perisian</string>
+<string name="hw" formatted="false">Penyahkod perkakasan</string>
+<string name="bg_audio" formatted="false">Audio akan terus dimainkan di latar belakang</string>
+<string name="no_pip" formatted="false">Tetingkap timbul tidak berfungsi pada telefon ini</string>
+<string name="shot_fail" formatted="false">Tidak dapat mengambil tangkapan skrin</string>
+<string name="shot_ok" formatted="false">Disimpan ke galeri</string>
+<string name="auto_popup" formatted="false">Pop timbul apabila keluar</string>
+<string name="on" formatted="false">Hidup</string>
+<string name="off" formatted="false">Mati</string>
+<string name="none" formatted="false">Tiada</string>
+<string name="external" formatted="false">Fail luaran</string>
+<string name="track" formatted="false">Runut</string>
+<string name="no_audio" formatted="false">Video ini tiada audio</string>
+<string name="open_sub" formatted="false">Buka fail sari kata</string>
+<string name="text_size" formatted="false">Saiz teks</string>
+<string name="text_color" formatted="false">Warna teks</string>
+<string name="sub_time" formatted="false">Masa sari kata</string>
+<string name="white" formatted="false">Putih</string>
+<string name="yellow" formatted="false">Kuning</string>
+<string name="green" formatted="false">Hijau</string>
+<string name="sky" formatted="false">Biru langit</string>
+<string name="earlier" formatted="false">Lebih awal</string>
+<string name="later" formatted="false">Lebih lewat</string>
+<string name="pick_sub" formatted="false">Pilih fail SRT, ASS atau VTT</string>
+<string name="sub_added" formatted="false">Sari kata ditambah</string>
+<string name="mins" formatted="false">%s min</string>
+<string name="settings" formatted="false">Tetapan</string>
+<string name="list" formatted="false">Senarai</string>
+<string name="player" formatted="false">Pemain</string>
+<string name="decoder" formatted="false">Penyahkod</string>
+<string name="general" formatted="false">Umum</string>
+<string name="development" formatted="false">Pembangunan</string>
+<string name="app" formatted="false">Aplikasi</string>
+<string name="theme" formatted="false">Tema</string>
+<string name="adaptive" formatted="false">Adaptif</string>
+<string name="light" formatted="false">Cerah</string>
+<string name="dark" formatted="false">Gelap</string>
+<string name="classic" formatted="false">Klasik</string>
+<string name="main_color" formatted="false">Warna utama</string>
+<string name="thumbs" formatted="false">Tunjukkan gambar</string>
+<string name="details" formatted="false">Tunjukkan butiran fail</string>
+<string name="resume" formatted="false">Sambung dari tempat berhenti</string>
+<string name="auto_next" formatted="false">Main yang seterusnya secara automatik</string>
+<string name="skip_step" formatted="false">Langkau ketik dua kali</string>
+<string name="hold_speed" formatted="false">Kelajuan semasa ditahan</string>
+<string name="gest_vol" formatted="false">Leret untuk kelantangan</string>
+<string name="gest_bright" formatted="false">Leret untuk kecerahan</string>
+<string name="gest_seek" formatted="false">Leret untuk bergerak dalam video</string>
+<string name="gest_zoom" formatted="false">Cubit untuk zum</string>
+<string name="orientation" formatted="false">Arah skrin</string>
+<string name="auto" formatted="false">Automatik</string>
+<string name="landscape" formatted="false">Mendatar</string>
+<string name="portrait" formatted="false">Menegak</string>
+<string name="customize" formatted="false">Pilih butang</string>
+<string name="preview" formatted="false">Pratonton semasa bergerak</string>
+<string name="boost" formatted="false">Penguat kelantangan</string>
+<string name="effects" formatted="false">Kesan</string>
+<string name="surround" formatted="false">Bunyi keliling</string>
+<string name="skip_silence" formatted="false">Langkau bahagian senyap</string>
+<string name="unplug" formatted="false">Jeda apabila fon kepala dicabut</string>
+<string name="sub_show" formatted="false">Tunjukkan sari kata secara automatik</string>
+<string name="sub_bg" formatted="false">Latar di belakang teks</string>
+<string name="clear_history" formatted="false">Kosongkan sejarah tontonan</string>
+<string name="done" formatted="false">Selesai</string>
+<string name="reset" formatted="false">Tetapkan semula</string>
+<string name="reset_ask" formatted="false">Tetapkan semula semua tetapan? Video dan muzik anda kekal sama</string>
+<string name="stats" formatted="false">Tunjukkan maklumat video pada skrin</string>
+<string name="copy_info" formatted="false">Salin maklumat telefon dan aplikasi</string>
+<string name="copied" formatted="false">Disalin</string>
+<string name="clear_cache" formatted="false">Kosongkan gambar disimpan</string>
+<string name="auto_update" formatted="false">Semak kemas kini secara automatik</string>
+<string name="made_by" formatted="false">Dibuat oleh</string>
+<string name="email" formatted="false">E-mel</string>
+<string name="report" formatted="false">Laporkan masalah</string>
+<string name="license" formatted="false">Lesen</string>
+<string name="version" formatted="false">Versi</string>
+<string name="how_to" formatted="false">Cara guna</string>
+<string name="faq" formatted="false">Soalan lazim</string>
+<string name="check_update" formatted="false">Semak kemas kini</string>
+<string name="checking" formatted="false">Menyemak…</string>
+<string name="latest" formatted="false">Anda mempunyai versi terkini</string>
+<string name="update_ready" formatted="false">Versi %s tersedia</string>
+<string name="update_now" formatted="false">Muat turun dan pasang</string>
+<string name="downloading" formatted="false">Memuat turun…</string>
+<string name="update_fail" formatted="false">Tidak dapat mengemas kini. Semak internet dan cuba lagi</string>
+<string name="install_perm" formatted="false">Benarkan Zappo memasang aplikasi, kemudian ketik kemas kini lagi</string>
+<string name="website" formatted="false">Laman web</string>
+<string name="bin" formatted="false">Tong kitar semula</string>
+<string name="bin_empty" formatted="false">Tong kitar semula kosong</string>
+<string name="select_all" formatted="false">Pilih semua</string>
+<string name="restore" formatted="false">Pulihkan</string>
+<string name="delete_forever" formatted="false">Padam selamanya</string>
+<string name="selected" formatted="false">%s dipilih</string>
+<string name="delete_n_ask" formatted="false">Padam item dipilih selamanya?</string>
+<string name="moved_bin" formatted="false">Dialihkan ke tong kitar semula</string>
+<string name="move_fail" formatted="false">Fail tidak dapat dialihkan</string>
+<string name="restored" formatted="false">Dipulihkan</string>
+<string name="locked" formatted="false">Folder berkunci</string>
+<string name="lock_add" formatted="false">Alih ke folder berkunci</string>
+<string name="lock_empty" formatted="false">Fail yang anda kunci muncul di sini</string>
+<string name="lock_warn" formatted="false">Fail berkunci disimpan dalam Zappo. Jika anda menyahpasang Zappo atau mengosongkan datanya, fail akan hilang. PIN yang dilupakan tidak boleh dipulihkan</string>
+<string name="pin_new" formatted="false">Pilih PIN sekurang-kurangnya 4 digit</string>
+<string name="pin_again" formatted="false">Masukkan PIN sekali lagi</string>
+<string name="pin_enter" formatted="false">Masukkan PIN anda</string>
+<string name="pin_wrong" formatted="false">PIN salah</string>
+<string name="pin_wait" formatted="false">Terlalu banyak cubaan. Tunggu 30 saat</string>
+<string name="pin_change" formatted="false">Tukar PIN</string>
+<string name="moving" formatted="false">Mengalihkan…</string>
+<string name="use_bin" formatted="false">Guna tong kitar semula</string>
+<string name="go_on" formatted="false">Teruskan</string>
+<string name="add" formatted="false">Tambah</string>
+<string name="night" formatted="false">Mod malam</string>
+<string name="mute" formatted="false">Senyap</string>
+<string name="floating" formatted="false">Tetingkap terapung</string>
+<string name="overlay_perm" formatted="false">Benarkan Zappo dipaparkan di atas aplikasi lain, kemudian cuba lagi</string>
+<string name="bookmarks" formatted="false">Penanda</string>
+<string name="bookmark_add" formatted="false">Tambah penanda di sini</string>
+<string name="lyrics" formatted="false">Lirik</string>
+<string name="lyrics_none" formatted="false">Lagu ini tiada lirik. Anda boleh membuka fail LRC sendiri</string>
+<string name="lyrics_open" formatted="false">Buka fail LRC</string>
+<string name="close" formatted="false">Tutup</string>
+<string name="tools" formatted="false">Alat</string>
+<string name="network" formatted="false">Rangkaian tempatan</string>
+<string name="add_server" formatted="false">Tambah pelayan</string>
+<string name="scan" formatted="false">Cari pelayan</string>
+<string name="scanning" formatted="false">Mencari dalam rangkaian anda…</string>
+<string name="scan_none" formatted="false">Tiada pelayan ditemui</string>
+<string name="address" formatted="false">Alamat pelayan</string>
+<string name="port" formatted="false">Port</string>
+<string name="user" formatted="false">Nama pengguna</string>
+<string name="password" formatted="false">Kata laluan</string>
+<string name="anonymous" formatted="false">Log masuk tanpa akaun</string>
+<string name="server_name" formatted="false">Nama</string>
+<string name="path" formatted="false">Laluan</string>
+<string name="mode" formatted="false">Mod</string>
+<string name="active" formatted="false">Aktif</string>
+<string name="passive" formatted="false">Pasif</string>
+<string name="encoding" formatted="false">Pengekodan</string>
+<string name="security" formatted="false">Mod keselamatan</string>
+<string name="explicit" formatted="false">Eksplisit</string>
+<string name="implicit" formatted="false">Implisit</string>
+<string name="key_login" formatted="false">Log masuk dengan kunci</string>
+<string name="key_pick" formatted="false">Pilih fail kunci</string>
+<string name="connect" formatted="false">Sambung</string>
+<string name="connecting" formatted="false">Menyambung…</string>
+<string name="net_fail" formatted="false">Tidak dapat menyambung. Semak alamat dan Wi-Fi</string>
+<string name="login_fail" formatted="false">Nama pengguna atau kata laluan salah</string>
+<string name="id_changed" formatted="false">Identiti pelayan ini telah berubah. Sambung hanya jika anda tahu sebabnya</string>
+<string name="trust" formatted="false">Percayai identiti baharu</string>
+<string name="edit" formatted="false">Edit</string>
+<string name="remove" formatted="false">Buang</string>
+<string name="empty_folder" formatted="false">Tiada video atau muzik di sini</string>
+<string name="no_servers" formatted="false">Tambah pelayan untuk main dari komputer atau NAS</string>
+<string name="h1" formatted="false">Ketik Video atau Muzik di atas untuk memilih bahagian.</string>
+<string name="h2" formatted="false">Dalam video, leret ke atas atau bawah di kanan untuk kelantangan dan di kiri untuk kecerahan.</string>
+<string name="h3" formatted="false">Leret ke sisi untuk bergerak dalam video. Ketik dua kali di sisi untuk melangkau.</string>
+<string name="h4" formatted="false">Cubit dengan dua jari untuk membesarkan atau mengecilkan gambar.</string>
+<string name="h5" formatted="false">Ketik tiga titik di sebelah fail untuk berkongsi, memadam, mengunci atau menambah pada senarai main.</string>
+<string name="h6" formatted="false">Menu di atas ada tetapan, tong kitar semula, folder berkunci dan rangkaian tempatan.</string>
+<string name="q1" formatted="false">Mengapa video saya tiada dalam senarai?</string>
+<string name="a1" formatted="false">Pastikan Zappo boleh mengakses video dan muzik, kemudian ketik Muat semula pustaka dalam menu.</string>
+<string name="q2" formatted="false">Video tersekat atau tiada gambar. Apa perlu dibuat?</string>
+<string name="a2" formatted="false">Dalam alat pemain, tukar penyahkod antara HW dan SW.</string>
+<string name="q3" formatted="false">Ke mana fail yang dipadam?</string>
+<string name="a3" formatted="false">Ke tong kitar semula. Pada Android 11 dan lebih baharu, telefon memadamnya selepas 30 hari.</string>
+<string name="q4" formatted="false">Bagaimana mendapatkan versi baharu?</string>
+<string name="a4" formatted="false">Ketik Semak kemas kini dalam Tetapan. Telefon meminta anda mengesahkan pemasangan.</string>
+<string name="q5" formatted="false">Adakah Zappo mengumpul data saya?</string>
+<string name="a5" formatted="false">Tidak. Internet hanya digunakan untuk pautan yang anda mainkan, pelayan anda dan kemas kini.</string>
+</resources>

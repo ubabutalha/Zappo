@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="flat" formatted="false">기본</string>
+<string name="bass" formatted="false">저음</string>
+<string name="vocal" formatted="false">보컬</string>
+<string name="rock" formatted="false">록</string>
+<string name="pop" formatted="false">팝</string>
+<string name="treble" formatted="false">고음</string>
+<string name="eq" formatted="false">이퀄라이저</string>
+<string name="eq_first" formatted="false">먼저 재생한 다음 이퀄라이저를 여세요</string>
+<string name="eq_no" formatted="false">이 휴대전화에서는 이퀄라이저를 사용할 수 없습니다</string>
+<string name="storage" formatted="false">휴대전화 저장공간</string>
+<string name="unknown" formatted="false">알 수 없는 아티스트</string>
+<string name="folders" formatted="false">폴더</string>
+<string name="all_videos" formatted="false">모든 동영상</string>
+<string name="unfinished" formatted="false">보던 동영상</string>
+<string name="songs" formatted="false">노래</string>
+<string name="albums" formatted="false">앨범</string>
+<string name="artists" formatted="false">아티스트</string>
+<string name="favs" formatted="false">즐겨찾기</string>
+<string name="playlists" formatted="false">재생목록</string>
+<string name="videos" formatted="false">동영상</string>
+<string name="music" formatted="false">음악</string>
+<string name="search" formatted="false">검색</string>
+<string name="sort" formatted="false">정렬</string>
+<string name="more" formatted="false">더보기</string>
+<string name="allow" formatted="false">액세스 허용</string>
+<string name="play_pause" formatted="false">재생 또는 일시중지</string>
+<string name="next" formatted="false">다음</string>
+<string name="prev" formatted="false">이전</string>
+<string name="back" formatted="false">뒤로</string>
+<string name="new_list" formatted="false">새 재생목록</string>
+<string name="shuffle_all" formatted="false">모두 셔플</string>
+<string name="loading" formatted="false">로드 중…</string>
+<string name="no_match" formatted="false">결과가 없습니다</string>
+<string name="need_perm" formatted="false">휴대전화의 동영상과 음악을 표시하려면 Zappo에 권한이 필요합니다</string>
+<string name="fav_empty" formatted="false">노래 옆 메뉴에서 즐겨찾기에 추가하세요</string>
+<string name="unfin_empty" formatted="false">중간에 멈춘 동영상이 여기에 표시됩니다</string>
+<string name="no_songs" formatted="false">이 휴대전화에 노래가 없습니다</string>
+<string name="no_videos" formatted="false">이 휴대전화에 동영상이 없습니다</string>
+<string name="about_text" formatted="false">광고 없는 동영상 및 음악 플레이어입니다. 데이터를 수집하지 않습니다.</string>
+<string name="newest" formatted="false">최신순</string>
+<string name="name" formatted="false">이름</string>
+<string name="longest" formatted="false">긴 순서</string>
+<string name="largest" formatted="false">큰 순서</string>
+<string name="open_file" formatted="false">파일 열기</string>
+<string name="open_link" formatted="false">링크 재생</string>
+<string name="play" formatted="false">재생</string>
+<string name="sleep" formatted="false">취침 타이머</string>
+<string name="refresh" formatted="false">라이브러리 새로고침</string>
+<string name="about" formatted="false">정보</string>
+<string name="no_fm" formatted="false">파일 관리자를 찾을 수 없습니다</string>
+<string name="open_source" formatted="false">오픈소스</string>
+<string name="language" formatted="false">언어</string>
+<string name="system_lang" formatted="false">휴대전화 언어</string>
+<string name="deleted" formatted="false">삭제됨</string>
+<string name="create" formatted="false">만들기</string>
+<string name="play_next" formatted="false">다음에 재생</string>
+<string name="add_queue" formatted="false">대기열에 추가</string>
+<string name="fav_add" formatted="false">즐겨찾기에 추가</string>
+<string name="fav_rem" formatted="false">즐겨찾기에서 삭제</string>
+<string name="add_list" formatted="false">재생목록에 추가</string>
+<string name="remove_list" formatted="false">이 재생목록에서 삭제</string>
+<string name="delete_list" formatted="false">재생목록 삭제</string>
+<string name="share" formatted="false">공유</string>
+<string name="info" formatted="false">세부정보</string>
+<string name="delete" formatted="false">휴대전화에서 삭제</string>
+<string name="from_start" formatted="false">처음부터 재생</string>
+<string name="audio_only" formatted="false">오디오만 재생</string>
+<string name="added" formatted="false">추가됨</string>
+<string name="file" formatted="false">파일</string>
+<string name="folder" formatted="false">폴더</string>
+<string name="artist" formatted="false">아티스트</string>
+<string name="album" formatted="false">앨범</string>
+<string name="resolution" formatted="false">해상도</string>
+<string name="length" formatted="false">길이</string>
+<string name="size" formatted="false">크기</string>
+<string name="date" formatted="false">날짜</string>
+<string name="delete_ask" formatted="false">“%s”을(를) 영구 삭제할까요?</string>
+<string name="yes_delete" formatted="false">삭제</string>
+<string name="cancel" formatted="false">취소</string>
+<string name="delete_fail" formatted="false">삭제할 수 없습니다</string>
+<string name="cant_play" formatted="false">이 파일을 재생할 수 없습니다</string>
+<string name="cant_open" formatted="false">파일 또는 링크를 열 수 없습니다</string>
+<string name="now_playing" formatted="false">재생 중</string>
+<string name="queue" formatted="false">대기열</string>
+<string name="shuffle" formatted="false">셔플</string>
+<string name="repeat" formatted="false">반복</string>
+<string name="speed" formatted="false">속도</string>
+<string name="timer" formatted="false">타이머</string>
+<string name="subtitles" formatted="false">자막</string>
+<string name="audio_track" formatted="false">오디오 트랙</string>
+<string name="lock" formatted="false">잠금</string>
+<string name="unlock" formatted="false">잠금 해제</string>
+<string name="rotate" formatted="false">회전</string>
+<string name="fit" formatted="false">맞춤</string>
+<string name="crop" formatted="false">자르기</string>
+<string name="stretch" formatted="false">늘리기</string>
+<string name="audio" formatted="false">오디오</string>
+<string name="popup" formatted="false">팝업</string>
+<string name="screenshot" formatted="false">스크린샷</string>
+<string name="start_over" formatted="false">처음부터 보기</string>
+<string name="ab_a" formatted="false">시작 지점을 설정했습니다. 끝 지점에서 A-B를 다시 누르세요</string>
+<string name="ab_more" formatted="false">시작 이후 지점을 선택하세요</string>
+<string name="ab_on" formatted="false">이 구간이 반복됩니다</string>
+<string name="ab_off" formatted="false">A-B 반복 꺼짐</string>
+<string name="sw" formatted="false">소프트웨어 디코더</string>
+<string name="hw" formatted="false">하드웨어 디코더</string>
+<string name="bg_audio" formatted="false">오디오가 백그라운드에서 계속 재생됩니다</string>
+<string name="no_pip" formatted="false">이 휴대전화에서는 팝업 창을 사용할 수 없습니다</string>
+<string name="shot_fail" formatted="false">스크린샷을 찍을 수 없습니다</string>
+<string name="shot_ok" formatted="false">갤러리에 저장됨</string>
+<string name="auto_popup" formatted="false">나갈 때 팝업</string>
+<string name="on" formatted="false">켜짐</string>
+<string name="off" formatted="false">꺼짐</string>
+<string name="none" formatted="false">없음</string>
+<string name="external" formatted="false">외부 파일</string>
+<string name="track" formatted="false">트랙</string>
+<string name="no_audio" formatted="false">이 동영상에는 오디오가 없습니다</string>
+<string name="open_sub" formatted="false">자막 파일 열기</string>
+<string name="text_size" formatted="false">글자 크기</string>
+<string name="text_color" formatted="false">글자 색상</string>
+<string name="sub_time" formatted="false">자막 시간</string>
+<string name="white" formatted="false">흰색</string>
+<string name="yellow" formatted="false">노란색</string>
+<string name="green" formatted="false">초록색</string>
+<string name="sky" formatted="false">하늘색</string>
+<string name="earlier" formatted="false">빠르게</string>
+<string name="later" formatted="false">느리게</string>
+<string name="pick_sub" formatted="false">SRT, ASS 또는 VTT 파일을 선택하세요</string>
+<string name="sub_added" formatted="false">자막이 추가됨</string>
+<string name="mins" formatted="false">%s분</string>
+<string name="settings" formatted="false">설정</string>
+<string name="list" formatted="false">목록</string>
+<string name="player" formatted="false">플레이어</string>
+<string name="decoder" formatted="false">디코더</string>
+<string name="general" formatted="false">일반</string>
+<string name="development" formatted="false">개발</string>
+<string name="app" formatted="false">앱</string>
+<string name="theme" formatted="false">테마</string>
+<string name="adaptive" formatted="false">휴대전화에 맞춤</string>
+<string name="light" formatted="false">밝게</string>
+<string name="dark" formatted="false">어둡게</string>
+<string name="classic" formatted="false">클래식</string>
+<string name="main_color" formatted="false">기본 색상</string>
+<string name="thumbs" formatted="false">사진 표시</string>
+<string name="details" formatted="false">파일 세부정보 표시</string>
+<string name="resume" formatted="false">멈춘 곳부터 이어보기</string>
+<string name="auto_next" formatted="false">다음 항목 자동 재생</string>
+<string name="skip_step" formatted="false">두 번 탭 건너뛰기</string>
+<string name="hold_speed" formatted="false">길게 누를 때 속도</string>
+<string name="gest_vol" formatted="false">밀어서 음량 조절</string>
+<string name="gest_bright" formatted="false">밀어서 밝기 조절</string>
+<string name="gest_seek" formatted="false">밀어서 영상 이동</string>
+<string name="gest_zoom" formatted="false">두 손가락 확대</string>
+<string name="orientation" formatted="false">화면 방향</string>
+<string name="auto" formatted="false">자동</string>
+<string name="landscape" formatted="false">가로</string>
+<string name="portrait" formatted="false">세로</string>
+<string name="customize" formatted="false">버튼 선택</string>
+<string name="preview" formatted="false">이동 중 미리보기</string>
+<string name="boost" formatted="false">음량 증폭</string>
+<string name="effects" formatted="false">효과</string>
+<string name="surround" formatted="false">서라운드</string>
+<string name="skip_silence" formatted="false">무음 건너뛰기</string>
+<string name="unplug" formatted="false">헤드폰을 빼면 일시중지</string>
+<string name="sub_show" formatted="false">자막 자동 표시</string>
+<string name="sub_bg" formatted="false">글자 배경</string>
+<string name="clear_history" formatted="false">시청 기록 지우기</string>
+<string name="done" formatted="false">완료</string>
+<string name="reset" formatted="false">설정 초기화</string>
+<string name="reset_ask" formatted="false">모든 설정을 초기화할까요? 동영상과 음악은 그대로 유지됩니다</string>
+<string name="stats" formatted="false">화면에 동영상 정보 표시</string>
+<string name="copy_info" formatted="false">휴대전화 및 앱 정보 복사</string>
+<string name="copied" formatted="false">복사됨</string>
+<string name="clear_cache" formatted="false">저장된 사진 지우기</string>
+<string name="auto_update" formatted="false">업데이트 자동 확인</string>
+<string name="made_by" formatted="false">만든 사람</string>
+<string name="email" formatted="false">이메일</string>
+<string name="report" formatted="false">문제 신고</string>
+<string name="license" formatted="false">라이선스</string>
+<string name="version" formatted="false">버전</string>
+<string name="how_to" formatted="false">사용 방법</string>
+<string name="faq" formatted="false">자주 묻는 질문</string>
+<string name="check_update" formatted="false">업데이트 확인</string>
+<string name="checking" formatted="false">확인 중…</string>
+<string name="latest" formatted="false">최신 버전입니다</string>
+<string name="update_ready" formatted="false">버전 %s을(를) 사용할 수 있습니다</string>
+<string name="update_now" formatted="false">다운로드 및 설치</string>
+<string name="downloading" formatted="false">다운로드 중…</string>
+<string name="update_fail" formatted="false">업데이트하지 못했습니다. 인터넷을 확인하고 다시 시도하세요</string>
+<string name="install_perm" formatted="false">Zappo의 앱 설치를 허용한 다음 업데이트를 다시 누르세요</string>
+<string name="website" formatted="false">웹사이트</string>
+<string name="bin" formatted="false">휴지통</string>
+<string name="bin_empty" formatted="false">휴지통이 비어 있습니다</string>
+<string name="select_all" formatted="false">모두 선택</string>
+<string name="restore" formatted="false">복원</string>
+<string name="delete_forever" formatted="false">완전히 삭제</string>
+<string name="selected" formatted="false">%s개 선택됨</string>
+<string name="delete_n_ask" formatted="false">선택한 항목을 완전히 삭제할까요?</string>
+<string name="moved_bin" formatted="false">휴지통으로 이동됨</string>
+<string name="move_fail" formatted="false">파일을 옮길 수 없습니다</string>
+<string name="restored" formatted="false">복원됨</string>
+<string name="locked" formatted="false">잠긴 폴더</string>
+<string name="lock_add" formatted="false">잠긴 폴더로 이동</string>
+<string name="lock_empty" formatted="false">잠근 파일이 여기에 표시됩니다</string>
+<string name="lock_warn" formatted="false">잠긴 파일은 Zappo 안에 보관됩니다. Zappo를 제거하거나 데이터를 지우면 사라집니다. 잊은 PIN은 복구할 수 없습니다</string>
+<string name="pin_new" formatted="false">4자리 이상의 PIN을 정하세요</string>
+<string name="pin_again" formatted="false">PIN을 다시 입력하세요</string>
+<string name="pin_enter" formatted="false">PIN을 입력하세요</string>
+<string name="pin_wrong" formatted="false">PIN이 틀렸습니다</string>
+<string name="pin_wait" formatted="false">시도가 너무 많습니다. 30초 기다리세요</string>
+<string name="pin_change" formatted="false">PIN 변경</string>
+<string name="moving" formatted="false">옮기는 중…</string>
+<string name="use_bin" formatted="false">휴지통 사용</string>
+<string name="go_on" formatted="false">계속</string>
+<string name="add" formatted="false">추가</string>
+<string name="night" formatted="false">야간 모드</string>
+<string name="mute" formatted="false">음소거</string>
+<string name="floating" formatted="false">플로팅 창</string>
+<string name="overlay_perm" formatted="false">Zappo가 다른 앱 위에 표시되도록 허용한 다음 다시 시도하세요</string>
+<string name="bookmarks" formatted="false">북마크</string>
+<string name="bookmark_add" formatted="false">여기에 북마크 추가</string>
+<string name="lyrics" formatted="false">가사</string>
+<string name="lyrics_none" formatted="false">이 노래에는 가사가 없습니다. 내 LRC 파일을 열 수 있습니다</string>
+<string name="lyrics_open" formatted="false">LRC 파일 열기</string>
+<string name="close" formatted="false">닫기</string>
+<string name="tools" formatted="false">도구</string>
+<string name="network" formatted="false">로컬 네트워크</string>
+<string name="add_server" formatted="false">서버 추가</string>
+<string name="scan" formatted="false">서버 찾기</string>
+<string name="scanning" formatted="false">네트워크 검색 중…</string>
+<string name="scan_none" formatted="false">서버를 찾을 수 없습니다</string>
+<string name="address" formatted="false">서버 주소</string>
+<string name="port" formatted="false">포트</string>
+<string name="user" formatted="false">사용자 이름</string>
+<string name="password" formatted="false">비밀번호</string>
+<string name="anonymous" formatted="false">계정 없이 로그인</string>
+<string name="server_name" formatted="false">이름</string>
+<string name="path" formatted="false">경로</string>
+<string name="mode" formatted="false">모드</string>
+<string name="active" formatted="false">액티브</string>
+<string name="passive" formatted="false">패시브</string>
+<string name="encoding" formatted="false">인코딩</string>
+<string name="security" formatted="false">보안 모드</string>
+<string name="explicit" formatted="false">명시적</string>
+<string name="implicit" formatted="false">암시적</string>
+<string name="key_login" formatted="false">키로 로그인</string>
+<string name="key_pick" formatted="false">키 파일 선택</string>
+<string name="connect" formatted="false">연결</string>
+<string name="connecting" formatted="false">연결 중…</string>
+<string name="net_fail" formatted="false">연결할 수 없습니다. 주소와 Wi-Fi를 확인하세요</string>
+<string name="login_fail" formatted="false">사용자 이름 또는 비밀번호가 틀렸습니다</string>
+<string name="id_changed" formatted="false">이 서버의 신원이 바뀌었습니다. 이유를 아는 경우에만 연결하세요</string>
+<string name="trust" formatted="false">새 신원 신뢰</string>
+<string name="edit" formatted="false">수정</string>
+<string name="remove" formatted="false">제거</string>
+<string name="empty_folder" formatted="false">여기에는 동영상이나 음악이 없습니다</string>
+<string name="no_servers" formatted="false">컴퓨터나 NAS에서 재생하려면 서버를 추가하세요</string>
+<string name="h1" formatted="false">위쪽의 동영상 또는 음악을 눌러 섹션을 선택하세요.</string>
+<string name="h2" formatted="false">동영상에서 오른쪽을 위아래로 밀면 음량, 왼쪽을 밀면 밝기가 바뀝니다.</string>
+<string name="h3" formatted="false">옆으로 밀면 영상이 앞뒤로 이동합니다. 양옆을 두 번 탭하면 건너뜁니다.</string>
+<string name="h4" formatted="false">두 손가락으로 화면을 키우거나 줄이세요.</string>
+<string name="h5" formatted="false">파일 옆의 점 세 개를 눌러 공유, 삭제, 잠금 또는 재생목록 추가를 하세요.</string>
+<string name="h6" formatted="false">위쪽 메뉴에 설정, 휴지통, 잠긴 폴더, 로컬 네트워크가 있습니다.</string>
+<string name="q1" formatted="false">내 동영상이 목록에 없는 이유는?</string>
+<string name="a1" formatted="false">Zappo가 동영상과 음악에 액세스할 수 있는지 확인한 다음 메뉴에서 라이브러리 새로고침을 누르세요.</string>
+<string name="q2" formatted="false">동영상이 끊기거나 화면이 안 나와요. 어떻게 하나요?</string>
+<string name="a2" formatted="false">플레이어 도구에서 디코더를 HW와 SW 사이에서 바꿔 보세요.</string>
+<string name="q3" formatted="false">삭제한 파일은 어디로 가나요?</string>
+<string name="a3" formatted="false">휴지통으로 갑니다. Android 11 이상에서는 30일 후 휴대전화가 지웁니다.</string>
+<string name="q4" formatted="false">새 버전은 어떻게 받나요?</string>
+<string name="a4" formatted="false">설정에서 업데이트 확인을 누르세요. 휴대전화가 설치 확인을 요청합니다.</string>
+<string name="q5" formatted="false">Zappo가 내 데이터를 수집하나요?</string>
+<string name="a5" formatted="false">아니요. 인터넷은 재생하는 링크, 내 서버, 업데이트 확인에만 사용합니다.</string>
+</resources>

@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="flat" formatted="false">Pantay</string>
+<string name="bass" formatted="false">Bass</string>
+<string name="vocal" formatted="false">Boses</string>
+<string name="rock" formatted="false">Rock</string>
+<string name="pop" formatted="false">Pop</string>
+<string name="treble" formatted="false">Treble</string>
+<string name="eq" formatted="false">Equalizer</string>
+<string name="eq_first" formatted="false">Magpatugtog muna, saka buksan ang equalizer</string>
+<string name="eq_no" formatted="false">Hindi gumagana ang equalizer sa teleponong ito</string>
+<string name="storage" formatted="false">Storage ng telepono</string>
+<string name="unknown" formatted="false">Hindi kilalang artist</string>
+<string name="folders" formatted="false">Mga folder</string>
+<string name="all_videos" formatted="false">Lahat ng video</string>
+<string name="unfinished" formatted="false">Hindi pa tapos</string>
+<string name="songs" formatted="false">Mga kanta</string>
+<string name="albums" formatted="false">Mga album</string>
+<string name="artists" formatted="false">Mga artist</string>
+<string name="favs" formatted="false">Mga paborito</string>
+<string name="playlists" formatted="false">Mga playlist</string>
+<string name="videos" formatted="false">Mga video</string>
+<string name="music" formatted="false">Musika</string>
+<string name="search" formatted="false">Maghanap</string>
+<string name="sort" formatted="false">Ayusin</string>
+<string name="more" formatted="false">Higit pa</string>
+<string name="allow" formatted="false">Payagan ang access</string>
+<string name="play_pause" formatted="false">I-play o i-pause</string>
+<string name="next" formatted="false">Susunod</string>
+<string name="prev" formatted="false">Nakaraan</string>
+<string name="back" formatted="false">Bumalik</string>
+<string name="new_list" formatted="false">Bagong playlist</string>
+<string name="shuffle_all" formatted="false">I-shuffle lahat</string>
+<string name="loading" formatted="false">Naglo-load…</string>
+<string name="no_match" formatted="false">Walang nakita</string>
+<string name="need_perm" formatted="false">Kailangan ng Zappo ng access para ipakita ang mga video at musika sa telepono mo</string>
+<string name="fav_empty" formatted="false">Magdagdag ng paborito mula sa menu sa tabi ng kanta</string>
+<string name="unfin_empty" formatted="false">Lalabas dito ang mga video na inihinto mo sa gitna</string>
+<string name="no_songs" formatted="false">Walang kanta sa teleponong ito</string>
+<string name="no_videos" formatted="false">Walang video sa teleponong ito</string>
+<string name="about_text" formatted="false">Video at music player na walang ad. Hindi nito kinokolekta ang data mo.</string>
+<string name="newest" formatted="false">Pinakabago muna</string>
+<string name="name" formatted="false">Pangalan</string>
+<string name="longest" formatted="false">Pinakamahaba muna</string>
+<string name="largest" formatted="false">Pinakamalaki muna</string>
+<string name="open_file" formatted="false">Magbukas ng file</string>
+<string name="open_link" formatted="false">I-play ang link</string>
+<string name="play" formatted="false">I-play</string>
+<string name="sleep" formatted="false">Sleep timer</string>
+<string name="refresh" formatted="false">I-refresh ang library</string>
+<string name="about" formatted="false">Tungkol sa app</string>
+<string name="no_fm" formatted="false">Walang nakitang file manager</string>
+<string name="open_source" formatted="false">Open source</string>
+<string name="language" formatted="false">Wika</string>
+<string name="system_lang" formatted="false">Wika ng telepono</string>
+<string name="deleted" formatted="false">Na-delete</string>
+<string name="create" formatted="false">Gumawa</string>
+<string name="play_next" formatted="false">I-play ang susunod</string>
+<string name="add_queue" formatted="false">Idagdag sa pila</string>
+<string name="fav_add" formatted="false">Idagdag sa mga paborito</string>
+<string name="fav_rem" formatted="false">Alisin sa mga paborito</string>
+<string name="add_list" formatted="false">Idagdag sa playlist</string>
+<string name="remove_list" formatted="false">Alisin sa playlist na ito</string>
+<string name="delete_list" formatted="false">I-delete ang playlist</string>
+<string name="share" formatted="false">Ibahagi</string>
+<string name="info" formatted="false">Mga detalye</string>
+<string name="delete" formatted="false">I-delete sa telepono</string>
+<string name="from_start" formatted="false">I-play mula sa simula</string>
+<string name="audio_only" formatted="false">Audio lang ang i-play</string>
+<string name="added" formatted="false">Naidagdag</string>
+<string name="file" formatted="false">File</string>
+<string name="folder" formatted="false">Folder</string>
+<string name="artist" formatted="false">Artist</string>
+<string name="album" formatted="false">Album</string>
+<string name="resolution" formatted="false">Resolution</string>
+<string name="length" formatted="false">Haba</string>
+<string name="size" formatted="false">Laki</string>
+<string name="date" formatted="false">Petsa</string>
+<string name="delete_ask" formatted="false">I-delete nang permanente ang “%s”?</string>
+<string name="yes_delete" formatted="false">I-delete</string>
+<string name="cancel" formatted="false">Kanselahin</string>
+<string name="delete_fail" formatted="false">Hindi ma-delete</string>
+<string name="cant_play" formatted="false">Hindi ma-play ang file na ito</string>
+<string name="cant_open" formatted="false">Hindi mabuksan ang file o link</string>
+<string name="now_playing" formatted="false">Pinapatugtog ngayon</string>
+<string name="queue" formatted="false">Pila</string>
+<string name="shuffle" formatted="false">Shuffle</string>
+<string name="repeat" formatted="false">Ulitin</string>
+<string name="speed" formatted="false">Bilis</string>
+<string name="timer" formatted="false">Timer</string>
+<string name="subtitles" formatted="false">Mga subtitle</string>
+<string name="audio_track" formatted="false">Audio track</string>
+<string name="lock" formatted="false">I-lock</string>
+<string name="unlock" formatted="false">I-unlock</string>
+<string name="rotate" formatted="false">I-rotate</string>
+<string name="fit" formatted="false">Sakto</string>
+<string name="crop" formatted="false">I-crop</string>
+<string name="stretch" formatted="false">I-stretch</string>
+<string name="audio" formatted="false">Audio</string>
+<string name="popup" formatted="false">Pop-up</string>
+<string name="screenshot" formatted="false">Screenshot</string>
+<string name="start_over" formatted="false">Magsimula ulit</string>
+<string name="ab_a" formatted="false">Naitakda ang simula. I-tap ulit ang A-B sa dulo</string>
+<string name="ab_more" formatted="false">Pumili ng punto pagkatapos ng simula</string>
+<string name="ab_on" formatted="false">Uulitin ang bahaging ito</string>
+<string name="ab_off" formatted="false">Naka-off ang A-B repeat</string>
+<string name="sw" formatted="false">Software decoder</string>
+<string name="hw" formatted="false">Hardware decoder</string>
+<string name="bg_audio" formatted="false">Patuloy na tutugtog ang audio sa background</string>
+<string name="no_pip" formatted="false">Hindi gumagana ang pop-up window sa teleponong ito</string>
+<string name="shot_fail" formatted="false">Hindi makakuha ng screenshot</string>
+<string name="shot_ok" formatted="false">Na-save sa gallery</string>
+<string name="auto_popup" formatted="false">Pop-up kapag umalis</string>
+<string name="on" formatted="false">Naka-on</string>
+<string name="off" formatted="false">Naka-off</string>
+<string name="none" formatted="false">Wala</string>
+<string name="external" formatted="false">File sa labas</string>
+<string name="track" formatted="false">Track</string>
+<string name="no_audio" formatted="false">Walang audio ang video na ito</string>
+<string name="open_sub" formatted="false">Magbukas ng subtitle file</string>
+<string name="text_size" formatted="false">Laki ng text</string>
+<string name="text_color" formatted="false">Kulay ng text</string>
+<string name="sub_time" formatted="false">Timing ng subtitle</string>
+<string name="white" formatted="false">Puti</string>
+<string name="yellow" formatted="false">Dilaw</string>
+<string name="green" formatted="false">Berde</string>
+<string name="sky" formatted="false">Asul na langit</string>
+<string name="earlier" formatted="false">Mas maaga</string>
+<string name="later" formatted="false">Mas huli</string>
+<string name="pick_sub" formatted="false">Pumili ng SRT, ASS o VTT file</string>
+<string name="sub_added" formatted="false">Naidagdag ang subtitle</string>
+<string name="mins" formatted="false">%s min</string>
+<string name="settings" formatted="false">Mga setting</string>
+<string name="list" formatted="false">Listahan</string>
+<string name="player" formatted="false">Player</string>
+<string name="decoder" formatted="false">Decoder</string>
+<string name="general" formatted="false">Pangkalahatan</string>
+<string name="development" formatted="false">Development</string>
+<string name="app" formatted="false">App</string>
+<string name="theme" formatted="false">Tema</string>
+<string name="adaptive" formatted="false">Adaptive</string>
+<string name="light" formatted="false">Maliwanag</string>
+<string name="dark" formatted="false">Madilim</string>
+<string name="classic" formatted="false">Klasiko</string>
+<string name="main_color" formatted="false">Pangunahing kulay</string>
+<string name="thumbs" formatted="false">Ipakita ang mga larawan</string>
+<string name="details" formatted="false">Ipakita ang detalye ng file</string>
+<string name="resume" formatted="false">Ituloy kung saan huminto</string>
+<string name="auto_next" formatted="false">Awtomatikong i-play ang susunod</string>
+<string name="skip_step" formatted="false">Laktaw sa dobleng tap</string>
+<string name="hold_speed" formatted="false">Bilis habang nakapindot</string>
+<string name="gest_vol" formatted="false">Mag-swipe para sa volume</string>
+<string name="gest_bright" formatted="false">Mag-swipe para sa liwanag</string>
+<string name="gest_seek" formatted="false">Mag-swipe para lumipat sa video</string>
+<string name="gest_zoom" formatted="false">Kurutin para mag-zoom</string>
+<string name="orientation" formatted="false">Direksyon ng screen</string>
+<string name="auto" formatted="false">Awtomatiko</string>
+<string name="landscape" formatted="false">Pahiga</string>
+<string name="portrait" formatted="false">Patayo</string>
+<string name="customize" formatted="false">Pumili ng mga button</string>
+<string name="preview" formatted="false">Preview habang lumilipat</string>
+<string name="boost" formatted="false">Palakasin ang volume</string>
+<string name="effects" formatted="false">Mga effect</string>
+<string name="surround" formatted="false">Surround</string>
+<string name="skip_silence" formatted="false">Laktawan ang tahimik</string>
+<string name="unplug" formatted="false">I-pause kapag tinanggal ang headphones</string>
+<string name="sub_show" formatted="false">Awtomatikong ipakita ang subtitle</string>
+<string name="sub_bg" formatted="false">Background sa likod ng text</string>
+<string name="clear_history" formatted="false">Burahin ang kasaysayan</string>
+<string name="done" formatted="false">Tapos na</string>
+<string name="reset" formatted="false">I-reset ang mga setting</string>
+<string name="reset_ask" formatted="false">I-reset ang lahat ng setting? Hindi magbabago ang mga video at musika mo</string>
+<string name="stats" formatted="false">Ipakita ang impormasyon ng video sa screen</string>
+<string name="copy_info" formatted="false">Kopyahin ang impormasyon ng telepono at app</string>
+<string name="copied" formatted="false">Nakopya</string>
+<string name="clear_cache" formatted="false">Burahin ang mga na-save na larawan</string>
+<string name="auto_update" formatted="false">Awtomatikong tingnan ang update</string>
+<string name="made_by" formatted="false">Ginawa ni</string>
+<string name="email" formatted="false">Email</string>
+<string name="report" formatted="false">Mag-ulat ng problema</string>
+<string name="license" formatted="false">Lisensya</string>
+<string name="version" formatted="false">Bersyon</string>
+<string name="how_to" formatted="false">Paano gamitin</string>
+<string name="faq" formatted="false">Mga karaniwang tanong</string>
+<string name="check_update" formatted="false">Tingnan ang update</string>
+<string name="checking" formatted="false">Tinitingnan…</string>
+<string name="latest" formatted="false">Nasa iyo ang pinakabagong bersyon</string>
+<string name="update_ready" formatted="false">Available ang bersyon %s</string>
+<string name="update_now" formatted="false">I-download at i-install</string>
+<string name="downloading" formatted="false">Dina-download…</string>
+<string name="update_fail" formatted="false">Hindi ma-update. Tingnan ang internet at subukan ulit</string>
+<string name="install_perm" formatted="false">Payagan ang Zappo na mag-install ng app, saka i-tap ulit ang update</string>
+<string name="website" formatted="false">Website</string>
+<string name="bin" formatted="false">Basurahan</string>
+<string name="bin_empty" formatted="false">Walang laman ang basurahan</string>
+<string name="select_all" formatted="false">Piliin lahat</string>
+<string name="restore" formatted="false">Ibalik</string>
+<string name="delete_forever" formatted="false">I-delete nang tuluyan</string>
+<string name="selected" formatted="false">%s ang napili</string>
+<string name="delete_n_ask" formatted="false">I-delete nang tuluyan ang mga napili?</string>
+<string name="moved_bin" formatted="false">Inilipat sa basurahan</string>
+<string name="move_fail" formatted="false">Hindi mailipat ang file</string>
+<string name="restored" formatted="false">Naibalik</string>
+<string name="locked" formatted="false">Naka-lock na folder</string>
+<string name="lock_add" formatted="false">Ilipat sa naka-lock na folder</string>
+<string name="lock_empty" formatted="false">Lalabas dito ang mga file na ni-lock mo</string>
+<string name="lock_warn" formatted="false">Nasa loob ng Zappo ang mga naka-lock na file. Kapag in-uninstall mo ang Zappo o binura ang data nito, mawawala ang mga ito. Hindi na mababawi ang nakalimutang PIN</string>
+<string name="pin_new" formatted="false">Pumili ng PIN na may 4 na numero o higit pa</string>
+<string name="pin_again" formatted="false">Ilagay ulit ang PIN</string>
+<string name="pin_enter" formatted="false">Ilagay ang PIN mo</string>
+<string name="pin_wrong" formatted="false">Maling PIN</string>
+<string name="pin_wait" formatted="false">Masyadong maraming subok. Maghintay ng 30 segundo</string>
+<string name="pin_change" formatted="false">Palitan ang PIN</string>
+<string name="moving" formatted="false">Inililipat…</string>
+<string name="use_bin" formatted="false">Gamitin ang basurahan</string>
+<string name="go_on" formatted="false">Magpatuloy</string>
+<string name="add" formatted="false">Magdagdag</string>
+<string name="night" formatted="false">Night mode</string>
+<string name="mute" formatted="false">I-mute</string>
+<string name="floating" formatted="false">Lumulutang na window</string>
+<string name="overlay_perm" formatted="false">Payagan ang Zappo na lumabas sa ibabaw ng ibang app, saka subukan ulit</string>
+<string name="bookmarks" formatted="false">Mga bookmark</string>
+<string name="bookmark_add" formatted="false">Maglagay ng bookmark dito</string>
+<string name="lyrics" formatted="false">Lyrics</string>
+<string name="lyrics_none" formatted="false">Walang lyrics ang kantang ito. Puwede mong buksan ang sarili mong LRC file</string>
+<string name="lyrics_open" formatted="false">Magbukas ng LRC file</string>
+<string name="close" formatted="false">Isara</string>
+<string name="tools" formatted="false">Mga tool</string>
+<string name="network" formatted="false">Lokal na network</string>
+<string name="add_server" formatted="false">Magdagdag ng server</string>
+<string name="scan" formatted="false">Maghanap ng server</string>
+<string name="scanning" formatted="false">Naghahanap sa network mo…</string>
+<string name="scan_none" formatted="false">Walang nakitang server</string>
+<string name="address" formatted="false">Address ng server</string>
+<string name="port" formatted="false">Port</string>
+<string name="user" formatted="false">User name</string>
+<string name="password" formatted="false">Password</string>
+<string name="anonymous" formatted="false">Mag-log in nang walang account</string>
+<string name="server_name" formatted="false">Pangalan</string>
+<string name="path" formatted="false">Path</string>
+<string name="mode" formatted="false">Mode</string>
+<string name="active" formatted="false">Active</string>
+<string name="passive" formatted="false">Passive</string>
+<string name="encoding" formatted="false">Encoding</string>
+<string name="security" formatted="false">Mode ng seguridad</string>
+<string name="explicit" formatted="false">Explicit</string>
+<string name="implicit" formatted="false">Implicit</string>
+<string name="key_login" formatted="false">Mag-log in gamit ang key</string>
+<string name="key_pick" formatted="false">Pumili ng key file</string>
+<string name="connect" formatted="false">Kumonekta</string>
+<string name="connecting" formatted="false">Kumokonekta…</string>
+<string name="net_fail" formatted="false">Hindi makakonekta. Tingnan ang address at Wi-Fi</string>
+<string name="login_fail" formatted="false">Maling user name o password</string>
+<string name="id_changed" formatted="false">Nagbago ang pagkakakilanlan ng server na ito. Kumonekta lang kung alam mo ang dahilan</string>
+<string name="trust" formatted="false">Pagkatiwalaan ang bago</string>
+<string name="edit" formatted="false">I-edit</string>
+<string name="remove" formatted="false">Alisin</string>
+<string name="empty_folder" formatted="false">Walang video o musika rito</string>
+<string name="no_servers" formatted="false">Magdagdag ng server para mag-play mula sa computer o NAS</string>
+<string name="h1" formatted="false">I-tap ang Mga video o Musika sa itaas para pumili ng seksyon.</string>
+<string name="h2" formatted="false">Sa video, mag-swipe pataas o pababa sa kanan para sa volume at sa kaliwa para sa liwanag.</string>
+<string name="h3" formatted="false">Mag-swipe sa gilid para lumipat sa video. Mag-double tap sa mga gilid para lumaktaw.</string>
+<string name="h4" formatted="false">Kurutin gamit ang dalawang daliri para palakihin o paliitin ang larawan.</string>
+<string name="h5" formatted="false">I-tap ang tatlong tuldok sa tabi ng file para ibahagi, i-delete, i-lock o idagdag sa playlist.</string>
+<string name="h6" formatted="false">Nasa menu sa itaas ang mga setting, basurahan, naka-lock na folder at lokal na network.</string>
+<string name="q1" formatted="false">Bakit wala sa listahan ang video ko?</string>
+<string name="a1" formatted="false">Tiyaking may access ang Zappo sa mga video at musika, saka i-tap ang I-refresh ang library sa menu.</string>
+<string name="q2" formatted="false">Pumuputol ang video o walang larawan. Ano ang gagawin?</string>
+<string name="a2" formatted="false">Sa mga tool ng player, ilipat ang decoder sa HW o SW.</string>
+<string name="q3" formatted="false">Saan napupunta ang mga na-delete na file?</string>
+<string name="a3" formatted="false">Sa basurahan. Sa Android 11 at mas bago, binubura ito ng telepono pagkalipas ng 30 araw.</string>
+<string name="q4" formatted="false">Paano makukuha ang bagong bersyon?</string>
+<string name="a4" formatted="false">I-tap ang Tingnan ang update sa Mga setting. Hihingin ng telepono na kumpirmahin mo ang pag-install.</string>
+<string name="q5" formatted="false">Kinokolekta ba ng Zappo ang data ko?</string>
+<string name="a5" formatted="false">Hindi. Ginagamit lang ang internet para sa mga link na pine-play mo, sarili mong server at update.</string>
+</resources>

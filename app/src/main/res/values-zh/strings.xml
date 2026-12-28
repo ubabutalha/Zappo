@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="flat" formatted="false">平坦</string>
+<string name="bass" formatted="false">低音</string>
+<string name="vocal" formatted="false">人声</string>
+<string name="rock" formatted="false">摇滚</string>
+<string name="pop" formatted="false">流行</string>
+<string name="treble" formatted="false">高音</string>
+<string name="eq" formatted="false">均衡器</string>
+<string name="eq_first" formatted="false">请先播放内容，再打开均衡器</string>
+<string name="eq_no" formatted="false">此手机不支持均衡器</string>
+<string name="storage" formatted="false">手机存储</string>
+<string name="unknown" formatted="false">未知艺人</string>
+<string name="folders" formatted="false">文件夹</string>
+<string name="all_videos" formatted="false">全部视频</string>
+<string name="unfinished" formatted="false">未看完</string>
+<string name="songs" formatted="false">歌曲</string>
+<string name="albums" formatted="false">专辑</string>
+<string name="artists" formatted="false">艺人</string>
+<string name="favs" formatted="false">收藏</string>
+<string name="playlists" formatted="false">播放列表</string>
+<string name="videos" formatted="false">视频</string>
+<string name="music" formatted="false">音乐</string>
+<string name="search" formatted="false">搜索</string>
+<string name="sort" formatted="false">排序</string>
+<string name="more" formatted="false">更多</string>
+<string name="allow" formatted="false">允许访问</string>
+<string name="play_pause" formatted="false">播放或暂停</string>
+<string name="next" formatted="false">下一个</string>
+<string name="prev" formatted="false">上一个</string>
+<string name="back" formatted="false">返回</string>
+<string name="new_list" formatted="false">新建播放列表</string>
+<string name="shuffle_all" formatted="false">全部随机播放</string>
+<string name="loading" formatted="false">正在加载…</string>
+<string name="no_match" formatted="false">没有找到内容</string>
+<string name="need_perm" formatted="false">Zappo 需要权限才能显示手机上的视频和音乐</string>
+<string name="fav_empty" formatted="false">可从歌曲旁的菜单添加收藏</string>
+<string name="unfin_empty" formatted="false">中途停下的视频会显示在这里</string>
+<string name="no_songs" formatted="false">此手机上没有歌曲</string>
+<string name="no_videos" formatted="false">此手机上没有视频</string>
+<string name="about_text" formatted="false">无广告的视频和音乐播放器。不收集您的数据。</string>
+<string name="newest" formatted="false">最新优先</string>
+<string name="name" formatted="false">名称</string>
+<string name="longest" formatted="false">最长优先</string>
+<string name="largest" formatted="false">最大优先</string>
+<string name="open_file" formatted="false">打开文件</string>
+<string name="open_link" formatted="false">播放链接</string>
+<string name="play" formatted="false">播放</string>
+<string name="sleep" formatted="false">睡眠定时器</string>
+<string name="refresh" formatted="false">刷新媒体库</string>
+<string name="about" formatted="false">关于</string>
+<string name="no_fm" formatted="false">未找到文件管理器</string>
+<string name="open_source" formatted="false">开源</string>
+<string name="language" formatted="false">语言</string>
+<string name="system_lang" formatted="false">手机语言</string>
+<string name="deleted" formatted="false">已删除</string>
+<string name="create" formatted="false">创建</string>
+<string name="play_next" formatted="false">接下来播放</string>
+<string name="add_queue" formatted="false">添加到队列</string>
+<string name="fav_add" formatted="false">添加到收藏</string>
+<string name="fav_rem" formatted="false">从收藏中移除</string>
+<string name="add_list" formatted="false">添加到播放列表</string>
+<string name="remove_list" formatted="false">从此播放列表移除</string>
+<string name="delete_list" formatted="false">删除播放列表</string>
+<string name="share" formatted="false">分享</string>
+<string name="info" formatted="false">详情</string>
+<string name="delete" formatted="false">从手机删除</string>
+<string name="from_start" formatted="false">从头播放</string>
+<string name="audio_only" formatted="false">仅播放音频</string>
+<string name="added" formatted="false">已添加</string>
+<string name="file" formatted="false">文件</string>
+<string name="folder" formatted="false">文件夹</string>
+<string name="artist" formatted="false">艺人</string>
+<string name="album" formatted="false">专辑</string>
+<string name="resolution" formatted="false">分辨率</string>
+<string name="length" formatted="false">时长</string>
+<string name="size" formatted="false">大小</string>
+<string name="date" formatted="false">日期</string>
+<string name="delete_ask" formatted="false">永久删除“%s”？</string>
+<string name="yes_delete" formatted="false">删除</string>
+<string name="cancel" formatted="false">取消</string>
+<string name="delete_fail" formatted="false">无法删除</string>
+<string name="cant_play" formatted="false">无法播放此文件</string>
+<string name="cant_open" formatted="false">无法打开文件或链接</string>
+<string name="now_playing" formatted="false">正在播放</string>
+<string name="queue" formatted="false">队列</string>
+<string name="shuffle" formatted="false">随机</string>
+<string name="repeat" formatted="false">循环</string>
+<string name="speed" formatted="false">速度</string>
+<string name="timer" formatted="false">定时器</string>
+<string name="subtitles" formatted="false">字幕</string>
+<string name="audio_track" formatted="false">音轨</string>
+<string name="lock" formatted="false">锁定</string>
+<string name="unlock" formatted="false">解锁</string>
+<string name="rotate" formatted="false">旋转</string>
+<string name="fit" formatted="false">适应</string>
+<string name="crop" formatted="false">裁剪</string>
+<string name="stretch" formatted="false">拉伸</string>
+<string name="audio" formatted="false">音频</string>
+<string name="popup" formatted="false">小窗</string>
+<string name="screenshot" formatted="false">截图</string>
+<string name="start_over" formatted="false">从头开始</string>
+<string name="ab_a" formatted="false">已设置起点。请在终点再次点按 A-B</string>
+<string name="ab_more" formatted="false">请选择起点之后的位置</string>
+<string name="ab_on" formatted="false">此片段将循环播放</string>
+<string name="ab_off" formatted="false">A-B 循环已关闭</string>
+<string name="sw" formatted="false">软件解码</string>
+<string name="hw" formatted="false">硬件解码</string>
+<string name="bg_audio" formatted="false">音频将在后台继续播放</string>
+<string name="no_pip" formatted="false">此手机不支持小窗播放</string>
+<string name="shot_fail" formatted="false">无法截图</string>
+<string name="shot_ok" formatted="false">已保存到相册</string>
+<string name="auto_popup" formatted="false">离开时小窗播放</string>
+<string name="on" formatted="false">开</string>
+<string name="off" formatted="false">关</string>
+<string name="none" formatted="false">无</string>
+<string name="external" formatted="false">外部文件</string>
+<string name="track" formatted="false">轨道</string>
+<string name="no_audio" formatted="false">此视频没有音频</string>
+<string name="open_sub" formatted="false">打开字幕文件</string>
+<string name="text_size" formatted="false">文字大小</string>
+<string name="text_color" formatted="false">文字颜色</string>
+<string name="sub_time" formatted="false">字幕时间</string>
+<string name="white" formatted="false">白色</string>
+<string name="yellow" formatted="false">黄色</string>
+<string name="green" formatted="false">绿色</string>
+<string name="sky" formatted="false">天蓝色</string>
+<string name="earlier" formatted="false">提前</string>
+<string name="later" formatted="false">延后</string>
+<string name="pick_sub" formatted="false">请选择 SRT、ASS 或 VTT 文件</string>
+<string name="sub_added" formatted="false">已添加字幕</string>
+<string name="mins" formatted="false">%s 分钟</string>
+<string name="settings" formatted="false">设置</string>
+<string name="list" formatted="false">列表</string>
+<string name="player" formatted="false">播放器</string>
+<string name="decoder" formatted="false">解码器</string>
+<string name="general" formatted="false">通用</string>
+<string name="development" formatted="false">开发</string>
+<string name="app" formatted="false">应用</string>
+<string name="theme" formatted="false">主题</string>
+<string name="adaptive" formatted="false">跟随手机</string>
+<string name="light" formatted="false">浅色</string>
+<string name="dark" formatted="false">深色</string>
+<string name="classic" formatted="false">经典</string>
+<string name="main_color" formatted="false">主色</string>
+<string name="thumbs" formatted="false">显示图片</string>
+<string name="details" formatted="false">显示文件详情</string>
+<string name="resume" formatted="false">从上次停下的位置继续</string>
+<string name="auto_next" formatted="false">自动播放下一个</string>
+<string name="skip_step" formatted="false">双击跳过</string>
+<string name="hold_speed" formatted="false">长按时的速度</string>
+<string name="gest_vol" formatted="false">滑动调节音量</string>
+<string name="gest_bright" formatted="false">滑动调节亮度</string>
+<string name="gest_seek" formatted="false">滑动快进快退</string>
+<string name="gest_zoom" formatted="false">双指缩放</string>
+<string name="orientation" formatted="false">屏幕方向</string>
+<string name="auto" formatted="false">自动</string>
+<string name="landscape" formatted="false">横屏</string>
+<string name="portrait" formatted="false">竖屏</string>
+<string name="customize" formatted="false">选择按钮</string>
+<string name="preview" formatted="false">拖动时显示预览</string>
+<string name="boost" formatted="false">音量增强</string>
+<string name="effects" formatted="false">音效</string>
+<string name="surround" formatted="false">环绕声</string>
+<string name="skip_silence" formatted="false">跳过静音</string>
+<string name="unplug" formatted="false">拔下耳机时暂停</string>
+<string name="sub_show" formatted="false">自动显示字幕</string>
+<string name="sub_bg" formatted="false">文字背景</string>
+<string name="clear_history" formatted="false">清除观看记录</string>
+<string name="done" formatted="false">完成</string>
+<string name="reset" formatted="false">重置设置</string>
+<string name="reset_ask" formatted="false">重置所有设置？您的视频和音乐保持不变</string>
+<string name="stats" formatted="false">在屏幕上显示视频信息</string>
+<string name="copy_info" formatted="false">复制手机和应用信息</string>
+<string name="copied" formatted="false">已复制</string>
+<string name="clear_cache" formatted="false">清除已保存的图片</string>
+<string name="auto_update" formatted="false">自动检查更新</string>
+<string name="made_by" formatted="false">作者</string>
+<string name="email" formatted="false">邮箱</string>
+<string name="report" formatted="false">报告问题</string>
+<string name="license" formatted="false">许可证</string>
+<string name="version" formatted="false">版本</string>
+<string name="how_to" formatted="false">使用方法</string>
+<string name="faq" formatted="false">常见问题</string>
+<string name="check_update" formatted="false">检查更新</string>
+<string name="checking" formatted="false">正在检查…</string>
+<string name="latest" formatted="false">您已是最新版本</string>
+<string name="update_ready" formatted="false">版本 %s 已发布</string>
+<string name="update_now" formatted="false">下载并安装</string>
+<string name="downloading" formatted="false">正在下载…</string>
+<string name="update_fail" formatted="false">无法更新。请检查网络后重试</string>
+<string name="install_perm" formatted="false">请允许 Zappo 安装应用，然后再次点按更新</string>
+<string name="website" formatted="false">网站</string>
+<string name="bin" formatted="false">回收站</string>
+<string name="bin_empty" formatted="false">回收站是空的</string>
+<string name="select_all" formatted="false">全选</string>
+<string name="restore" formatted="false">恢复</string>
+<string name="delete_forever" formatted="false">永久删除</string>
+<string name="selected" formatted="false">已选择 %s 项</string>
+<string name="delete_n_ask" formatted="false">永久删除所选项目？</string>
+<string name="moved_bin" formatted="false">已移到回收站</string>
+<string name="move_fail" formatted="false">无法移动文件</string>
+<string name="restored" formatted="false">已恢复</string>
+<string name="locked" formatted="false">加锁文件夹</string>
+<string name="lock_add" formatted="false">移到加锁文件夹</string>
+<string name="lock_empty" formatted="false">加锁的文件会显示在这里</string>
+<string name="lock_warn" formatted="false">加锁的文件保存在 Zappo 内。卸载 Zappo 或清除其数据后，文件将丢失。忘记的 PIN 码无法找回</string>
+<string name="pin_new" formatted="false">请设置至少 4 位数的 PIN 码</string>
+<string name="pin_again" formatted="false">请再次输入 PIN 码</string>
+<string name="pin_enter" formatted="false">请输入 PIN 码</string>
+<string name="pin_wrong" formatted="false">PIN 码错误</string>
+<string name="pin_wait" formatted="false">尝试次数过多，请等待 30 秒</string>
+<string name="pin_change" formatted="false">更改 PIN 码</string>
+<string name="moving" formatted="false">正在移动…</string>
+<string name="use_bin" formatted="false">使用回收站</string>
+<string name="go_on" formatted="false">继续</string>
+<string name="add" formatted="false">添加</string>
+<string name="night" formatted="false">夜间模式</string>
+<string name="mute" formatted="false">静音</string>
+<string name="floating" formatted="false">悬浮窗</string>
+<string name="overlay_perm" formatted="false">请允许 Zappo 显示在其他应用上层，然后重试</string>
+<string name="bookmarks" formatted="false">书签</string>
+<string name="bookmark_add" formatted="false">在此添加书签</string>
+<string name="lyrics" formatted="false">歌词</string>
+<string name="lyrics_none" formatted="false">这首歌没有歌词。您可以打开自己的 LRC 文件</string>
+<string name="lyrics_open" formatted="false">打开 LRC 文件</string>
+<string name="close" formatted="false">关闭</string>
+<string name="tools" formatted="false">工具</string>
+<string name="network" formatted="false">本地网络</string>
+<string name="add_server" formatted="false">添加服务器</string>
+<string name="scan" formatted="false">搜索服务器</string>
+<string name="scanning" formatted="false">正在搜索您的网络…</string>
+<string name="scan_none" formatted="false">未找到服务器</string>
+<string name="address" formatted="false">服务器地址</string>
+<string name="port" formatted="false">端口</string>
+<string name="user" formatted="false">用户名</string>
+<string name="password" formatted="false">密码</string>
+<string name="anonymous" formatted="false">无账号登录</string>
+<string name="server_name" formatted="false">名称</string>
+<string name="path" formatted="false">路径</string>
+<string name="mode" formatted="false">模式</string>
+<string name="active" formatted="false">主动</string>
+<string name="passive" formatted="false">被动</string>
+<string name="encoding" formatted="false">编码</string>
+<string name="security" formatted="false">安全模式</string>
+<string name="explicit" formatted="false">显式</string>
+<string name="implicit" formatted="false">隐式</string>
+<string name="key_login" formatted="false">使用密钥登录</string>
+<string name="key_pick" formatted="false">选择密钥文件</string>
+<string name="connect" formatted="false">连接</string>
+<string name="connecting" formatted="false">正在连接…</string>
+<string name="net_fail" formatted="false">无法连接。请检查地址和 Wi-Fi</string>
+<string name="login_fail" formatted="false">用户名或密码错误</string>
+<string name="id_changed" formatted="false">此服务器的身份已改变。只有知道原因时才连接</string>
+<string name="trust" formatted="false">信任新身份</string>
+<string name="edit" formatted="false">编辑</string>
+<string name="remove" formatted="false">移除</string>
+<string name="empty_folder" formatted="false">这里没有视频或音乐</string>
+<string name="no_servers" formatted="false">添加服务器，即可播放电脑或 NAS 上的内容</string>
+<string name="h1" formatted="false">点按顶部的视频或音乐选择分区。</string>
+<string name="h2" formatted="false">播放视频时，在右侧上下滑动调节音量，在左侧调节亮度。</string>
+<string name="h3" formatted="false">左右滑动可快进快退，双击两侧可跳过。</string>
+<string name="h4" formatted="false">用两根手指放大或缩小画面。</string>
+<string name="h5" formatted="false">点按文件旁的三个点，可分享、删除、加锁或添加到播放列表。</string>
+<string name="h6" formatted="false">顶部菜单里有设置、回收站、加锁文件夹和本地网络。</string>
+<string name="q1" formatted="false">为什么列表里没有我的视频？</string>
+<string name="a1" formatted="false">请确认 Zappo 可以访问视频和音乐，然后在菜单中点按刷新媒体库。</string>
+<string name="q2" formatted="false">视频卡顿或没有画面怎么办？</string>
+<string name="a2" formatted="false">在播放器的工具中，将解码器在 HW 和 SW 之间切换。</string>
+<string name="q3" formatted="false">删除的文件去了哪里？</string>
+<string name="a3" formatted="false">在回收站里。在 Android 11 及更高版本上，手机会在 30 天后清除它们。</string>
+<string name="q4" formatted="false">如何获得新版本？</string>
+<string name="a4" formatted="false">在设置中点按检查更新，手机会请您确认安装。</string>
+<string name="q5" formatted="false">Zappo 会收集我的数据吗？</string>
+<string name="a5" formatted="false">不会。网络只用于您播放的链接、您自己的服务器和检查更新。</string>
+</resources>

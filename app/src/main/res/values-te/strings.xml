@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="flat" formatted="false">సమం</string>
+<string name="bass" formatted="false">బేస్</string>
+<string name="vocal" formatted="false">గాత్రం</string>
+<string name="rock" formatted="false">రాక్</string>
+<string name="pop" formatted="false">పాప్</string>
+<string name="treble" formatted="false">ట్రెబుల్</string>
+<string name="eq" formatted="false">ఈక్వలైజర్</string>
+<string name="eq_first" formatted="false">ముందు ఏదైనా ప్లే చేసి, తర్వాత ఈక్వలైజర్ తెరవండి</string>
+<string name="eq_no" formatted="false">ఈ ఫోన్‌లో ఈక్వలైజర్ పని చేయదు</string>
+<string name="storage" formatted="false">ఫోన్ స్టోరేజ్</string>
+<string name="unknown" formatted="false">తెలియని కళాకారులు</string>
+<string name="folders" formatted="false">ఫోల్డర్‌లు</string>
+<string name="all_videos" formatted="false">అన్ని వీడియోలు</string>
+<string name="unfinished" formatted="false">పూర్తి కానివి</string>
+<string name="songs" formatted="false">పాటలు</string>
+<string name="albums" formatted="false">ఆల్బమ్‌లు</string>
+<string name="artists" formatted="false">కళాకారులు</string>
+<string name="favs" formatted="false">ఇష్టమైనవి</string>
+<string name="playlists" formatted="false">ప్లేలిస్ట్‌లు</string>
+<string name="videos" formatted="false">వీడియోలు</string>
+<string name="music" formatted="false">సంగీతం</string>
+<string name="search" formatted="false">వెతకండి</string>
+<string name="sort" formatted="false">క్రమం</string>
+<string name="more" formatted="false">మరిన్ని</string>
+<string name="allow" formatted="false">అనుమతించండి</string>
+<string name="play_pause" formatted="false">ప్లే లేదా పాజ్</string>
+<string name="next" formatted="false">తర్వాతది</string>
+<string name="prev" formatted="false">మునుపటిది</string>
+<string name="back" formatted="false">వెనుకకు</string>
+<string name="new_list" formatted="false">కొత్త ప్లేలిస్ట్</string>
+<string name="shuffle_all" formatted="false">అన్నీ షఫుల్ చేయండి</string>
+<string name="loading" formatted="false">లోడ్ అవుతోంది…</string>
+<string name="no_match" formatted="false">ఏమీ దొరకలేదు</string>
+<string name="need_perm" formatted="false">మీ ఫోన్‌లోని వీడియోలు, సంగీతాన్ని చూపడానికి Zappoకు అనుమతి కావాలి</string>
+<string name="fav_empty" formatted="false">పాట పక్కన ఉన్న మెనూ నుండి ఇష్టమైనవాటికి జోడించండి</string>
+<string name="unfin_empty" formatted="false">మధ్యలో ఆపిన వీడియోలు ఇక్కడ కనిపిస్తాయి</string>
+<string name="no_songs" formatted="false">ఈ ఫోన్‌లో పాటలు లేవు</string>
+<string name="no_videos" formatted="false">ఈ ఫోన్‌లో వీడియోలు లేవు</string>
+<string name="about_text" formatted="false">ప్రకటనలు లేని వీడియో, మ్యూజిక్ ప్లేయర్. మీ డేటాను సేకరించదు.</string>
+<string name="newest" formatted="false">కొత్తవి ముందు</string>
+<string name="name" formatted="false">పేరు</string>
+<string name="longest" formatted="false">పొడవైనవి ముందు</string>
+<string name="largest" formatted="false">పెద్దవి ముందు</string>
+<string name="open_file" formatted="false">ఫైల్ తెరవండి</string>
+<string name="open_link" formatted="false">లింక్ ప్లే చేయండి</string>
+<string name="play" formatted="false">ప్లే</string>
+<string name="sleep" formatted="false">స్లీప్ టైమర్</string>
+<string name="refresh" formatted="false">లైబ్రరీని రిఫ్రెష్ చేయండి</string>
+<string name="about" formatted="false">యాప్ గురించి</string>
+<string name="no_fm" formatted="false">ఫైల్ మేనేజర్ కనబడలేదు</string>
+<string name="open_source" formatted="false">ఓపెన్ సోర్స్</string>
+<string name="language" formatted="false">భాష</string>
+<string name="system_lang" formatted="false">ఫోన్ భాష</string>
+<string name="deleted" formatted="false">తొలగించబడింది</string>
+<string name="create" formatted="false">సృష్టించండి</string>
+<string name="play_next" formatted="false">తర్వాత ప్లే చేయండి</string>
+<string name="add_queue" formatted="false">క్యూకు జోడించండి</string>
+<string name="fav_add" formatted="false">ఇష్టమైనవాటికి జోడించండి</string>
+<string name="fav_rem" formatted="false">ఇష్టమైనవాటి నుండి తీసివేయండి</string>
+<string name="add_list" formatted="false">ప్లేలిస్ట్‌కు జోడించండి</string>
+<string name="remove_list" formatted="false">ఈ ప్లేలిస్ట్ నుండి తీసివేయండి</string>
+<string name="delete_list" formatted="false">ప్లేలిస్ట్‌ను తొలగించండి</string>
+<string name="share" formatted="false">షేర్ చేయండి</string>
+<string name="info" formatted="false">వివరాలు</string>
+<string name="delete" formatted="false">ఫోన్ నుండి తొలగించండి</string>
+<string name="from_start" formatted="false">మొదటి నుండి ప్లే చేయండి</string>
+<string name="audio_only" formatted="false">ఆడియో మాత్రమే ప్లే చేయండి</string>
+<string name="added" formatted="false">జోడించబడింది</string>
+<string name="file" formatted="false">ఫైల్</string>
+<string name="folder" formatted="false">ఫోల్డర్</string>
+<string name="artist" formatted="false">కళాకారులు</string>
+<string name="album" formatted="false">ఆల్బమ్</string>
+<string name="resolution" formatted="false">రిజల్యూషన్</string>
+<string name="length" formatted="false">నిడివి</string>
+<string name="size" formatted="false">సైజు</string>
+<string name="date" formatted="false">తేదీ</string>
+<string name="delete_ask" formatted="false">“%s”ను శాశ్వతంగా తొలగించాలా?</string>
+<string name="yes_delete" formatted="false">తొలగించండి</string>
+<string name="cancel" formatted="false">రద్దు చేయండి</string>
+<string name="delete_fail" formatted="false">తొలగించలేకపోయాం</string>
+<string name="cant_play" formatted="false">ఈ ఫైల్‌ను ప్లే చేయలేము</string>
+<string name="cant_open" formatted="false">ఫైల్ లేదా లింక్‌ను తెరవలేము</string>
+<string name="now_playing" formatted="false">ఇప్పుడు ప్లే అవుతోంది</string>
+<string name="queue" formatted="false">క్యూ</string>
+<string name="shuffle" formatted="false">షఫుల్</string>
+<string name="repeat" formatted="false">రిపీట్</string>
+<string name="speed" formatted="false">వేగం</string>
+<string name="timer" formatted="false">టైమర్</string>
+<string name="subtitles" formatted="false">సబ్‌టైటిల్స్</string>
+<string name="audio_track" formatted="false">ఆడియో ట్రాక్</string>
+<string name="lock" formatted="false">లాక్</string>
+<string name="unlock" formatted="false">అన్‌లాక్</string>
+<string name="rotate" formatted="false">తిప్పండి</string>
+<string name="fit" formatted="false">ఫిట్</string>
+<string name="crop" formatted="false">క్రాప్</string>
+<string name="stretch" formatted="false">సాగదీయండి</string>
+<string name="audio" formatted="false">ఆడియో</string>
+<string name="popup" formatted="false">పాప్-అప్</string>
+<string name="screenshot" formatted="false">స్క్రీన్‌షాట్</string>
+<string name="start_over" formatted="false">మొదటి నుండి చూడండి</string>
+<string name="ab_a" formatted="false">ప్రారంభం సెట్ అయింది. ముగింపు వద్ద మళ్లీ A-B నొక్కండి</string>
+<string name="ab_more" formatted="false">ప్రారంభం తర్వాత స్థానాన్ని ఎంచుకోండి</string>
+<string name="ab_on" formatted="false">ఈ భాగం మళ్లీ మళ్లీ ప్లే అవుతుంది</string>
+<string name="ab_off" formatted="false">A-B రిపీట్ ఆఫ్‌లో ఉంది</string>
+<string name="sw" formatted="false">సాఫ్ట్‌వేర్ డీకోడర్</string>
+<string name="hw" formatted="false">హార్డ్‌వేర్ డీకోడర్</string>
+<string name="bg_audio" formatted="false">ఆడియో బ్యాక్‌గ్రౌండ్‌లో ప్లే అవుతూ ఉంటుంది</string>
+<string name="no_pip" formatted="false">ఈ ఫోన్‌లో పాప్-అప్ విండో పని చేయదు</string>
+<string name="shot_fail" formatted="false">స్క్రీన్‌షాట్ తీయలేకపోయాం</string>
+<string name="shot_ok" formatted="false">గ్యాలరీలో సేవ్ అయింది</string>
+<string name="auto_popup" formatted="false">బయటకు వెళ్లినప్పుడు పాప్-అప్</string>
+<string name="on" formatted="false">ఆన్</string>
+<string name="off" formatted="false">ఆఫ్</string>
+<string name="none" formatted="false">ఏదీ లేదు</string>
+<string name="external" formatted="false">బాహ్య ఫైల్</string>
+<string name="track" formatted="false">ట్రాక్</string>
+<string name="no_audio" formatted="false">ఈ వీడియోలో ఆడియో లేదు</string>
+<string name="open_sub" formatted="false">సబ్‌టైటిల్ ఫైల్ తెరవండి</string>
+<string name="text_size" formatted="false">అక్షరాల సైజు</string>
+<string name="text_color" formatted="false">అక్షరాల రంగు</string>
+<string name="sub_time" formatted="false">సబ్‌టైటిల్ సమయం</string>
+<string name="white" formatted="false">తెలుపు</string>
+<string name="yellow" formatted="false">పసుపు</string>
+<string name="green" formatted="false">ఆకుపచ్చ</string>
+<string name="sky" formatted="false">లేత నీలం</string>
+<string name="earlier" formatted="false">ముందుగా</string>
+<string name="later" formatted="false">ఆలస్యంగా</string>
+<string name="pick_sub" formatted="false">SRT, ASS లేదా VTT ఫైల్‌ను ఎంచుకోండి</string>
+<string name="sub_added" formatted="false">సబ్‌టైటిల్ జోడించబడింది</string>
+<string name="mins" formatted="false">%s నిమిషాలు</string>
+<string name="settings" formatted="false">సెట్టింగ్‌లు</string>
+<string name="list" formatted="false">జాబితా</string>
+<string name="player" formatted="false">ప్లేయర్</string>
+<string name="decoder" formatted="false">డీకోడర్</string>
+<string name="general" formatted="false">సాధారణం</string>
+<string name="development" formatted="false">డెవలప్‌మెంట్</string>
+<string name="app" formatted="false">యాప్</string>
+<string name="theme" formatted="false">థీమ్</string>
+<string name="adaptive" formatted="false">ఫోన్‌ను అనుసరించు</string>
+<string name="light" formatted="false">లేత</string>
+<string name="dark" formatted="false">ముదురు</string>
+<string name="classic" formatted="false">క్లాసిక్</string>
+<string name="main_color" formatted="false">ప్రధాన రంగు</string>
+<string name="thumbs" formatted="false">చిత్రాలు చూపించు</string>
+<string name="details" formatted="false">ఫైల్ వివరాలు చూపించు</string>
+<string name="resume" formatted="false">ఆపిన చోటి నుండి కొనసాగించు</string>
+<string name="auto_next" formatted="false">తర్వాతది దానంతట అదే ప్లే చేయి</string>
+<string name="skip_step" formatted="false">రెండుసార్లు నొక్కితే దూకడం</string>
+<string name="hold_speed" formatted="false">నొక్కి పట్టినప్పుడు వేగం</string>
+<string name="gest_vol" formatted="false">వాల్యూమ్ కోసం స్వైప్</string>
+<string name="gest_bright" formatted="false">ప్రకాశం కోసం స్వైప్</string>
+<string name="gest_seek" formatted="false">వీడియోలో కదలడానికి స్వైప్</string>
+<string name="gest_zoom" formatted="false">రెండు వేళ్లతో జూమ్</string>
+<string name="orientation" formatted="false">స్క్రీన్ దిశ</string>
+<string name="auto" formatted="false">ఆటోమేటిక్</string>
+<string name="landscape" formatted="false">అడ్డం</string>
+<string name="portrait" formatted="false">నిలువు</string>
+<string name="customize" formatted="false">బటన్‌లు ఎంచుకోండి</string>
+<string name="preview" formatted="false">కదిలేటప్పుడు ప్రివ్యూ</string>
+<string name="boost" formatted="false">వాల్యూమ్ బూస్ట్</string>
+<string name="effects" formatted="false">ఎఫెక్ట్‌లు</string>
+<string name="surround" formatted="false">సరౌండ్</string>
+<string name="skip_silence" formatted="false">నిశ్శబ్దాన్ని దాటవేయి</string>
+<string name="unplug" formatted="false">హెడ్‌ఫోన్ తీస్తే పాజ్</string>
+<string name="sub_show" formatted="false">సబ్‌టైటిల్స్ దానంతట అవే చూపించు</string>
+<string name="sub_bg" formatted="false">అక్షరాల వెనుక నేపథ్యం</string>
+<string name="clear_history" formatted="false">చూసిన చరిత్రను తొలగించు</string>
+<string name="done" formatted="false">పూర్తయింది</string>
+<string name="reset" formatted="false">సెట్టింగ్‌లు రీసెట్ చేయి</string>
+<string name="reset_ask" formatted="false">అన్ని సెట్టింగ్‌లు రీసెట్ చేయాలా? మీ వీడియోలు, సంగీతం అలాగే ఉంటాయి</string>
+<string name="stats" formatted="false">స్క్రీన్‌పై వీడియో సమాచారం చూపించు</string>
+<string name="copy_info" formatted="false">ఫోన్, యాప్ సమాచారం కాపీ చేయి</string>
+<string name="copied" formatted="false">కాపీ అయింది</string>
+<string name="clear_cache" formatted="false">సేవ్ చేసిన చిత్రాలు తొలగించు</string>
+<string name="auto_update" formatted="false">అప్‌డేట్‌లను దానంతట అదే చూడు</string>
+<string name="made_by" formatted="false">రూపొందించినవారు</string>
+<string name="email" formatted="false">ఈమెయిల్</string>
+<string name="report" formatted="false">సమస్యను తెలియజేయండి</string>
+<string name="license" formatted="false">లైసెన్స్</string>
+<string name="version" formatted="false">వెర్షన్</string>
+<string name="how_to" formatted="false">ఎలా ఉపయోగించాలి</string>
+<string name="faq" formatted="false">సాధారణ ప్రశ్నలు</string>
+<string name="check_update" formatted="false">అప్‌డేట్ కోసం చూడండి</string>
+<string name="checking" formatted="false">చూస్తోంది…</string>
+<string name="latest" formatted="false">మీ వద్ద తాజా వెర్షన్ ఉంది</string>
+<string name="update_ready" formatted="false">వెర్షన్ %s అందుబాటులో ఉంది</string>
+<string name="update_now" formatted="false">డౌన్‌లోడ్ చేసి ఇన్‌స్టాల్ చేయండి</string>
+<string name="downloading" formatted="false">డౌన్‌లోడ్ అవుతోంది…</string>
+<string name="update_fail" formatted="false">అప్‌డేట్ కాలేదు. ఇంటర్నెట్ చూసి మళ్లీ ప్రయత్నించండి</string>
+<string name="install_perm" formatted="false">యాప్‌లు ఇన్‌స్టాల్ చేయడానికి Zappoను అనుమతించి, మళ్లీ అప్‌డేట్ నొక్కండి</string>
+<string name="website" formatted="false">వెబ్‌సైట్</string>
+<string name="bin" formatted="false">రీసైకిల్ బిన్</string>
+<string name="bin_empty" formatted="false">రీసైకిల్ బిన్ ఖాళీగా ఉంది</string>
+<string name="select_all" formatted="false">అన్నీ ఎంచుకోండి</string>
+<string name="restore" formatted="false">పునరుద్ధరించండి</string>
+<string name="delete_forever" formatted="false">శాశ్వతంగా తొలగించండి</string>
+<string name="selected" formatted="false">%s ఎంచుకున్నారు</string>
+<string name="delete_n_ask" formatted="false">ఎంచుకున్నవాటిని శాశ్వతంగా తొలగించాలా?</string>
+<string name="moved_bin" formatted="false">రీసైకిల్ బిన్‌కు తరలించబడింది</string>
+<string name="move_fail" formatted="false">ఫైల్‌ను తరలించలేకపోయాం</string>
+<string name="restored" formatted="false">పునరుద్ధరించబడింది</string>
+<string name="locked" formatted="false">లాక్ చేసిన ఫోల్డర్</string>
+<string name="lock_add" formatted="false">లాక్ చేసిన ఫోల్డర్‌కు తరలించు</string>
+<string name="lock_empty" formatted="false">మీరు లాక్ చేసే ఫైల్‌లు ఇక్కడ కనిపిస్తాయి</string>
+<string name="lock_warn" formatted="false">లాక్ చేసిన ఫైల్‌లు Zappo లోపల ఉంటాయి. Zappoను తీసివేస్తే లేదా దాని డేటాను తొలగిస్తే అవి పోతాయి. మర్చిపోయిన PINను తిరిగి పొందలేరు</string>
+<string name="pin_new" formatted="false">కనీసం 4 అంకెల PIN ఎంచుకోండి</string>
+<string name="pin_again" formatted="false">PINను మళ్లీ నమోదు చేయండి</string>
+<string name="pin_enter" formatted="false">మీ PIN నమోదు చేయండి</string>
+<string name="pin_wrong" formatted="false">PIN తప్పు</string>
+<string name="pin_wait" formatted="false">చాలాసార్లు ప్రయత్నించారు. 30 సెకన్లు ఆగండి</string>
+<string name="pin_change" formatted="false">PIN మార్చండి</string>
+<string name="moving" formatted="false">తరలిస్తోంది…</string>
+<string name="use_bin" formatted="false">రీసైకిల్ బిన్ వాడు</string>
+<string name="go_on" formatted="false">కొనసాగించండి</string>
+<string name="add" formatted="false">జోడించండి</string>
+<string name="night" formatted="false">నైట్ మోడ్</string>
+<string name="mute" formatted="false">మ్యూట్</string>
+<string name="floating" formatted="false">తేలియాడే విండో</string>
+<string name="overlay_perm" formatted="false">ఇతర యాప్‌లపై కనిపించడానికి Zappoను అనుమతించి, మళ్లీ ప్రయత్నించండి</string>
+<string name="bookmarks" formatted="false">బుక్‌మార్క్‌లు</string>
+<string name="bookmark_add" formatted="false">ఇక్కడ బుక్‌మార్క్ జోడించు</string>
+<string name="lyrics" formatted="false">పాట సాహిత్యం</string>
+<string name="lyrics_none" formatted="false">ఈ పాటలో సాహిత్యం లేదు. మీ స్వంత LRC ఫైల్ తెరవవచ్చు</string>
+<string name="lyrics_open" formatted="false">LRC ఫైల్ తెరవండి</string>
+<string name="close" formatted="false">మూసివేయండి</string>
+<string name="tools" formatted="false">టూల్స్</string>
+<string name="network" formatted="false">లోకల్ నెట్‌వర్క్</string>
+<string name="add_server" formatted="false">సర్వర్ జోడించండి</string>
+<string name="scan" formatted="false">సర్వర్‌ల కోసం వెతకండి</string>
+<string name="scanning" formatted="false">మీ నెట్‌వర్క్‌లో వెతుకుతోంది…</string>
+<string name="scan_none" formatted="false">సర్వర్‌లు కనబడలేదు</string>
+<string name="address" formatted="false">సర్వర్ చిరునామా</string>
+<string name="port" formatted="false">పోర్ట్</string>
+<string name="user" formatted="false">యూజర్ పేరు</string>
+<string name="password" formatted="false">పాస్‌వర్డ్</string>
+<string name="anonymous" formatted="false">ఖాతా లేకుండా లాగిన్</string>
+<string name="server_name" formatted="false">పేరు</string>
+<string name="path" formatted="false">పాత్</string>
+<string name="mode" formatted="false">మోడ్</string>
+<string name="active" formatted="false">యాక్టివ్</string>
+<string name="passive" formatted="false">పాసివ్</string>
+<string name="encoding" formatted="false">ఎన్‌కోడింగ్</string>
+<string name="security" formatted="false">భద్రతా మోడ్</string>
+<string name="explicit" formatted="false">ఎక్స్‌ప్లిసిట్</string>
+<string name="implicit" formatted="false">ఇంప్లిసిట్</string>
+<string name="key_login" formatted="false">కీతో లాగిన్</string>
+<string name="key_pick" formatted="false">కీ ఫైల్ ఎంచుకోండి</string>
+<string name="connect" formatted="false">కనెక్ట్ చేయండి</string>
+<string name="connecting" formatted="false">కనెక్ట్ అవుతోంది…</string>
+<string name="net_fail" formatted="false">కనెక్ట్ కాలేదు. చిరునామా, Wi-Fi చూడండి</string>
+<string name="login_fail" formatted="false">యూజర్ పేరు లేదా పాస్‌వర్డ్ తప్పు</string>
+<string name="id_changed" formatted="false">ఈ సర్వర్ గుర్తింపు మారింది. కారణం తెలిస్తేనే కనెక్ట్ చేయండి</string>
+<string name="trust" formatted="false">కొత్త గుర్తింపును నమ్మండి</string>
+<string name="edit" formatted="false">మార్చండి</string>
+<string name="remove" formatted="false">తీసివేయండి</string>
+<string name="empty_folder" formatted="false">ఇక్కడ వీడియోలు లేదా సంగీతం లేవు</string>
+<string name="no_servers" formatted="false">కంప్యూటర్ లేదా NAS నుండి ప్లే చేయడానికి సర్వర్ జోడించండి</string>
+<string name="h1" formatted="false">విభాగాన్ని ఎంచుకోవడానికి పైన వీడియోలు లేదా సంగీతం నొక్కండి.</string>
+<string name="h2" formatted="false">వీడియోలో కుడివైపు పైకి కిందికి స్వైప్ చేస్తే వాల్యూమ్, ఎడమవైపు ప్రకాశం మారుతుంది.</string>
+<string name="h3" formatted="false">వీడియోలో కదలడానికి పక్కకు స్వైప్ చేయండి. దూకడానికి అంచులపై రెండుసార్లు నొక్కండి.</string>
+<string name="h4" formatted="false">రెండు వేళ్లతో చిత్రాన్ని పెద్దగా లేదా చిన్నగా చేయండి.</string>
+<string name="h5" formatted="false">షేర్, తొలగింపు, లాక్ లేదా ప్లేలిస్ట్‌కు జోడించడానికి ఫైల్ పక్కన ఉన్న మూడు చుక్కలు నొక్కండి.</string>
+<string name="h6" formatted="false">పై మెనూలో సెట్టింగ్‌లు, రీసైకిల్ బిన్, లాక్ చేసిన ఫోల్డర్, లోకల్ నెట్‌వర్క్ ఉన్నాయి.</string>
+<string name="q1" formatted="false">నా వీడియో జాబితాలో ఎందుకు లేదు?</string>
+<string name="a1" formatted="false">Zappoకు వీడియోలు, సంగీతం అనుమతి ఉందో చూసి, మెనూలో లైబ్రరీని రిఫ్రెష్ చేయండి నొక్కండి.</string>
+<string name="q2" formatted="false">వీడియో ఆగుతోంది లేదా చిత్రం రావడం లేదు. ఏం చేయాలి?</string>
+<string name="a2" formatted="false">ప్లేయర్ టూల్స్‌లో డీకోడర్‌ను HW, SW మధ్య మార్చండి.</string>
+<string name="q3" formatted="false">తొలగించిన ఫైల్‌లు ఎక్కడికి వెళ్తాయి?</string>
+<string name="a3" formatted="false">రీసైకిల్ బిన్‌కు. Android 11, ఆపై వాటిలో ఫోన్ 30 రోజుల తర్వాత వాటిని తొలగిస్తుంది.</string>
+<string name="q4" formatted="false">కొత్త వెర్షన్ ఎలా పొందాలి?</string>
+<string name="a4" formatted="false">సెట్టింగ్‌లలో అప్‌డేట్ కోసం చూడండి నొక్కండి. ఇన్‌స్టాల్‌ను నిర్ధారించమని ఫోన్ అడుగుతుంది.</string>
+<string name="q5" formatted="false">Zappo నా డేటాను సేకరిస్తుందా?</string>
+<string name="a5" formatted="false">లేదు. మీరు ప్లే చేసే లింక్‌లు, మీ సర్వర్‌లు, అప్‌డేట్‌ల కోసమే ఇంటర్నెట్ వాడుతుంది.</string>
+</resources>

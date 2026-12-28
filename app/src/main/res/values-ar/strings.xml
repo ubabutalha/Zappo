@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="flat" formatted="false">متوازن</string>
+<string name="bass" formatted="false">جهير</string>
+<string name="vocal" formatted="false">غناء</string>
+<string name="rock" formatted="false">روك</string>
+<string name="pop" formatted="false">بوب</string>
+<string name="treble" formatted="false">حاد</string>
+<string name="eq" formatted="false">معادل الصوت</string>
+<string name="eq_first" formatted="false">شغّل شيئًا أولًا ثم افتح معادل الصوت</string>
+<string name="eq_no" formatted="false">معادل الصوت لا يعمل على هذا الهاتف</string>
+<string name="storage" formatted="false">ذاكرة الهاتف</string>
+<string name="unknown" formatted="false">فنان غير معروف</string>
+<string name="folders" formatted="false">المجلدات</string>
+<string name="all_videos" formatted="false">كل الفيديوهات</string>
+<string name="unfinished" formatted="false">غير مكتملة</string>
+<string name="songs" formatted="false">الأغاني</string>
+<string name="albums" formatted="false">الألبومات</string>
+<string name="artists" formatted="false">الفنانون</string>
+<string name="favs" formatted="false">المفضلة</string>
+<string name="playlists" formatted="false">قوائم التشغيل</string>
+<string name="videos" formatted="false">الفيديوهات</string>
+<string name="music" formatted="false">الموسيقى</string>
+<string name="search" formatted="false">بحث</string>
+<string name="sort" formatted="false">ترتيب</string>
+<string name="more" formatted="false">المزيد</string>
+<string name="allow" formatted="false">السماح بالوصول</string>
+<string name="play_pause" formatted="false">تشغيل أو إيقاف مؤقت</string>
+<string name="next" formatted="false">التالي</string>
+<string name="prev" formatted="false">السابق</string>
+<string name="back" formatted="false">رجوع</string>
+<string name="new_list" formatted="false">قائمة تشغيل جديدة</string>
+<string name="shuffle_all" formatted="false">تشغيل الكل عشوائيًا</string>
+<string name="loading" formatted="false">جارٍ التحميل…</string>
+<string name="no_match" formatted="false">لا توجد نتائج</string>
+<string name="need_perm" formatted="false">يحتاج Zappo إلى إذن لعرض الفيديوهات والموسيقى على هاتفك</string>
+<string name="fav_empty" formatted="false">أضف إلى المفضلة من القائمة بجانب الأغنية</string>
+<string name="unfin_empty" formatted="false">تظهر هنا الفيديوهات التي أوقفتها قبل نهايتها</string>
+<string name="no_songs" formatted="false">لا توجد أغانٍ على هذا الهاتف</string>
+<string name="no_videos" formatted="false">لا توجد فيديوهات على هذا الهاتف</string>
+<string name="about_text" formatted="false">مشغل فيديو وموسيقى بلا إعلانات. لا يجمع بياناتك.</string>
+<string name="newest" formatted="false">الأحدث أولًا</string>
+<string name="name" formatted="false">الاسم</string>
+<string name="longest" formatted="false">الأطول أولًا</string>
+<string name="largest" formatted="false">الأكبر أولًا</string>
+<string name="open_file" formatted="false">فتح ملف</string>
+<string name="open_link" formatted="false">تشغيل رابط</string>
+<string name="play" formatted="false">تشغيل</string>
+<string name="sleep" formatted="false">مؤقت النوم</string>
+<string name="refresh" formatted="false">تحديث المكتبة</string>
+<string name="about" formatted="false">حول التطبيق</string>
+<string name="no_fm" formatted="false">لم يتم العثور على مدير ملفات</string>
+<string name="open_source" formatted="false">مفتوح المصدر</string>
+<string name="language" formatted="false">اللغة</string>
+<string name="system_lang" formatted="false">لغة الهاتف</string>
+<string name="deleted" formatted="false">تم الحذف</string>
+<string name="create" formatted="false">إنشاء</string>
+<string name="play_next" formatted="false">تشغيل تاليًا</string>
+<string name="add_queue" formatted="false">إضافة إلى قائمة الانتظار</string>
+<string name="fav_add" formatted="false">إضافة إلى المفضلة</string>
+<string name="fav_rem" formatted="false">إزالة من المفضلة</string>
+<string name="add_list" formatted="false">إضافة إلى قائمة تشغيل</string>
+<string name="remove_list" formatted="false">إزالة من قائمة التشغيل هذه</string>
+<string name="delete_list" formatted="false">حذف قائمة التشغيل</string>
+<string name="share" formatted="false">مشاركة</string>
+<string name="info" formatted="false">التفاصيل</string>
+<string name="delete" formatted="false">حذف من الهاتف</string>
+<string name="from_start" formatted="false">تشغيل من البداية</string>
+<string name="audio_only" formatted="false">تشغيل الصوت فقط</string>
+<string name="added" formatted="false">تمت الإضافة</string>
+<string name="file" formatted="false">الملف</string>
+<string name="folder" formatted="false">المجلد</string>
+<string name="artist" formatted="false">الفنان</string>
+<string name="album" formatted="false">الألبوم</string>
+<string name="resolution" formatted="false">الدقة</string>
+<string name="length" formatted="false">المدة</string>
+<string name="size" formatted="false">الحجم</string>
+<string name="date" formatted="false">التاريخ</string>
+<string name="delete_ask" formatted="false">هل تريد حذف “%s” نهائيًا؟</string>
+<string name="yes_delete" formatted="false">حذف</string>
+<string name="cancel" formatted="false">إلغاء</string>
+<string name="delete_fail" formatted="false">تعذر الحذف</string>
+<string name="cant_play" formatted="false">لا يمكن تشغيل هذا الملف</string>
+<string name="cant_open" formatted="false">لا يمكن فتح الملف أو الرابط</string>
+<string name="now_playing" formatted="false">يُشغَّل الآن</string>
+<string name="queue" formatted="false">قائمة الانتظار</string>
+<string name="shuffle" formatted="false">عشوائي</string>
+<string name="repeat" formatted="false">تكرار</string>
+<string name="speed" formatted="false">السرعة</string>
+<string name="timer" formatted="false">المؤقت</string>
+<string name="subtitles" formatted="false">الترجمة</string>
+<string name="audio_track" formatted="false">مسار الصوت</string>
+<string name="lock" formatted="false">قفل</string>
+<string name="unlock" formatted="false">فتح القفل</string>
+<string name="rotate" formatted="false">تدوير</string>
+<string name="fit" formatted="false">ملاءمة</string>
+<string name="crop" formatted="false">اقتصاص</string>
+<string name="stretch" formatted="false">تمديد</string>
+<string name="audio" formatted="false">الصوت</string>
+<string name="popup" formatted="false">نافذة منبثقة</string>
+<string name="screenshot" formatted="false">لقطة شاشة</string>
+<string name="start_over" formatted="false">البدء من جديد</string>
+<string name="ab_a" formatted="false">تم تحديد البداية. اضغط A-B مجددًا عند النهاية</string>
+<string name="ab_more" formatted="false">اختر نقطة بعد البداية</string>
+<string name="ab_on" formatted="false">سيتكرر هذا الجزء</string>
+<string name="ab_off" formatted="false">تكرار A-B متوقف</string>
+<string name="sw" formatted="false">فك ترميز برمجي</string>
+<string name="hw" formatted="false">فك ترميز بالعتاد</string>
+<string name="bg_audio" formatted="false">سيستمر الصوت في الخلفية</string>
+<string name="no_pip" formatted="false">النافذة المنبثقة لا تعمل على هذا الهاتف</string>
+<string name="shot_fail" formatted="false">تعذر التقاط لقطة الشاشة</string>
+<string name="shot_ok" formatted="false">تم الحفظ في المعرض</string>
+<string name="auto_popup" formatted="false">نافذة منبثقة عند الخروج</string>
+<string name="on" formatted="false">مفعّل</string>
+<string name="off" formatted="false">متوقف</string>
+<string name="none" formatted="false">لا يوجد</string>
+<string name="external" formatted="false">ملف خارجي</string>
+<string name="track" formatted="false">مسار</string>
+<string name="no_audio" formatted="false">لا يوجد صوت في هذا الفيديو</string>
+<string name="open_sub" formatted="false">فتح ملف ترجمة</string>
+<string name="text_size" formatted="false">حجم النص</string>
+<string name="text_color" formatted="false">لون النص</string>
+<string name="sub_time" formatted="false">توقيت الترجمة</string>
+<string name="white" formatted="false">أبيض</string>
+<string name="yellow" formatted="false">أصفر</string>
+<string name="green" formatted="false">أخضر</string>
+<string name="sky" formatted="false">أزرق سماوي</string>
+<string name="earlier" formatted="false">أبكر</string>
+<string name="later" formatted="false">أبطأ</string>
+<string name="pick_sub" formatted="false">اختر ملف SRT أو ASS أو VTT</string>
+<string name="sub_added" formatted="false">تمت إضافة الترجمة</string>
+<string name="mins" formatted="false">%s دقيقة</string>
+<string name="settings" formatted="false">الإعدادات</string>
+<string name="list" formatted="false">القائمة</string>
+<string name="player" formatted="false">المشغل</string>
+<string name="decoder" formatted="false">فك الترميز</string>
+<string name="general" formatted="false">عام</string>
+<string name="development" formatted="false">التطوير</string>
+<string name="app" formatted="false">التطبيق</string>
+<string name="theme" formatted="false">المظهر</string>
+<string name="adaptive" formatted="false">تلقائي مع الهاتف</string>
+<string name="light" formatted="false">فاتح</string>
+<string name="dark" formatted="false">داكن</string>
+<string name="classic" formatted="false">كلاسيكي</string>
+<string name="main_color" formatted="false">اللون الرئيسي</string>
+<string name="thumbs" formatted="false">إظهار الصور</string>
+<string name="details" formatted="false">إظهار تفاصيل الملف</string>
+<string name="resume" formatted="false">المتابعة من حيث توقفت</string>
+<string name="auto_next" formatted="false">تشغيل التالي تلقائيًا</string>
+<string name="skip_step" formatted="false">مقدار التخطي بنقرتين</string>
+<string name="hold_speed" formatted="false">السرعة عند الضغط المطول</string>
+<string name="gest_vol" formatted="false">السحب لتغيير الصوت</string>
+<string name="gest_bright" formatted="false">السحب لتغيير السطوع</string>
+<string name="gest_seek" formatted="false">السحب للتنقل في الفيديو</string>
+<string name="gest_zoom" formatted="false">القرص للتكبير</string>
+<string name="orientation" formatted="false">اتجاه الشاشة</string>
+<string name="auto" formatted="false">تلقائي</string>
+<string name="landscape" formatted="false">أفقي</string>
+<string name="portrait" formatted="false">عمودي</string>
+<string name="customize" formatted="false">اختيار الأزرار</string>
+<string name="preview" formatted="false">صورة معاينة أثناء التنقل</string>
+<string name="boost" formatted="false">تعزيز الصوت</string>
+<string name="effects" formatted="false">المؤثرات</string>
+<string name="surround" formatted="false">صوت محيطي</string>
+<string name="skip_silence" formatted="false">تخطي الصمت</string>
+<string name="unplug" formatted="false">إيقاف مؤقت عند فصل السماعات</string>
+<string name="sub_show" formatted="false">إظهار الترجمة تلقائيًا</string>
+<string name="sub_bg" formatted="false">خلفية وراء النص</string>
+<string name="clear_history" formatted="false">مسح سجل المشاهدة</string>
+<string name="done" formatted="false">تم</string>
+<string name="reset" formatted="false">إعادة ضبط الإعدادات</string>
+<string name="reset_ask" formatted="false">هل تريد إعادة ضبط كل الإعدادات؟ ستبقى فيديوهاتك وموسيقاك كما هي</string>
+<string name="stats" formatted="false">إظهار معلومات الفيديو على الشاشة</string>
+<string name="copy_info" formatted="false">نسخ معلومات الهاتف والتطبيق</string>
+<string name="copied" formatted="false">تم النسخ</string>
+<string name="clear_cache" formatted="false">مسح الصور المحفوظة</string>
+<string name="auto_update" formatted="false">البحث عن تحديثات تلقائيًا</string>
+<string name="made_by" formatted="false">من إعداد</string>
+<string name="email" formatted="false">البريد الإلكتروني</string>
+<string name="report" formatted="false">الإبلاغ عن مشكلة</string>
+<string name="license" formatted="false">الترخيص</string>
+<string name="version" formatted="false">الإصدار</string>
+<string name="how_to" formatted="false">طريقة الاستخدام</string>
+<string name="faq" formatted="false">الأسئلة الشائعة</string>
+<string name="check_update" formatted="false">البحث عن تحديثات</string>
+<string name="checking" formatted="false">جارٍ التحقق…</string>
+<string name="latest" formatted="false">لديك أحدث إصدار</string>
+<string name="update_ready" formatted="false">الإصدار %s متاح</string>
+<string name="update_now" formatted="false">تنزيل وتثبيت</string>
+<string name="downloading" formatted="false">جارٍ التنزيل…</string>
+<string name="update_fail" formatted="false">تعذر التحديث. تحقق من الإنترنت وحاول مجددًا</string>
+<string name="install_perm" formatted="false">اسمح لـ Zappo بتثبيت التطبيقات ثم اضغط تحديث مجددًا</string>
+<string name="website" formatted="false">الموقع</string>
+<string name="bin" formatted="false">سلة المحذوفات</string>
+<string name="bin_empty" formatted="false">سلة المحذوفات فارغة</string>
+<string name="select_all" formatted="false">تحديد الكل</string>
+<string name="restore" formatted="false">استعادة</string>
+<string name="delete_forever" formatted="false">حذف نهائي</string>
+<string name="selected" formatted="false">تم تحديد %s</string>
+<string name="delete_n_ask" formatted="false">هل تريد حذف العناصر المحددة نهائيًا؟</string>
+<string name="moved_bin" formatted="false">تم النقل إلى سلة المحذوفات</string>
+<string name="move_fail" formatted="false">تعذر نقل الملف</string>
+<string name="restored" formatted="false">تمت الاستعادة</string>
+<string name="locked" formatted="false">المجلد المقفل</string>
+<string name="lock_add" formatted="false">نقل إلى المجلد المقفل</string>
+<string name="lock_empty" formatted="false">تظهر هنا الملفات التي تقفلها</string>
+<string name="lock_warn" formatted="false">تُحفظ الملفات المقفلة داخل Zappo. إذا أزلت Zappo أو مسحت بياناته فستفقدها. لا يمكن استرداد رمز PIN المنسي</string>
+<string name="pin_new" formatted="false">اختر رمز PIN من 4 أرقام على الأقل</string>
+<string name="pin_again" formatted="false">أدخل رمز PIN مرة أخرى</string>
+<string name="pin_enter" formatted="false">أدخل رمز PIN</string>
+<string name="pin_wrong" formatted="false">رمز PIN خاطئ</string>
+<string name="pin_wait" formatted="false">محاولات كثيرة. انتظر 30 ثانية</string>
+<string name="pin_change" formatted="false">تغيير رمز PIN</string>
+<string name="moving" formatted="false">جارٍ النقل…</string>
+<string name="use_bin" formatted="false">استخدام سلة المحذوفات</string>
+<string name="go_on" formatted="false">متابعة</string>
+<string name="add" formatted="false">إضافة</string>
+<string name="night" formatted="false">الوضع الليلي</string>
+<string name="mute" formatted="false">كتم الصوت</string>
+<string name="floating" formatted="false">نافذة عائمة</string>
+<string name="overlay_perm" formatted="false">اسمح لـ Zappo بالظهور فوق التطبيقات الأخرى ثم حاول مجددًا</string>
+<string name="bookmarks" formatted="false">العلامات</string>
+<string name="bookmark_add" formatted="false">إضافة علامة هنا</string>
+<string name="lyrics" formatted="false">الكلمات</string>
+<string name="lyrics_none" formatted="false">لا توجد كلمات في هذه الأغنية. يمكنك فتح ملف LRC خاص بك</string>
+<string name="lyrics_open" formatted="false">فتح ملف LRC</string>
+<string name="close" formatted="false">إغلاق</string>
+<string name="tools" formatted="false">الأدوات</string>
+<string name="network" formatted="false">الشبكة المحلية</string>
+<string name="add_server" formatted="false">إضافة خادم</string>
+<string name="scan" formatted="false">البحث عن خوادم</string>
+<string name="scanning" formatted="false">جارٍ البحث في شبكتك…</string>
+<string name="scan_none" formatted="false">لم يتم العثور على خوادم</string>
+<string name="address" formatted="false">عنوان الخادم</string>
+<string name="port" formatted="false">المنفذ</string>
+<string name="user" formatted="false">اسم المستخدم</string>
+<string name="password" formatted="false">كلمة المرور</string>
+<string name="anonymous" formatted="false">الدخول بلا حساب</string>
+<string name="server_name" formatted="false">الاسم</string>
+<string name="path" formatted="false">المسار</string>
+<string name="mode" formatted="false">الوضع</string>
+<string name="active" formatted="false">نشط</string>
+<string name="passive" formatted="false">سلبي</string>
+<string name="encoding" formatted="false">الترميز</string>
+<string name="security" formatted="false">وضع الأمان</string>
+<string name="explicit" formatted="false">صريح</string>
+<string name="implicit" formatted="false">ضمني</string>
+<string name="key_login" formatted="false">الدخول بمفتاح</string>
+<string name="key_pick" formatted="false">اختيار ملف المفتاح</string>
+<string name="connect" formatted="false">اتصال</string>
+<string name="connecting" formatted="false">جارٍ الاتصال…</string>
+<string name="net_fail" formatted="false">تعذر الاتصال. تحقق من العنوان وشبكة Wi-Fi</string>
+<string name="login_fail" formatted="false">اسم المستخدم أو كلمة المرور خطأ</string>
+<string name="id_changed" formatted="false">تغيرت هوية هذا الخادم. اتصل فقط إذا كنت تعرف السبب</string>
+<string name="trust" formatted="false">الوثوق بالهوية الجديدة</string>
+<string name="edit" formatted="false">تعديل</string>
+<string name="remove" formatted="false">إزالة</string>
+<string name="empty_folder" formatted="false">لا توجد فيديوهات أو موسيقى هنا</string>
+<string name="no_servers" formatted="false">أضف خادمًا للتشغيل من حاسوبك أو من NAS</string>
+<string name="h1" formatted="false">اضغط الفيديوهات أو الموسيقى في الأعلى لاختيار القسم.</string>
+<string name="h2" formatted="false">في الفيديو اسحب لأعلى أو لأسفل يمينًا للصوت ويسارًا للسطوع.</string>
+<string name="h3" formatted="false">اسحب جانبيًا للتنقل في الفيديو. انقر مرتين على الجانبين للتخطي.</string>
+<string name="h4" formatted="false">قرّب إصبعيك أو باعدهما لتصغير الصورة أو تكبيرها.</string>
+<string name="h5" formatted="false">اضغط النقاط الثلاث بجانب الملف للمشاركة أو الحذف أو القفل أو الإضافة إلى قائمة تشغيل.</string>
+<string name="h6" formatted="false">في القائمة العلوية الإعدادات وسلة المحذوفات والمجلد المقفل والشبكة المحلية.</string>
+<string name="q1" formatted="false">لماذا لا يظهر الفيديو في القائمة؟</string>
+<string name="a1" formatted="false">تأكد من السماح لـ Zappo بالوصول إلى الفيديوهات والموسيقى ثم اضغط تحديث المكتبة في القائمة.</string>
+<string name="q2" formatted="false">الفيديو يتقطع أو بلا صورة. ماذا أفعل؟</string>
+<string name="a2" formatted="false">بدّل فك الترميز بين HW وSW من أدوات المشغل.</string>
+<string name="q3" formatted="false">أين تذهب الملفات المحذوفة؟</string>
+<string name="a3" formatted="false">إلى سلة المحذوفات. في Android 11 والأحدث يحذفها الهاتف بعد 30 يومًا.</string>
+<string name="q4" formatted="false">كيف أحصل على الإصدارات الجديدة؟</string>
+<string name="a4" formatted="false">اضغط البحث عن تحديثات في الإعدادات. سيطلب الهاتف تأكيد التثبيت.</string>
+<string name="q5" formatted="false">هل يجمع Zappo بياناتي؟</string>
+<string name="a5" formatted="false">لا. يستخدم الإنترنت فقط للروابط التي تشغلها وخوادمك والبحث عن تحديثات.</string>
+</resources>

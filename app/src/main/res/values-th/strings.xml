@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="flat" formatted="false">เรียบ</string>
+<string name="bass" formatted="false">เบส</string>
+<string name="vocal" formatted="false">เสียงร้อง</string>
+<string name="rock" formatted="false">ร็อก</string>
+<string name="pop" formatted="false">ป๊อป</string>
+<string name="treble" formatted="false">เสียงแหลม</string>
+<string name="eq" formatted="false">อีควอไลเซอร์</string>
+<string name="eq_first" formatted="false">เล่นอะไรสักอย่างก่อน แล้วเปิดอีควอไลเซอร์</string>
+<string name="eq_no" formatted="false">อีควอไลเซอร์ใช้ไม่ได้บนโทรศัพท์นี้</string>
+<string name="storage" formatted="false">หน่วยความจำโทรศัพท์</string>
+<string name="unknown" formatted="false">ไม่ทราบศิลปิน</string>
+<string name="folders" formatted="false">โฟลเดอร์</string>
+<string name="all_videos" formatted="false">วิดีโอทั้งหมด</string>
+<string name="unfinished" formatted="false">ยังดูไม่จบ</string>
+<string name="songs" formatted="false">เพลง</string>
+<string name="albums" formatted="false">อัลบั้ม</string>
+<string name="artists" formatted="false">ศิลปิน</string>
+<string name="favs" formatted="false">รายการโปรด</string>
+<string name="playlists" formatted="false">เพลย์ลิสต์</string>
+<string name="videos" formatted="false">วิดีโอ</string>
+<string name="music" formatted="false">เพลง</string>
+<string name="search" formatted="false">ค้นหา</string>
+<string name="sort" formatted="false">จัดเรียง</string>
+<string name="more" formatted="false">เพิ่มเติม</string>
+<string name="allow" formatted="false">อนุญาตการเข้าถึง</string>
+<string name="play_pause" formatted="false">เล่นหรือหยุดชั่วคราว</string>
+<string name="next" formatted="false">ถัดไป</string>
+<string name="prev" formatted="false">ก่อนหน้า</string>
+<string name="back" formatted="false">กลับ</string>
+<string name="new_list" formatted="false">เพลย์ลิสต์ใหม่</string>
+<string name="shuffle_all" formatted="false">สุ่มเล่นทั้งหมด</string>
+<string name="loading" formatted="false">กำลังโหลด…</string>
+<string name="no_match" formatted="false">ไม่พบอะไรเลย</string>
+<string name="need_perm" formatted="false">Zappo ต้องได้รับอนุญาตเพื่อแสดงวิดีโอและเพลงในโทรศัพท์ของคุณ</string>
+<string name="fav_empty" formatted="false">เพิ่มรายการโปรดได้จากเมนูข้างเพลง</string>
+<string name="unfin_empty" formatted="false">วิดีโอที่คุณหยุดกลางคันจะแสดงที่นี่</string>
+<string name="no_songs" formatted="false">ไม่มีเพลงในโทรศัพท์นี้</string>
+<string name="no_videos" formatted="false">ไม่มีวิดีโอในโทรศัพท์นี้</string>
+<string name="about_text" formatted="false">เครื่องเล่นวิดีโอและเพลงแบบไม่มีโฆษณา ไม่เก็บข้อมูลของคุณ</string>
+<string name="newest" formatted="false">ใหม่สุดก่อน</string>
+<string name="name" formatted="false">ชื่อ</string>
+<string name="longest" formatted="false">ยาวสุดก่อน</string>
+<string name="largest" formatted="false">ใหญ่สุดก่อน</string>
+<string name="open_file" formatted="false">เปิดไฟล์</string>
+<string name="open_link" formatted="false">เล่นลิงก์</string>
+<string name="play" formatted="false">เล่น</string>
+<string name="sleep" formatted="false">ตั้งเวลาปิด</string>
+<string name="refresh" formatted="false">รีเฟรชคลัง</string>
+<string name="about" formatted="false">เกี่ยวกับ</string>
+<string name="no_fm" formatted="false">ไม่พบตัวจัดการไฟล์</string>
+<string name="open_source" formatted="false">โอเพนซอร์ส</string>
+<string name="language" formatted="false">ภาษา</string>
+<string name="system_lang" formatted="false">ภาษาของโทรศัพท์</string>
+<string name="deleted" formatted="false">ลบแล้ว</string>
+<string name="create" formatted="false">สร้าง</string>
+<string name="play_next" formatted="false">เล่นถัดไป</string>
+<string name="add_queue" formatted="false">เพิ่มในคิว</string>
+<string name="fav_add" formatted="false">เพิ่มในรายการโปรด</string>
+<string name="fav_rem" formatted="false">นำออกจากรายการโปรด</string>
+<string name="add_list" formatted="false">เพิ่มในเพลย์ลิสต์</string>
+<string name="remove_list" formatted="false">นำออกจากเพลย์ลิสต์นี้</string>
+<string name="delete_list" formatted="false">ลบเพลย์ลิสต์</string>
+<string name="share" formatted="false">แชร์</string>
+<string name="info" formatted="false">รายละเอียด</string>
+<string name="delete" formatted="false">ลบจากโทรศัพท์</string>
+<string name="from_start" formatted="false">เล่นตั้งแต่ต้น</string>
+<string name="audio_only" formatted="false">เล่นเฉพาะเสียง</string>
+<string name="added" formatted="false">เพิ่มแล้ว</string>
+<string name="file" formatted="false">ไฟล์</string>
+<string name="folder" formatted="false">โฟลเดอร์</string>
+<string name="artist" formatted="false">ศิลปิน</string>
+<string name="album" formatted="false">อัลบั้ม</string>
+<string name="resolution" formatted="false">ความละเอียด</string>
+<string name="length" formatted="false">ความยาว</string>
+<string name="size" formatted="false">ขนาด</string>
+<string name="date" formatted="false">วันที่</string>
+<string name="delete_ask" formatted="false">ลบ “%s” ถาวรไหม</string>
+<string name="yes_delete" formatted="false">ลบ</string>
+<string name="cancel" formatted="false">ยกเลิก</string>
+<string name="delete_fail" formatted="false">ลบไม่ได้</string>
+<string name="cant_play" formatted="false">เล่นไฟล์นี้ไม่ได้</string>
+<string name="cant_open" formatted="false">เปิดไฟล์หรือลิงก์ไม่ได้</string>
+<string name="now_playing" formatted="false">กำลังเล่น</string>
+<string name="queue" formatted="false">คิว</string>
+<string name="shuffle" formatted="false">สุ่ม</string>
+<string name="repeat" formatted="false">เล่นซ้ำ</string>
+<string name="speed" formatted="false">ความเร็ว</string>
+<string name="timer" formatted="false">ตัวจับเวลา</string>
+<string name="subtitles" formatted="false">คำบรรยาย</string>
+<string name="audio_track" formatted="false">แทร็กเสียง</string>
+<string name="lock" formatted="false">ล็อก</string>
+<string name="unlock" formatted="false">ปลดล็อก</string>
+<string name="rotate" formatted="false">หมุน</string>
+<string name="fit" formatted="false">พอดี</string>
+<string name="crop" formatted="false">ครอบตัด</string>
+<string name="stretch" formatted="false">ยืด</string>
+<string name="audio" formatted="false">เสียง</string>
+<string name="popup" formatted="false">ป๊อปอัป</string>
+<string name="screenshot" formatted="false">ภาพหน้าจอ</string>
+<string name="start_over" formatted="false">เริ่มใหม่</string>
+<string name="ab_a" formatted="false">ตั้งจุดเริ่มแล้ว แตะ A-B อีกครั้งที่จุดสิ้นสุด</string>
+<string name="ab_more" formatted="false">เลือกจุดหลังจุดเริ่ม</string>
+<string name="ab_on" formatted="false">ส่วนนี้จะเล่นซ้ำ</string>
+<string name="ab_off" formatted="false">ปิดการเล่นซ้ำ A-B แล้ว</string>
+<string name="sw" formatted="false">ตัวถอดรหัสซอฟต์แวร์</string>
+<string name="hw" formatted="false">ตัวถอดรหัสฮาร์ดแวร์</string>
+<string name="bg_audio" formatted="false">เสียงจะเล่นต่อในเบื้องหลัง</string>
+<string name="no_pip" formatted="false">หน้าต่างป๊อปอัปใช้ไม่ได้บนโทรศัพท์นี้</string>
+<string name="shot_fail" formatted="false">จับภาพหน้าจอไม่ได้</string>
+<string name="shot_ok" formatted="false">บันทึกลงแกลเลอรีแล้ว</string>
+<string name="auto_popup" formatted="false">ป๊อปอัปเมื่อออก</string>
+<string name="on" formatted="false">เปิด</string>
+<string name="off" formatted="false">ปิด</string>
+<string name="none" formatted="false">ไม่มี</string>
+<string name="external" formatted="false">ไฟล์ภายนอก</string>
+<string name="track" formatted="false">แทร็ก</string>
+<string name="no_audio" formatted="false">วิดีโอนี้ไม่มีเสียง</string>
+<string name="open_sub" formatted="false">เปิดไฟล์คำบรรยาย</string>
+<string name="text_size" formatted="false">ขนาดตัวอักษร</string>
+<string name="text_color" formatted="false">สีตัวอักษร</string>
+<string name="sub_time" formatted="false">เวลาคำบรรยาย</string>
+<string name="white" formatted="false">ขาว</string>
+<string name="yellow" formatted="false">เหลือง</string>
+<string name="green" formatted="false">เขียว</string>
+<string name="sky" formatted="false">ฟ้า</string>
+<string name="earlier" formatted="false">เร็วขึ้น</string>
+<string name="later" formatted="false">ช้าลง</string>
+<string name="pick_sub" formatted="false">เลือกไฟล์ SRT, ASS หรือ VTT</string>
+<string name="sub_added" formatted="false">เพิ่มคำบรรยายแล้ว</string>
+<string name="mins" formatted="false">%s นาที</string>
+<string name="settings" formatted="false">การตั้งค่า</string>
+<string name="list" formatted="false">รายการ</string>
+<string name="player" formatted="false">เครื่องเล่น</string>
+<string name="decoder" formatted="false">ตัวถอดรหัส</string>
+<string name="general" formatted="false">ทั่วไป</string>
+<string name="development" formatted="false">การพัฒนา</string>
+<string name="app" formatted="false">แอป</string>
+<string name="theme" formatted="false">ธีม</string>
+<string name="adaptive" formatted="false">ตามโทรศัพท์</string>
+<string name="light" formatted="false">สว่าง</string>
+<string name="dark" formatted="false">มืด</string>
+<string name="classic" formatted="false">คลาสสิก</string>
+<string name="main_color" formatted="false">สีหลัก</string>
+<string name="thumbs" formatted="false">แสดงรูปภาพ</string>
+<string name="details" formatted="false">แสดงรายละเอียดไฟล์</string>
+<string name="resume" formatted="false">เล่นต่อจากที่หยุดไว้</string>
+<string name="auto_next" formatted="false">เล่นรายการถัดไปอัตโนมัติ</string>
+<string name="skip_step" formatted="false">ข้ามเมื่อแตะสองครั้ง</string>
+<string name="hold_speed" formatted="false">ความเร็วเมื่อกดค้าง</string>
+<string name="gest_vol" formatted="false">ปัดปรับเสียง</string>
+<string name="gest_bright" formatted="false">ปัดปรับความสว่าง</string>
+<string name="gest_seek" formatted="false">ปัดเพื่อเลื่อนวิดีโอ</string>
+<string name="gest_zoom" formatted="false">หุบนิ้วเพื่อซูม</string>
+<string name="orientation" formatted="false">ทิศทางหน้าจอ</string>
+<string name="auto" formatted="false">อัตโนมัติ</string>
+<string name="landscape" formatted="false">แนวนอน</string>
+<string name="portrait" formatted="false">แนวตั้ง</string>
+<string name="customize" formatted="false">เลือกปุ่ม</string>
+<string name="preview" formatted="false">ภาพตัวอย่างขณะเลื่อน</string>
+<string name="boost" formatted="false">เพิ่มเสียง</string>
+<string name="effects" formatted="false">เอฟเฟกต์</string>
+<string name="surround" formatted="false">เสียงรอบทิศทาง</string>
+<string name="skip_silence" formatted="false">ข้ามช่วงเงียบ</string>
+<string name="unplug" formatted="false">หยุดเมื่อถอดหูฟัง</string>
+<string name="sub_show" formatted="false">แสดงคำบรรยายอัตโนมัติ</string>
+<string name="sub_bg" formatted="false">พื้นหลังตัวอักษร</string>
+<string name="clear_history" formatted="false">ล้างประวัติการดู</string>
+<string name="done" formatted="false">เสร็จแล้ว</string>
+<string name="reset" formatted="false">รีเซ็ตการตั้งค่า</string>
+<string name="reset_ask" formatted="false">รีเซ็ตการตั้งค่าทั้งหมดไหม วิดีโอและเพลงของคุณจะเหมือนเดิม</string>
+<string name="stats" formatted="false">แสดงข้อมูลวิดีโอบนหน้าจอ</string>
+<string name="copy_info" formatted="false">คัดลอกข้อมูลโทรศัพท์และแอป</string>
+<string name="copied" formatted="false">คัดลอกแล้ว</string>
+<string name="clear_cache" formatted="false">ล้างรูปที่บันทึกไว้</string>
+<string name="auto_update" formatted="false">ตรวจหาอัปเดตอัตโนมัติ</string>
+<string name="made_by" formatted="false">สร้างโดย</string>
+<string name="email" formatted="false">อีเมล</string>
+<string name="report" formatted="false">แจ้งปัญหา</string>
+<string name="license" formatted="false">สัญญาอนุญาต</string>
+<string name="version" formatted="false">เวอร์ชัน</string>
+<string name="how_to" formatted="false">วิธีใช้</string>
+<string name="faq" formatted="false">คำถามที่พบบ่อย</string>
+<string name="check_update" formatted="false">ตรวจหาอัปเดต</string>
+<string name="checking" formatted="false">กำลังตรวจ…</string>
+<string name="latest" formatted="false">คุณใช้เวอร์ชันล่าสุดแล้ว</string>
+<string name="update_ready" formatted="false">มีเวอร์ชัน %s แล้ว</string>
+<string name="update_now" formatted="false">ดาวน์โหลดและติดตั้ง</string>
+<string name="downloading" formatted="false">กำลังดาวน์โหลด…</string>
+<string name="update_fail" formatted="false">อัปเดตไม่ได้ ตรวจอินเทอร์เน็ตแล้วลองใหม่</string>
+<string name="install_perm" formatted="false">อนุญาตให้ Zappo ติดตั้งแอป แล้วแตะอัปเดตอีกครั้ง</string>
+<string name="website" formatted="false">เว็บไซต์</string>
+<string name="bin" formatted="false">ถังขยะ</string>
+<string name="bin_empty" formatted="false">ถังขยะว่างเปล่า</string>
+<string name="select_all" formatted="false">เลือกทั้งหมด</string>
+<string name="restore" formatted="false">กู้คืน</string>
+<string name="delete_forever" formatted="false">ลบถาวร</string>
+<string name="selected" formatted="false">เลือก %s รายการ</string>
+<string name="delete_n_ask" formatted="false">ลบรายการที่เลือกถาวรไหม</string>
+<string name="moved_bin" formatted="false">ย้ายไปถังขยะแล้ว</string>
+<string name="move_fail" formatted="false">ย้ายไฟล์ไม่ได้</string>
+<string name="restored" formatted="false">กู้คืนแล้ว</string>
+<string name="locked" formatted="false">โฟลเดอร์ที่ล็อก</string>
+<string name="lock_add" formatted="false">ย้ายไปโฟลเดอร์ที่ล็อก</string>
+<string name="lock_empty" formatted="false">ไฟล์ที่คุณล็อกจะแสดงที่นี่</string>
+<string name="lock_warn" formatted="false">ไฟล์ที่ล็อกเก็บอยู่ใน Zappo หากถอนการติดตั้ง Zappo หรือล้างข้อมูล ไฟล์จะหายไป และกู้ PIN ที่ลืมไม่ได้</string>
+<string name="pin_new" formatted="false">เลือก PIN อย่างน้อย 4 หลัก</string>
+<string name="pin_again" formatted="false">ใส่ PIN อีกครั้ง</string>
+<string name="pin_enter" formatted="false">ใส่ PIN ของคุณ</string>
+<string name="pin_wrong" formatted="false">PIN ไม่ถูกต้อง</string>
+<string name="pin_wait" formatted="false">ลองหลายครั้งเกินไป รอ 30 วินาที</string>
+<string name="pin_change" formatted="false">เปลี่ยน PIN</string>
+<string name="moving" formatted="false">กำลังย้าย…</string>
+<string name="use_bin" formatted="false">ใช้ถังขยะ</string>
+<string name="go_on" formatted="false">ต่อไป</string>
+<string name="add" formatted="false">เพิ่ม</string>
+<string name="night" formatted="false">โหมดกลางคืน</string>
+<string name="mute" formatted="false">ปิดเสียง</string>
+<string name="floating" formatted="false">หน้าต่างลอย</string>
+<string name="overlay_perm" formatted="false">อนุญาตให้ Zappo แสดงทับแอปอื่น แล้วลองใหม่</string>
+<string name="bookmarks" formatted="false">บุ๊กมาร์ก</string>
+<string name="bookmark_add" formatted="false">เพิ่มบุ๊กมาร์กตรงนี้</string>
+<string name="lyrics" formatted="false">เนื้อเพลง</string>
+<string name="lyrics_none" formatted="false">เพลงนี้ไม่มีเนื้อเพลง คุณเปิดไฟล์ LRC ของตัวเองได้</string>
+<string name="lyrics_open" formatted="false">เปิดไฟล์ LRC</string>
+<string name="close" formatted="false">ปิด</string>
+<string name="tools" formatted="false">เครื่องมือ</string>
+<string name="network" formatted="false">เครือข่ายภายใน</string>
+<string name="add_server" formatted="false">เพิ่มเซิร์ฟเวอร์</string>
+<string name="scan" formatted="false">ค้นหาเซิร์ฟเวอร์</string>
+<string name="scanning" formatted="false">กำลังค้นหาในเครือข่าย…</string>
+<string name="scan_none" formatted="false">ไม่พบเซิร์ฟเวอร์</string>
+<string name="address" formatted="false">ที่อยู่เซิร์ฟเวอร์</string>
+<string name="port" formatted="false">พอร์ต</string>
+<string name="user" formatted="false">ชื่อผู้ใช้</string>
+<string name="password" formatted="false">รหัสผ่าน</string>
+<string name="anonymous" formatted="false">เข้าโดยไม่ใช้บัญชี</string>
+<string name="server_name" formatted="false">ชื่อ</string>
+<string name="path" formatted="false">เส้นทาง</string>
+<string name="mode" formatted="false">โหมด</string>
+<string name="active" formatted="false">แอ็กทีฟ</string>
+<string name="passive" formatted="false">พาสซีฟ</string>
+<string name="encoding" formatted="false">การเข้ารหัสอักขระ</string>
+<string name="security" formatted="false">โหมดความปลอดภัย</string>
+<string name="explicit" formatted="false">แบบชัดแจ้ง</string>
+<string name="implicit" formatted="false">แบบโดยนัย</string>
+<string name="key_login" formatted="false">เข้าสู่ระบบด้วยคีย์</string>
+<string name="key_pick" formatted="false">เลือกไฟล์คีย์</string>
+<string name="connect" formatted="false">เชื่อมต่อ</string>
+<string name="connecting" formatted="false">กำลังเชื่อมต่อ…</string>
+<string name="net_fail" formatted="false">เชื่อมต่อไม่ได้ ตรวจที่อยู่และ Wi-Fi</string>
+<string name="login_fail" formatted="false">ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</string>
+<string name="id_changed" formatted="false">ตัวตนของเซิร์ฟเวอร์นี้เปลี่ยนไป เชื่อมต่อเฉพาะเมื่อคุณรู้สาเหตุ</string>
+<string name="trust" formatted="false">เชื่อถือตัวตนใหม่</string>
+<string name="edit" formatted="false">แก้ไข</string>
+<string name="remove" formatted="false">นำออก</string>
+<string name="empty_folder" formatted="false">ไม่มีวิดีโอหรือเพลงที่นี่</string>
+<string name="no_servers" formatted="false">เพิ่มเซิร์ฟเวอร์เพื่อเล่นจากคอมพิวเตอร์หรือ NAS</string>
+<string name="h1" formatted="false">แตะวิดีโอหรือเพลงด้านบนเพื่อเลือกส่วน</string>
+<string name="h2" formatted="false">ในวิดีโอ ปัดขึ้นลงด้านขวาเพื่อปรับเสียง ด้านซ้ายเพื่อปรับความสว่าง</string>
+<string name="h3" formatted="false">ปัดไปด้านข้างเพื่อเลื่อนวิดีโอ แตะสองครั้งที่ขอบเพื่อข้าม</string>
+<string name="h4" formatted="false">ใช้สองนิ้วขยายหรือย่อภาพ</string>
+<string name="h5" formatted="false">แตะจุดสามจุดข้างไฟล์เพื่อแชร์ ลบ ล็อก หรือเพิ่มในเพลย์ลิสต์</string>
+<string name="h6" formatted="false">เมนูด้านบนมีการตั้งค่า ถังขยะ โฟลเดอร์ที่ล็อก และเครือข่ายภายใน</string>
+<string name="q1" formatted="false">ทำไมวิดีโอของฉันไม่อยู่ในรายการ</string>
+<string name="a1" formatted="false">ตรวจว่า Zappo เข้าถึงวิดีโอและเพลงได้ แล้วแตะรีเฟรชคลังในเมนู</string>
+<string name="q2" formatted="false">วิดีโอกระตุกหรือไม่มีภาพ ทำอย่างไร</string>
+<string name="a2" formatted="false">เปลี่ยนตัวถอดรหัสระหว่าง HW กับ SW ในเครื่องมือของเครื่องเล่น</string>
+<string name="q3" formatted="false">ไฟล์ที่ลบไปอยู่ที่ไหน</string>
+<string name="a3" formatted="false">ในถังขยะ บน Android 11 ขึ้นไป โทรศัพท์จะลบหลัง 30 วัน</string>
+<string name="q4" formatted="false">จะได้เวอร์ชันใหม่อย่างไร</string>
+<string name="a4" formatted="false">แตะตรวจหาอัปเดตในการตั้งค่า โทรศัพท์จะขอให้ยืนยันการติดตั้ง</string>
+<string name="q5" formatted="false">Zappo เก็บข้อมูลของฉันไหม</string>
+<string name="a5" formatted="false">ไม่ ใช้อินเทอร์เน็ตเฉพาะลิงก์ที่คุณเล่น เซิร์ฟเวอร์ของคุณ และการตรวจหาอัปเดต</string>
+</resources>

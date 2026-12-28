@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="flat" formatted="false">Plano</string>
+<string name="bass" formatted="false">Graves</string>
+<string name="vocal" formatted="false">Vocais</string>
+<string name="rock" formatted="false">Rock</string>
+<string name="pop" formatted="false">Pop</string>
+<string name="treble" formatted="false">Agudos</string>
+<string name="eq" formatted="false">Equalizador</string>
+<string name="eq_first" formatted="false">Reproduza algo primeiro e depois abra o equalizador</string>
+<string name="eq_no" formatted="false">O equalizador não funciona neste telefone</string>
+<string name="storage" formatted="false">Memória do telefone</string>
+<string name="unknown" formatted="false">Artista desconhecido</string>
+<string name="folders" formatted="false">Pastas</string>
+<string name="all_videos" formatted="false">Todos os vídeos</string>
+<string name="unfinished" formatted="false">Não terminados</string>
+<string name="songs" formatted="false">Músicas</string>
+<string name="albums" formatted="false">Álbuns</string>
+<string name="artists" formatted="false">Artistas</string>
+<string name="favs" formatted="false">Favoritos</string>
+<string name="playlists" formatted="false">Playlists</string>
+<string name="videos" formatted="false">Vídeos</string>
+<string name="music" formatted="false">Música</string>
+<string name="search" formatted="false">Buscar</string>
+<string name="sort" formatted="false">Ordenar</string>
+<string name="more" formatted="false">Mais</string>
+<string name="allow" formatted="false">Permitir acesso</string>
+<string name="play_pause" formatted="false">Reproduzir ou pausar</string>
+<string name="next" formatted="false">Próxima</string>
+<string name="prev" formatted="false">Anterior</string>
+<string name="back" formatted="false">Voltar</string>
+<string name="new_list" formatted="false">Nova playlist</string>
+<string name="shuffle_all" formatted="false">Tudo aleatório</string>
+<string name="loading" formatted="false">Carregando…</string>
+<string name="no_match" formatted="false">Nada encontrado</string>
+<string name="need_perm" formatted="false">O Zappo precisa de permissão para mostrar os vídeos e as músicas do seu telefone</string>
+<string name="fav_empty" formatted="false">Adicione favoritos no menu ao lado de uma música</string>
+<string name="unfin_empty" formatted="false">Os vídeos que você parar no meio aparecem aqui</string>
+<string name="no_songs" formatted="false">Não há músicas neste telefone</string>
+<string name="no_videos" formatted="false">Não há vídeos neste telefone</string>
+<string name="about_text" formatted="false">Player de vídeo e música sem anúncios. Não coleta seus dados.</string>
+<string name="newest" formatted="false">Mais recentes</string>
+<string name="name" formatted="false">Nome</string>
+<string name="longest" formatted="false">Mais longos</string>
+<string name="largest" formatted="false">Maiores</string>
+<string name="open_file" formatted="false">Abrir um arquivo</string>
+<string name="open_link" formatted="false">Reproduzir um link</string>
+<string name="play" formatted="false">Reproduzir</string>
+<string name="sleep" formatted="false">Timer de sono</string>
+<string name="refresh" formatted="false">Atualizar biblioteca</string>
+<string name="about" formatted="false">Sobre</string>
+<string name="no_fm" formatted="false">Nenhum gerenciador de arquivos encontrado</string>
+<string name="open_source" formatted="false">Código aberto</string>
+<string name="language" formatted="false">Idioma</string>
+<string name="system_lang" formatted="false">Idioma do telefone</string>
+<string name="deleted" formatted="false">Excluído</string>
+<string name="create" formatted="false">Criar</string>
+<string name="play_next" formatted="false">Reproduzir a seguir</string>
+<string name="add_queue" formatted="false">Adicionar à fila</string>
+<string name="fav_add" formatted="false">Adicionar aos favoritos</string>
+<string name="fav_rem" formatted="false">Remover dos favoritos</string>
+<string name="add_list" formatted="false">Adicionar à playlist</string>
+<string name="remove_list" formatted="false">Remover desta playlist</string>
+<string name="delete_list" formatted="false">Excluir playlist</string>
+<string name="share" formatted="false">Compartilhar</string>
+<string name="info" formatted="false">Detalhes</string>
+<string name="delete" formatted="false">Excluir do telefone</string>
+<string name="from_start" formatted="false">Reproduzir do início</string>
+<string name="audio_only" formatted="false">Somente áudio</string>
+<string name="added" formatted="false">Adicionado</string>
+<string name="file" formatted="false">Arquivo</string>
+<string name="folder" formatted="false">Pasta</string>
+<string name="artist" formatted="false">Artista</string>
+<string name="album" formatted="false">Álbum</string>
+<string name="resolution" formatted="false">Resolução</string>
+<string name="length" formatted="false">Duração</string>
+<string name="size" formatted="false">Tamanho</string>
+<string name="date" formatted="false">Data</string>
+<string name="delete_ask" formatted="false">Excluir “%s” para sempre?</string>
+<string name="yes_delete" formatted="false">Excluir</string>
+<string name="cancel" formatted="false">Cancelar</string>
+<string name="delete_fail" formatted="false">Não foi possível excluir</string>
+<string name="cant_play" formatted="false">Não é possível reproduzir este arquivo</string>
+<string name="cant_open" formatted="false">Não é possível abrir o arquivo ou link</string>
+<string name="now_playing" formatted="false">Tocando agora</string>
+<string name="queue" formatted="false">Fila</string>
+<string name="shuffle" formatted="false">Aleatório</string>
+<string name="repeat" formatted="false">Repetir</string>
+<string name="speed" formatted="false">Velocidade</string>
+<string name="timer" formatted="false">Timer</string>
+<string name="subtitles" formatted="false">Legendas</string>
+<string name="audio_track" formatted="false">Faixa de áudio</string>
+<string name="lock" formatted="false">Bloquear</string>
+<string name="unlock" formatted="false">Desbloquear</string>
+<string name="rotate" formatted="false">Girar</string>
+<string name="fit" formatted="false">Ajustar</string>
+<string name="crop" formatted="false">Cortar</string>
+<string name="stretch" formatted="false">Esticar</string>
+<string name="audio" formatted="false">Áudio</string>
+<string name="popup" formatted="false">Pop-up</string>
+<string name="screenshot" formatted="false">Captura</string>
+<string name="start_over" formatted="false">Começar de novo</string>
+<string name="ab_a" formatted="false">Início marcado. Toque em A-B de novo no ponto final</string>
+<string name="ab_more" formatted="false">Escolha um ponto depois do início</string>
+<string name="ab_on" formatted="false">Esta parte vai se repetir</string>
+<string name="ab_off" formatted="false">Repetição A-B desativada</string>
+<string name="sw" formatted="false">Decodificador por software</string>
+<string name="hw" formatted="false">Decodificador por hardware</string>
+<string name="bg_audio" formatted="false">O áudio continuará em segundo plano</string>
+<string name="no_pip" formatted="false">A janela pop-up não funciona neste telefone</string>
+<string name="shot_fail" formatted="false">Não foi possível capturar a tela</string>
+<string name="shot_ok" formatted="false">Salvo na galeria</string>
+<string name="auto_popup" formatted="false">Pop-up ao sair</string>
+<string name="on" formatted="false">Ligado</string>
+<string name="off" formatted="false">Desligado</string>
+<string name="none" formatted="false">Nenhum</string>
+<string name="external" formatted="false">Arquivo externo</string>
+<string name="track" formatted="false">Faixa</string>
+<string name="no_audio" formatted="false">Este vídeo não tem áudio</string>
+<string name="open_sub" formatted="false">Abrir arquivo de legenda</string>
+<string name="text_size" formatted="false">Tamanho do texto</string>
+<string name="text_color" formatted="false">Cor do texto</string>
+<string name="sub_time" formatted="false">Sincronizar legenda</string>
+<string name="white" formatted="false">Branco</string>
+<string name="yellow" formatted="false">Amarelo</string>
+<string name="green" formatted="false">Verde</string>
+<string name="sky" formatted="false">Azul-claro</string>
+<string name="earlier" formatted="false">Antes</string>
+<string name="later" formatted="false">Depois</string>
+<string name="pick_sub" formatted="false">Escolha um arquivo SRT, ASS ou VTT</string>
+<string name="sub_added" formatted="false">Legenda adicionada</string>
+<string name="mins" formatted="false">%s min</string>
+<string name="settings" formatted="false">Configurações</string>
+<string name="list" formatted="false">Lista</string>
+<string name="player" formatted="false">Player</string>
+<string name="decoder" formatted="false">Decodificador</string>
+<string name="general" formatted="false">Geral</string>
+<string name="development" formatted="false">Desenvolvimento</string>
+<string name="app" formatted="false">Aplicativo</string>
+<string name="theme" formatted="false">Tema</string>
+<string name="adaptive" formatted="false">Adaptável</string>
+<string name="light" formatted="false">Claro</string>
+<string name="dark" formatted="false">Escuro</string>
+<string name="classic" formatted="false">Clássico</string>
+<string name="main_color" formatted="false">Cor principal</string>
+<string name="thumbs" formatted="false">Mostrar imagens</string>
+<string name="details" formatted="false">Mostrar detalhes do arquivo</string>
+<string name="resume" formatted="false">Continuar de onde parou</string>
+<string name="auto_next" formatted="false">Reproduzir o próximo automaticamente</string>
+<string name="skip_step" formatted="false">Salto com toque duplo</string>
+<string name="hold_speed" formatted="false">Velocidade ao segurar</string>
+<string name="gest_vol" formatted="false">Deslizar para o volume</string>
+<string name="gest_bright" formatted="false">Deslizar para o brilho</string>
+<string name="gest_seek" formatted="false">Deslizar para avançar no vídeo</string>
+<string name="gest_zoom" formatted="false">Pinçar para ampliar</string>
+<string name="orientation" formatted="false">Orientação da tela</string>
+<string name="auto" formatted="false">Automática</string>
+<string name="landscape" formatted="false">Horizontal</string>
+<string name="portrait" formatted="false">Vertical</string>
+<string name="customize" formatted="false">Escolher botões</string>
+<string name="preview" formatted="false">Prévia ao avançar</string>
+<string name="boost" formatted="false">Reforço de volume</string>
+<string name="effects" formatted="false">Efeitos</string>
+<string name="surround" formatted="false">Surround</string>
+<string name="skip_silence" formatted="false">Pular silêncio</string>
+<string name="unplug" formatted="false">Pausar ao tirar os fones</string>
+<string name="sub_show" formatted="false">Mostrar legendas automaticamente</string>
+<string name="sub_bg" formatted="false">Fundo atrás do texto</string>
+<string name="clear_history" formatted="false">Limpar histórico</string>
+<string name="done" formatted="false">Pronto</string>
+<string name="reset" formatted="false">Redefinir configurações</string>
+<string name="reset_ask" formatted="false">Redefinir todas as configurações? Seus vídeos e músicas não mudam</string>
+<string name="stats" formatted="false">Mostrar dados do vídeo na tela</string>
+<string name="copy_info" formatted="false">Copiar dados do telefone e do app</string>
+<string name="copied" formatted="false">Copiado</string>
+<string name="clear_cache" formatted="false">Limpar imagens salvas</string>
+<string name="auto_update" formatted="false">Buscar atualizações automaticamente</string>
+<string name="made_by" formatted="false">Criado por</string>
+<string name="email" formatted="false">E-mail</string>
+<string name="report" formatted="false">Relatar um problema</string>
+<string name="license" formatted="false">Licença</string>
+<string name="version" formatted="false">Versão</string>
+<string name="how_to" formatted="false">Como usar</string>
+<string name="faq" formatted="false">Perguntas frequentes</string>
+<string name="check_update" formatted="false">Buscar atualizações</string>
+<string name="checking" formatted="false">Buscando…</string>
+<string name="latest" formatted="false">Você tem a versão mais recente</string>
+<string name="update_ready" formatted="false">A versão %s está disponível</string>
+<string name="update_now" formatted="false">Baixar e instalar</string>
+<string name="downloading" formatted="false">Baixando…</string>
+<string name="update_fail" formatted="false">Não foi possível atualizar. Verifique a internet e tente de novo</string>
+<string name="install_perm" formatted="false">Permita que o Zappo instale apps e toque em atualizar de novo</string>
+<string name="website" formatted="false">Site</string>
+<string name="bin" formatted="false">Lixeira</string>
+<string name="bin_empty" formatted="false">A lixeira está vazia</string>
+<string name="select_all" formatted="false">Selecionar tudo</string>
+<string name="restore" formatted="false">Restaurar</string>
+<string name="delete_forever" formatted="false">Excluir para sempre</string>
+<string name="selected" formatted="false">%s selecionados</string>
+<string name="delete_n_ask" formatted="false">Excluir os itens selecionados para sempre?</string>
+<string name="moved_bin" formatted="false">Movido para a lixeira</string>
+<string name="move_fail" formatted="false">Não foi possível mover o arquivo</string>
+<string name="restored" formatted="false">Restaurado</string>
+<string name="locked" formatted="false">Pasta trancada</string>
+<string name="lock_add" formatted="false">Mover para a pasta trancada</string>
+<string name="lock_empty" formatted="false">Os arquivos que você trancar aparecem aqui</string>
+<string name="lock_warn" formatted="false">Os arquivos trancados ficam dentro do Zappo. Se você desinstalar o Zappo ou limpar os dados dele, eles se perdem. Um PIN esquecido não pode ser recuperado</string>
+<string name="pin_new" formatted="false">Escolha um PIN de pelo menos 4 dígitos</string>
+<string name="pin_again" formatted="false">Digite o PIN de novo</string>
+<string name="pin_enter" formatted="false">Digite seu PIN</string>
+<string name="pin_wrong" formatted="false">PIN incorreto</string>
+<string name="pin_wait" formatted="false">Muitas tentativas. Espere 30 segundos</string>
+<string name="pin_change" formatted="false">Mudar PIN</string>
+<string name="moving" formatted="false">Movendo…</string>
+<string name="use_bin" formatted="false">Usar a lixeira</string>
+<string name="go_on" formatted="false">Continuar</string>
+<string name="add" formatted="false">Adicionar</string>
+<string name="night" formatted="false">Modo noturno</string>
+<string name="mute" formatted="false">Sem som</string>
+<string name="floating" formatted="false">Janela flutuante</string>
+<string name="overlay_perm" formatted="false">Permita que o Zappo apareça sobre outros apps e tente de novo</string>
+<string name="bookmarks" formatted="false">Marcadores</string>
+<string name="bookmark_add" formatted="false">Adicionar marcador aqui</string>
+<string name="lyrics" formatted="false">Letra</string>
+<string name="lyrics_none" formatted="false">Esta música não tem letra. Você pode abrir seu próprio arquivo LRC</string>
+<string name="lyrics_open" formatted="false">Abrir arquivo LRC</string>
+<string name="close" formatted="false">Fechar</string>
+<string name="tools" formatted="false">Ferramentas</string>
+<string name="network" formatted="false">Rede local</string>
+<string name="add_server" formatted="false">Adicionar servidor</string>
+<string name="scan" formatted="false">Procurar servidores</string>
+<string name="scanning" formatted="false">Procurando na sua rede…</string>
+<string name="scan_none" formatted="false">Nenhum servidor encontrado</string>
+<string name="address" formatted="false">Endereço do servidor</string>
+<string name="port" formatted="false">Porta</string>
+<string name="user" formatted="false">Usuário</string>
+<string name="password" formatted="false">Senha</string>
+<string name="anonymous" formatted="false">Entrar sem conta</string>
+<string name="server_name" formatted="false">Nome</string>
+<string name="path" formatted="false">Caminho</string>
+<string name="mode" formatted="false">Modo</string>
+<string name="active" formatted="false">Ativo</string>
+<string name="passive" formatted="false">Passivo</string>
+<string name="encoding" formatted="false">Codificação</string>
+<string name="security" formatted="false">Modo de segurança</string>
+<string name="explicit" formatted="false">Explícito</string>
+<string name="implicit" formatted="false">Implícito</string>
+<string name="key_login" formatted="false">Entrar com uma chave</string>
+<string name="key_pick" formatted="false">Escolher arquivo da chave</string>
+<string name="connect" formatted="false">Conectar</string>
+<string name="connecting" formatted="false">Conectando…</string>
+<string name="net_fail" formatted="false">Não foi possível conectar. Verifique o endereço e o Wi-Fi</string>
+<string name="login_fail" formatted="false">Usuário ou senha incorretos</string>
+<string name="id_changed" formatted="false">A identidade deste servidor mudou. Conecte só se souber o motivo</string>
+<string name="trust" formatted="false">Confiar na nova identidade</string>
+<string name="edit" formatted="false">Editar</string>
+<string name="remove" formatted="false">Remover</string>
+<string name="empty_folder" formatted="false">Não há vídeos nem músicas aqui</string>
+<string name="no_servers" formatted="false">Adicione um servidor para reproduzir do computador ou NAS</string>
+<string name="h1" formatted="false">Toque em Vídeos ou Música no topo para escolher uma seção.</string>
+<string name="h2" formatted="false">Em um vídeo, deslize para cima ou para baixo à direita para o volume e à esquerda para o brilho.</string>
+<string name="h3" formatted="false">Deslize para os lados para avançar no vídeo. Toque duas vezes nas laterais para pular.</string>
+<string name="h4" formatted="false">Use dois dedos para aumentar ou diminuir a imagem.</string>
+<string name="h5" formatted="false">Toque nos três pontos ao lado de um arquivo para compartilhar, excluir, trancar ou adicionar a uma playlist.</string>
+<string name="h6" formatted="false">No menu do topo ficam as configurações, a lixeira, a pasta trancada e a rede local.</string>
+<string name="q1" formatted="false">Por que meu vídeo não está na lista?</string>
+<string name="a1" formatted="false">Veja se o Zappo tem acesso aos vídeos e músicas e toque em Atualizar biblioteca no menu.</string>
+<string name="q2" formatted="false">O vídeo trava ou não tem imagem. O que faço?</string>
+<string name="a2" formatted="false">Nas ferramentas do player, troque o decodificador entre HW e SW.</string>
+<string name="q3" formatted="false">Para onde vão os arquivos excluídos?</string>
+<string name="a3" formatted="false">Para a lixeira. No Android 11 ou mais novo, o telefone os apaga após 30 dias.</string>
+<string name="q4" formatted="false">Como recebo novas versões?</string>
+<string name="a4" formatted="false">Toque em Buscar atualizações nas Configurações. O telefone pede que você confirme a instalação.</string>
+<string name="q5" formatted="false">O Zappo coleta meus dados?</string>
+<string name="a5" formatted="false">Não. Ele usa a internet só para os links que você reproduz, seus servidores e as atualizações.</string>
+</resources>

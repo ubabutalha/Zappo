@@ -12,7 +12,7 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     env:
-      VERSION: 1.${{ github.run_number }}
+      VERSION: 2.${{ github.run_number }}
       GH_TOKEN: ${{ github.token }}
       ZAPPO_KEY: ${{ secrets.ZAPPO_KEY }}
     steps:
@@ -33,7 +33,7 @@ jobs:
       - name: Build
         run: |
           chmod +x gradlew
-          ./gradlew assembleRelease -PverCode=$((GITHUB_RUN_NUMBER + 1)) -PverName=$VERSION
+          ./gradlew assembleRelease -PverCode=$((GITHUB_RUN_NUMBER + 100)) -PverName=$VERSION
           cp app/build/outputs/apk/release/app-release.apk Zappo.apk
       - name: Create versioned release
         if: steps.key.outputs.signed == 'yes'
@@ -45,11 +45,13 @@ jobs:
           mkdir out && cp -r site/. out/ && touch out/.nojekyll
           if [ "$SIGNED" = yes ]; then
             cp Zappo.apk out/
-            printf '{"version":"%s","date":"%s"}' "$VERSION" "$(date -u +%F)" > out/version.json
+            printf '{"version":"%s","date":"%s","sha256":"%s"}' "$VERSION" "$(date -u +%F)" "$(sha256sum Zappo.apk | cut -d' ' -f1)" > out/version.json
           else
             git fetch --depth 1 origin gh-pages
             git show FETCH_HEAD:Zappo.apk > out/Zappo.apk
             git show FETCH_HEAD:version.json > out/version.json
+            V=$(python3 -c "import json;print(json.load(open('out/version.json'))['version'])")
+            gh release view "v$V" >/dev/null 2>&1 || gh release create "v$V" out/Zappo.apk --target "$GITHUB_SHA" --title "Zappo $V" --generate-notes
           fi
           cd out && git init -q -b gh-pages && git add -A
           git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -qm "Publish website"

@@ -11,8 +11,8 @@ public class MusicService extends MediaSessionService {
     super.onCreate(); player = Engine.build(this, null, false); eq = new Eq(player.getAudioSessionId());
     player.setRepeatMode(App.prefs.getInt("rep", Player.REPEAT_MODE_ALL)); player.setShuffleModeEnabled(App.prefs.getBoolean("shuf", false));
     player.addListener(new Player.Listener() {
-      int fails;
-      @Override public void onPlayerError(PlaybackException e) { U.toast("এই ফাইলটি চালানো যাচ্ছে না"); if (++fails < 4 && player.hasNextMediaItem()) { player.seekToNextMediaItem(); player.prepare(); player.play(); } }
+      int fails; @Override public void onMediaItemTransition(MediaItem m, int r) { if (r != Player.MEDIA_ITEM_TRANSITION_REASON_REPEAT) a = b = -1; }
+      @Override public void onPlayerError(PlaybackException e) { U.toast(T.s(R.string.cant_play)); if (++fails < 4 && player.hasNextMediaItem()) { player.seekToNextMediaItem(); player.prepare(); player.play(); } }
       @Override public void onIsPlayingChanged(boolean p) { if (p) fails = 0; }
       @Override public void onRepeatModeChanged(int m) { App.prefs.edit().putInt("rep", m).apply(); }
       @Override public void onShuffleModeEnabledChanged(boolean s) { App.prefs.edit().putBoolean("shuf", s).apply(); }
@@ -36,7 +36,8 @@ public class MusicService extends MediaSessionService {
   }
   static void add(Item i, boolean next) {
     if (player == null || player.getMediaItemCount() == 0) { play(Collections.singletonList(i), 0, 0, null); return; }
-    int k = next ? player.getCurrentMediaItemIndex() + 1 : player.getMediaItemCount(); queue.add(k, i); player.addMediaSource(k, Engine.source(App.me, i.media(), Engine.odd(i.name))); U.toast(next ? "এরপর বাজবে" : "তালিকায় যোগ হয়েছে");
+    int k = next ? player.getCurrentMediaItemIndex() + 1 : player.getMediaItemCount(); queue.add(k, i); player.addMediaSource(k, Engine.source(App.me, i.media(), Engine.odd(i.name))); U.toast(T.s(R.string.added));
   }
+  static long a = -1, b = -1;
   static Item current() { return player == null || player.getMediaItemCount() == 0 || player.getCurrentMediaItemIndex() >= queue.size() ? null : queue.get(player.getCurrentMediaItemIndex()); }
 }

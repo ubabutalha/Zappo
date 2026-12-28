@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="flat" formatted="false">یکنواخت</string>
+<string name="bass" formatted="false">بم</string>
+<string name="vocal" formatted="false">آواز</string>
+<string name="rock" formatted="false">راک</string>
+<string name="pop" formatted="false">پاپ</string>
+<string name="treble" formatted="false">زیر</string>
+<string name="eq" formatted="false">اکولایزر</string>
+<string name="eq_first" formatted="false">اول چیزی پخش کنید، سپس اکولایزر را باز کنید</string>
+<string name="eq_no" formatted="false">اکولایزر در این گوشی کار نمی‌کند</string>
+<string name="storage" formatted="false">حافظهٔ گوشی</string>
+<string name="unknown" formatted="false">هنرمند ناشناس</string>
+<string name="folders" formatted="false">پوشه‌ها</string>
+<string name="all_videos" formatted="false">همهٔ ویدیوها</string>
+<string name="unfinished" formatted="false">ناتمام</string>
+<string name="songs" formatted="false">آهنگ‌ها</string>
+<string name="albums" formatted="false">آلبوم‌ها</string>
+<string name="artists" formatted="false">هنرمندان</string>
+<string name="favs" formatted="false">برگزیده‌ها</string>
+<string name="playlists" formatted="false">فهرست‌های پخش</string>
+<string name="videos" formatted="false">ویدیوها</string>
+<string name="music" formatted="false">موسیقی</string>
+<string name="search" formatted="false">جستجو</string>
+<string name="sort" formatted="false">مرتب‌سازی</string>
+<string name="more" formatted="false">بیشتر</string>
+<string name="allow" formatted="false">اجازهٔ دسترسی</string>
+<string name="play_pause" formatted="false">پخش یا مکث</string>
+<string name="next" formatted="false">بعدی</string>
+<string name="prev" formatted="false">قبلی</string>
+<string name="back" formatted="false">بازگشت</string>
+<string name="new_list" formatted="false">فهرست پخش جدید</string>
+<string name="shuffle_all" formatted="false">پخش تصادفی همه</string>
+<string name="loading" formatted="false">در حال بارگیری…</string>
+<string name="no_match" formatted="false">چیزی پیدا نشد</string>
+<string name="need_perm" formatted="false">Zappo برای نمایش ویدیوها و موسیقی گوشی شما به اجازه نیاز دارد</string>
+<string name="fav_empty" formatted="false">از منوی کنار آهنگ به برگزیده‌ها اضافه کنید</string>
+<string name="unfin_empty" formatted="false">ویدیوهایی که نیمه‌کاره رها کنید اینجا می‌آیند</string>
+<string name="no_songs" formatted="false">آهنگی در این گوشی نیست</string>
+<string name="no_videos" formatted="false">ویدیویی در این گوشی نیست</string>
+<string name="about_text" formatted="false">پخش‌کنندهٔ ویدیو و موسیقی بدون تبلیغات. اطلاعات شما را جمع‌آوری نمی‌کند.</string>
+<string name="newest" formatted="false">جدیدترین</string>
+<string name="name" formatted="false">نام</string>
+<string name="longest" formatted="false">طولانی‌ترین</string>
+<string name="largest" formatted="false">بزرگ‌ترین</string>
+<string name="open_file" formatted="false">باز کردن فایل</string>
+<string name="open_link" formatted="false">پخش پیوند</string>
+<string name="play" formatted="false">پخش</string>
+<string name="sleep" formatted="false">زمان‌سنج خواب</string>
+<string name="refresh" formatted="false">تازه‌سازی کتابخانه</string>
+<string name="about" formatted="false">دربارهٔ برنامه</string>
+<string name="no_fm" formatted="false">مدیر فایل پیدا نشد</string>
+<string name="open_source" formatted="false">متن‌باز</string>
+<string name="language" formatted="false">زبان</string>
+<string name="system_lang" formatted="false">زبان گوشی</string>
+<string name="deleted" formatted="false">حذف شد</string>
+<string name="create" formatted="false">ایجاد</string>
+<string name="play_next" formatted="false">پخش بعد از این</string>
+<string name="add_queue" formatted="false">افزودن به صف</string>
+<string name="fav_add" formatted="false">افزودن به برگزیده‌ها</string>
+<string name="fav_rem" formatted="false">حذف از برگزیده‌ها</string>
+<string name="add_list" formatted="false">افزودن به فهرست پخش</string>
+<string name="remove_list" formatted="false">حذف از این فهرست پخش</string>
+<string name="delete_list" formatted="false">حذف فهرست پخش</string>
+<string name="share" formatted="false">هم‌رسانی</string>
+<string name="info" formatted="false">جزئیات</string>
+<string name="delete" formatted="false">حذف از گوشی</string>
+<string name="from_start" formatted="false">پخش از ابتدا</string>
+<string name="audio_only" formatted="false">فقط پخش صدا</string>
+<string name="added" formatted="false">اضافه شد</string>
+<string name="file" formatted="false">فایل</string>
+<string name="folder" formatted="false">پوشه</string>
+<string name="artist" formatted="false">هنرمند</string>
+<string name="album" formatted="false">آلبوم</string>
+<string name="resolution" formatted="false">وضوح</string>
+<string name="length" formatted="false">مدت</string>
+<string name="size" formatted="false">حجم</string>
+<string name="date" formatted="false">تاریخ</string>
+<string name="delete_ask" formatted="false">“%s” برای همیشه حذف شود؟</string>
+<string name="yes_delete" formatted="false">حذف</string>
+<string name="cancel" formatted="false">لغو</string>
+<string name="delete_fail" formatted="false">حذف نشد</string>
+<string name="cant_play" formatted="false">این فایل پخش نمی‌شود</string>
+<string name="cant_open" formatted="false">فایل یا پیوند باز نمی‌شود</string>
+<string name="now_playing" formatted="false">در حال پخش</string>
+<string name="queue" formatted="false">صف پخش</string>
+<string name="shuffle" formatted="false">تصادفی</string>
+<string name="repeat" formatted="false">تکرار</string>
+<string name="speed" formatted="false">سرعت</string>
+<string name="timer" formatted="false">زمان‌سنج</string>
+<string name="subtitles" formatted="false">زیرنویس</string>
+<string name="audio_track" formatted="false">ترک صدا</string>
+<string name="lock" formatted="false">قفل</string>
+<string name="unlock" formatted="false">باز کردن قفل</string>
+<string name="rotate" formatted="false">چرخش</string>
+<string name="fit" formatted="false">متناسب</string>
+<string name="crop" formatted="false">برش</string>
+<string name="stretch" formatted="false">کشیده</string>
+<string name="audio" formatted="false">صدا</string>
+<string name="popup" formatted="false">پنجرهٔ شناور</string>
+<string name="screenshot" formatted="false">عکس صفحه</string>
+<string name="start_over" formatted="false">شروع از ابتدا</string>
+<string name="ab_a" formatted="false">نقطهٔ شروع تعیین شد. در نقطهٔ پایان دوباره A-B را بزنید</string>
+<string name="ab_more" formatted="false">نقطه‌ای بعد از شروع انتخاب کنید</string>
+<string name="ab_on" formatted="false">این بخش تکرار می‌شود</string>
+<string name="ab_off" formatted="false">تکرار A-B خاموش است</string>
+<string name="sw" formatted="false">رمزگشای نرم‌افزاری</string>
+<string name="hw" formatted="false">رمزگشای سخت‌افزاری</string>
+<string name="bg_audio" formatted="false">صدا در پس‌زمینه ادامه می‌یابد</string>
+<string name="no_pip" formatted="false">پنجرهٔ شناور در این گوشی کار نمی‌کند</string>
+<string name="shot_fail" formatted="false">عکس صفحه گرفته نشد</string>
+<string name="shot_ok" formatted="false">در گالری ذخیره شد</string>
+<string name="auto_popup" formatted="false">پنجرهٔ شناور هنگام خروج</string>
+<string name="on" formatted="false">روشن</string>
+<string name="off" formatted="false">خاموش</string>
+<string name="none" formatted="false">هیچ</string>
+<string name="external" formatted="false">فایل خارجی</string>
+<string name="track" formatted="false">ترک</string>
+<string name="no_audio" formatted="false">این ویدیو صدا ندارد</string>
+<string name="open_sub" formatted="false">باز کردن فایل زیرنویس</string>
+<string name="text_size" formatted="false">اندازهٔ متن</string>
+<string name="text_color" formatted="false">رنگ متن</string>
+<string name="sub_time" formatted="false">زمان‌بندی زیرنویس</string>
+<string name="white" formatted="false">سفید</string>
+<string name="yellow" formatted="false">زرد</string>
+<string name="green" formatted="false">سبز</string>
+<string name="sky" formatted="false">آبی آسمانی</string>
+<string name="earlier" formatted="false">زودتر</string>
+<string name="later" formatted="false">دیرتر</string>
+<string name="pick_sub" formatted="false">یک فایل SRT، ASS یا VTT انتخاب کنید</string>
+<string name="sub_added" formatted="false">زیرنویس اضافه شد</string>
+<string name="mins" formatted="false">%s دقیقه</string>
+<string name="settings" formatted="false">تنظیمات</string>
+<string name="list" formatted="false">فهرست</string>
+<string name="player" formatted="false">پخش‌کننده</string>
+<string name="decoder" formatted="false">رمزگشا</string>
+<string name="general" formatted="false">عمومی</string>
+<string name="development" formatted="false">توسعه</string>
+<string name="app" formatted="false">برنامه</string>
+<string name="theme" formatted="false">پوسته</string>
+<string name="adaptive" formatted="false">هماهنگ با گوشی</string>
+<string name="light" formatted="false">روشن</string>
+<string name="dark" formatted="false">تیره</string>
+<string name="classic" formatted="false">کلاسیک</string>
+<string name="main_color" formatted="false">رنگ اصلی</string>
+<string name="thumbs" formatted="false">نمایش تصویرها</string>
+<string name="details" formatted="false">نمایش جزئیات فایل</string>
+<string name="resume" formatted="false">ادامه از جایی که ماندید</string>
+<string name="auto_next" formatted="false">پخش خودکار بعدی</string>
+<string name="skip_step" formatted="false">مقدار پرش با دو ضربه</string>
+<string name="hold_speed" formatted="false">سرعت هنگام نگه‌داشتن</string>
+<string name="gest_vol" formatted="false">کشیدن برای صدا</string>
+<string name="gest_bright" formatted="false">کشیدن برای روشنایی</string>
+<string name="gest_seek" formatted="false">کشیدن برای جابه‌جایی در ویدیو</string>
+<string name="gest_zoom" formatted="false">بزرگ‌نمایی با دو انگشت</string>
+<string name="orientation" formatted="false">جهت صفحه</string>
+<string name="auto" formatted="false">خودکار</string>
+<string name="landscape" formatted="false">افقی</string>
+<string name="portrait" formatted="false">عمودی</string>
+<string name="customize" formatted="false">انتخاب دکمه‌ها</string>
+<string name="preview" formatted="false">پیش‌نمایش هنگام جابه‌جایی</string>
+<string name="boost" formatted="false">تقویت صدا</string>
+<string name="effects" formatted="false">جلوه‌ها</string>
+<string name="surround" formatted="false">صدای فراگیر</string>
+<string name="skip_silence" formatted="false">رد کردن سکوت</string>
+<string name="unplug" formatted="false">مکث با جدا شدن هدفون</string>
+<string name="sub_show" formatted="false">نمایش خودکار زیرنویس</string>
+<string name="sub_bg" formatted="false">پس‌زمینهٔ متن</string>
+<string name="clear_history" formatted="false">پاک کردن سابقهٔ تماشا</string>
+<string name="done" formatted="false">انجام شد</string>
+<string name="reset" formatted="false">بازنشانی تنظیمات</string>
+<string name="reset_ask" formatted="false">همهٔ تنظیمات بازنشانی شود؟ ویدیوها و موسیقی شما دست‌نخورده می‌ماند</string>
+<string name="stats" formatted="false">نمایش اطلاعات ویدیو روی صفحه</string>
+<string name="copy_info" formatted="false">کپی اطلاعات گوشی و برنامه</string>
+<string name="copied" formatted="false">کپی شد</string>
+<string name="clear_cache" formatted="false">پاک کردن تصویرهای ذخیره‌شده</string>
+<string name="auto_update" formatted="false">بررسی خودکار به‌روزرسانی</string>
+<string name="made_by" formatted="false">سازنده</string>
+<string name="email" formatted="false">ایمیل</string>
+<string name="report" formatted="false">گزارش مشکل</string>
+<string name="license" formatted="false">مجوز</string>
+<string name="version" formatted="false">نسخه</string>
+<string name="how_to" formatted="false">راهنمای استفاده</string>
+<string name="faq" formatted="false">پرسش‌های رایج</string>
+<string name="check_update" formatted="false">بررسی به‌روزرسانی</string>
+<string name="checking" formatted="false">در حال بررسی…</string>
+<string name="latest" formatted="false">آخرین نسخه را دارید</string>
+<string name="update_ready" formatted="false">نسخهٔ %s آماده است</string>
+<string name="update_now" formatted="false">دریافت و نصب</string>
+<string name="downloading" formatted="false">در حال دریافت…</string>
+<string name="update_fail" formatted="false">به‌روزرسانی نشد. اینترنت را بررسی و دوباره امتحان کنید</string>
+<string name="install_perm" formatted="false">به Zappo اجازهٔ نصب برنامه بدهید، سپس دوباره به‌روزرسانی را بزنید</string>
+<string name="website" formatted="false">وب‌سایت</string>
+<string name="bin" formatted="false">سطل بازیافت</string>
+<string name="bin_empty" formatted="false">سطل بازیافت خالی است</string>
+<string name="select_all" formatted="false">انتخاب همه</string>
+<string name="restore" formatted="false">بازگرداندن</string>
+<string name="delete_forever" formatted="false">حذف همیشگی</string>
+<string name="selected" formatted="false">%s انتخاب شد</string>
+<string name="delete_n_ask" formatted="false">موارد انتخاب‌شده برای همیشه حذف شود؟</string>
+<string name="moved_bin" formatted="false">به سطل بازیافت رفت</string>
+<string name="move_fail" formatted="false">فایل جابه‌جا نشد</string>
+<string name="restored" formatted="false">بازگردانده شد</string>
+<string name="locked" formatted="false">پوشهٔ قفل‌شده</string>
+<string name="lock_add" formatted="false">انتقال به پوشهٔ قفل‌شده</string>
+<string name="lock_empty" formatted="false">فایل‌های قفل‌شده اینجا می‌آیند</string>
+<string name="lock_warn" formatted="false">فایل‌های قفل‌شده داخل Zappo می‌مانند. اگر Zappo را حذف یا داده‌هایش را پاک کنید از بین می‌روند. پین فراموش‌شده بازیابی نمی‌شود</string>
+<string name="pin_new" formatted="false">یک پین دست‌کم ۴ رقمی انتخاب کنید</string>
+<string name="pin_again" formatted="false">پین را دوباره وارد کنید</string>
+<string name="pin_enter" formatted="false">پین خود را وارد کنید</string>
+<string name="pin_wrong" formatted="false">پین اشتباه است</string>
+<string name="pin_wait" formatted="false">تلاش زیاد. ۳۰ ثانیه صبر کنید</string>
+<string name="pin_change" formatted="false">تغییر پین</string>
+<string name="moving" formatted="false">در حال انتقال…</string>
+<string name="use_bin" formatted="false">استفاده از سطل بازیافت</string>
+<string name="go_on" formatted="false">ادامه</string>
+<string name="add" formatted="false">افزودن</string>
+<string name="night" formatted="false">حالت شب</string>
+<string name="mute" formatted="false">بی‌صدا</string>
+<string name="floating" formatted="false">پنجرهٔ شناور آزاد</string>
+<string name="overlay_perm" formatted="false">به Zappo اجازهٔ نمایش روی برنامه‌های دیگر بدهید و دوباره امتحان کنید</string>
+<string name="bookmarks" formatted="false">نشانک‌ها</string>
+<string name="bookmark_add" formatted="false">افزودن نشانک در اینجا</string>
+<string name="lyrics" formatted="false">متن ترانه</string>
+<string name="lyrics_none" formatted="false">این آهنگ متن ندارد. می‌توانید فایل LRC خودتان را باز کنید</string>
+<string name="lyrics_open" formatted="false">باز کردن فایل LRC</string>
+<string name="close" formatted="false">بستن</string>
+<string name="tools" formatted="false">ابزارها</string>
+<string name="network" formatted="false">شبکهٔ محلی</string>
+<string name="add_server" formatted="false">افزودن سرور</string>
+<string name="scan" formatted="false">جستجوی سرور</string>
+<string name="scanning" formatted="false">در حال جستجوی شبکه…</string>
+<string name="scan_none" formatted="false">سروری پیدا نشد</string>
+<string name="address" formatted="false">نشانی سرور</string>
+<string name="port" formatted="false">درگاه</string>
+<string name="user" formatted="false">نام کاربری</string>
+<string name="password" formatted="false">گذرواژه</string>
+<string name="anonymous" formatted="false">ورود بدون حساب</string>
+<string name="server_name" formatted="false">نام</string>
+<string name="path" formatted="false">مسیر</string>
+<string name="mode" formatted="false">حالت</string>
+<string name="active" formatted="false">فعال</string>
+<string name="passive" formatted="false">غیرفعال</string>
+<string name="encoding" formatted="false">کدگذاری</string>
+<string name="security" formatted="false">حالت امنیت</string>
+<string name="explicit" formatted="false">صریح</string>
+<string name="implicit" formatted="false">ضمنی</string>
+<string name="key_login" formatted="false">ورود با کلید</string>
+<string name="key_pick" formatted="false">انتخاب فایل کلید</string>
+<string name="connect" formatted="false">اتصال</string>
+<string name="connecting" formatted="false">در حال اتصال…</string>
+<string name="net_fail" formatted="false">وصل نشد. نشانی و وای‌فای را بررسی کنید</string>
+<string name="login_fail" formatted="false">نام کاربری یا گذرواژه اشتباه است</string>
+<string name="id_changed" formatted="false">هویت این سرور تغییر کرده است. فقط اگر دلیلش را می‌دانید وصل شوید</string>
+<string name="trust" formatted="false">پذیرش هویت جدید</string>
+<string name="edit" formatted="false">ویرایش</string>
+<string name="remove" formatted="false">برداشتن</string>
+<string name="empty_folder" formatted="false">ویدیو یا موسیقی در اینجا نیست</string>
+<string name="no_servers" formatted="false">برای پخش از رایانه یا NAS یک سرور اضافه کنید</string>
+<string name="h1" formatted="false">در بالا ویدیوها یا موسیقی را بزنید تا بخش را انتخاب کنید.</string>
+<string name="h2" formatted="false">در ویدیو، سمت راست را بالا و پایین بکشید برای صدا و سمت چپ را برای روشنایی.</string>
+<string name="h3" formatted="false">به چپ و راست بکشید تا در ویدیو جابه‌جا شوید. برای پرش دو بار به کناره‌ها ضربه بزنید.</string>
+<string name="h4" formatted="false">با دو انگشت تصویر را بزرگ یا کوچک کنید.</string>
+<string name="h5" formatted="false">سه نقطهٔ کنار فایل را بزنید برای هم‌رسانی، حذف، قفل یا افزودن به فهرست پخش.</string>
+<string name="h6" formatted="false">منوی بالا تنظیمات، سطل بازیافت، پوشهٔ قفل‌شده و شبکهٔ محلی را دارد.</string>
+<string name="q1" formatted="false">چرا ویدیوی من در فهرست نیست؟</string>
+<string name="a1" formatted="false">بررسی کنید Zappo به ویدیوها و موسیقی دسترسی دارد، سپس در منو تازه‌سازی کتابخانه را بزنید.</string>
+<string name="q2" formatted="false">ویدیو گیر می‌کند یا تصویر ندارد. چه کنم؟</string>
+<string name="a2" formatted="false">در ابزارهای پخش‌کننده، رمزگشا را بین HW و SW عوض کنید.</string>
+<string name="q3" formatted="false">فایل‌های حذف‌شده کجا می‌روند؟</string>
+<string name="a3" formatted="false">به سطل بازیافت. در Android 11 و جدیدتر، گوشی آن‌ها را پس از ۳۰ روز پاک می‌کند.</string>
+<string name="q4" formatted="false">چگونه نسخهٔ جدید بگیرم؟</string>
+<string name="a4" formatted="false">در تنظیمات بررسی به‌روزرسانی را بزنید. گوشی از شما تأیید نصب می‌خواهد.</string>
+<string name="q5" formatted="false">آیا Zappo داده‌های من را جمع می‌کند؟</string>
+<string name="a5" formatted="false">نه. اینترنت فقط برای پیوندهایی که پخش می‌کنید، سرورهای خودتان و بررسی به‌روزرسانی است.</string>
+</resources>

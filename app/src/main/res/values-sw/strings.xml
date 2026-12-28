@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="flat" formatted="false">Sawa</string>
+<string name="bass" formatted="false">Besi</string>
+<string name="vocal" formatted="false">Sauti za waimbaji</string>
+<string name="rock" formatted="false">Rock</string>
+<string name="pop" formatted="false">Pop</string>
+<string name="treble" formatted="false">Trebo</string>
+<string name="eq" formatted="false">Kisawazishi</string>
+<string name="eq_first" formatted="false">Cheza kitu kwanza, kisha fungua kisawazishi</string>
+<string name="eq_no" formatted="false">Kisawazishi hakifanyi kazi kwenye simu hii</string>
+<string name="storage" formatted="false">Hifadhi ya simu</string>
+<string name="unknown" formatted="false">Msanii asiyejulikana</string>
+<string name="folders" formatted="false">Folda</string>
+<string name="all_videos" formatted="false">Video zote</string>
+<string name="unfinished" formatted="false">Hazijaisha</string>
+<string name="songs" formatted="false">Nyimbo</string>
+<string name="albums" formatted="false">Albamu</string>
+<string name="artists" formatted="false">Wasanii</string>
+<string name="favs" formatted="false">Vipendwa</string>
+<string name="playlists" formatted="false">Orodha za kucheza</string>
+<string name="videos" formatted="false">Video</string>
+<string name="music" formatted="false">Muziki</string>
+<string name="search" formatted="false">Tafuta</string>
+<string name="sort" formatted="false">Panga</string>
+<string name="more" formatted="false">Zaidi</string>
+<string name="allow" formatted="false">Ruhusu ufikiaji</string>
+<string name="play_pause" formatted="false">Cheza au sitisha</string>
+<string name="next" formatted="false">Inayofuata</string>
+<string name="prev" formatted="false">Iliyotangulia</string>
+<string name="back" formatted="false">Rudi</string>
+<string name="new_list" formatted="false">Orodha mpya</string>
+<string name="shuffle_all" formatted="false">Changanya zote</string>
+<string name="loading" formatted="false">Inapakia…</string>
+<string name="no_match" formatted="false">Hakuna kilichopatikana</string>
+<string name="need_perm" formatted="false">Zappo inahitaji ruhusa ili kuonyesha video na muziki kwenye simu yako</string>
+<string name="fav_empty" formatted="false">Ongeza vipendwa kutoka menyu iliyo kando ya wimbo</string>
+<string name="unfin_empty" formatted="false">Video ulizoacha katikati zitaonekana hapa</string>
+<string name="no_songs" formatted="false">Hakuna nyimbo kwenye simu hii</string>
+<string name="no_videos" formatted="false">Hakuna video kwenye simu hii</string>
+<string name="about_text" formatted="false">Kicheza video na muziki bila matangazo. Hakikusanyi data yako.</string>
+<string name="newest" formatted="false">Mpya kwanza</string>
+<string name="name" formatted="false">Jina</string>
+<string name="longest" formatted="false">Ndefu kwanza</string>
+<string name="largest" formatted="false">Kubwa kwanza</string>
+<string name="open_file" formatted="false">Fungua faili</string>
+<string name="open_link" formatted="false">Cheza kiungo</string>
+<string name="play" formatted="false">Cheza</string>
+<string name="sleep" formatted="false">Kipima muda cha kulala</string>
+<string name="refresh" formatted="false">Onyesha upya maktaba</string>
+<string name="about" formatted="false">Kuhusu</string>
+<string name="no_fm" formatted="false">Hakuna kidhibiti faili kilichopatikana</string>
+<string name="open_source" formatted="false">Programu huria</string>
+<string name="language" formatted="false">Lugha</string>
+<string name="system_lang" formatted="false">Lugha ya simu</string>
+<string name="deleted" formatted="false">Imefutwa</string>
+<string name="create" formatted="false">Unda</string>
+<string name="play_next" formatted="false">Cheza inayofuata</string>
+<string name="add_queue" formatted="false">Ongeza kwenye foleni</string>
+<string name="fav_add" formatted="false">Ongeza kwenye vipendwa</string>
+<string name="fav_rem" formatted="false">Ondoa kwenye vipendwa</string>
+<string name="add_list" formatted="false">Ongeza kwenye orodha</string>
+<string name="remove_list" formatted="false">Ondoa kwenye orodha hii</string>
+<string name="delete_list" formatted="false">Futa orodha</string>
+<string name="share" formatted="false">Shiriki</string>
+<string name="info" formatted="false">Maelezo</string>
+<string name="delete" formatted="false">Futa kwenye simu</string>
+<string name="from_start" formatted="false">Cheza kuanzia mwanzo</string>
+<string name="audio_only" formatted="false">Cheza sauti pekee</string>
+<string name="added" formatted="false">Imeongezwa</string>
+<string name="file" formatted="false">Faili</string>
+<string name="folder" formatted="false">Folda</string>
+<string name="artist" formatted="false">Msanii</string>
+<string name="album" formatted="false">Albamu</string>
+<string name="resolution" formatted="false">Ubora wa picha</string>
+<string name="length" formatted="false">Urefu</string>
+<string name="size" formatted="false">Ukubwa</string>
+<string name="date" formatted="false">Tarehe</string>
+<string name="delete_ask" formatted="false">Futa “%s” kabisa?</string>
+<string name="yes_delete" formatted="false">Futa</string>
+<string name="cancel" formatted="false">Ghairi</string>
+<string name="delete_fail" formatted="false">Imeshindwa kufuta</string>
+<string name="cant_play" formatted="false">Faili hii haiwezi kuchezwa</string>
+<string name="cant_open" formatted="false">Faili au kiungo hakiwezi kufunguliwa</string>
+<string name="now_playing" formatted="false">Inacheza sasa</string>
+<string name="queue" formatted="false">Foleni</string>
+<string name="shuffle" formatted="false">Changanya</string>
+<string name="repeat" formatted="false">Rudia</string>
+<string name="speed" formatted="false">Kasi</string>
+<string name="timer" formatted="false">Kipima muda</string>
+<string name="subtitles" formatted="false">Manukuu</string>
+<string name="audio_track" formatted="false">Wimbo wa sauti</string>
+<string name="lock" formatted="false">Funga</string>
+<string name="unlock" formatted="false">Fungua</string>
+<string name="rotate" formatted="false">Zungusha</string>
+<string name="fit" formatted="false">Tosha</string>
+<string name="crop" formatted="false">Punguza</string>
+<string name="stretch" formatted="false">Nyoosha</string>
+<string name="audio" formatted="false">Sauti</string>
+<string name="popup" formatted="false">Dirisha dogo</string>
+<string name="screenshot" formatted="false">Picha ya skrini</string>
+<string name="start_over" formatted="false">Anza upya</string>
+<string name="ab_a" formatted="false">Mwanzo umewekwa. Gusa A-B tena mwishoni</string>
+<string name="ab_more" formatted="false">Chagua sehemu baada ya mwanzo</string>
+<string name="ab_on" formatted="false">Sehemu hii itarudiwa</string>
+<string name="ab_off" formatted="false">Kurudia A-B kumezimwa</string>
+<string name="sw" formatted="false">Kisimbuzi cha programu</string>
+<string name="hw" formatted="false">Kisimbuzi cha maunzi</string>
+<string name="bg_audio" formatted="false">Sauti itaendelea kucheza chinichini</string>
+<string name="no_pip" formatted="false">Dirisha dogo halifanyi kazi kwenye simu hii</string>
+<string name="shot_fail" formatted="false">Imeshindwa kupiga picha ya skrini</string>
+<string name="shot_ok" formatted="false">Imehifadhiwa kwenye matunzio</string>
+<string name="auto_popup" formatted="false">Dirisha dogo unapotoka</string>
+<string name="on" formatted="false">Imewashwa</string>
+<string name="off" formatted="false">Imezimwa</string>
+<string name="none" formatted="false">Hakuna</string>
+<string name="external" formatted="false">Faili ya nje</string>
+<string name="track" formatted="false">Wimbo</string>
+<string name="no_audio" formatted="false">Video hii haina sauti</string>
+<string name="open_sub" formatted="false">Fungua faili ya manukuu</string>
+<string name="text_size" formatted="false">Ukubwa wa maandishi</string>
+<string name="text_color" formatted="false">Rangi ya maandishi</string>
+<string name="sub_time" formatted="false">Muda wa manukuu</string>
+<string name="white" formatted="false">Nyeupe</string>
+<string name="yellow" formatted="false">Njano</string>
+<string name="green" formatted="false">Kijani</string>
+<string name="sky" formatted="false">Samawati</string>
+<string name="earlier" formatted="false">Mapema</string>
+<string name="later" formatted="false">Baadaye</string>
+<string name="pick_sub" formatted="false">Chagua faili ya SRT, ASS au VTT</string>
+<string name="sub_added" formatted="false">Manukuu yameongezwa</string>
+<string name="mins" formatted="false">Dakika %s</string>
+<string name="settings" formatted="false">Mipangilio</string>
+<string name="list" formatted="false">Orodha</string>
+<string name="player" formatted="false">Kichezaji</string>
+<string name="decoder" formatted="false">Kisimbuzi</string>
+<string name="general" formatted="false">Jumla</string>
+<string name="development" formatted="false">Uundaji</string>
+<string name="app" formatted="false">Programu</string>
+<string name="theme" formatted="false">Mandhari</string>
+<string name="adaptive" formatted="false">Kulingana na simu</string>
+<string name="light" formatted="false">Mwanga</string>
+<string name="dark" formatted="false">Giza</string>
+<string name="classic" formatted="false">Asili</string>
+<string name="main_color" formatted="false">Rangi kuu</string>
+<string name="thumbs" formatted="false">Onyesha picha</string>
+<string name="details" formatted="false">Onyesha maelezo ya faili</string>
+<string name="resume" formatted="false">Endelea ulipoishia</string>
+<string name="auto_next" formatted="false">Cheza inayofuata yenyewe</string>
+<string name="skip_step" formatted="false">Ruka kwa kugusa mara mbili</string>
+<string name="hold_speed" formatted="false">Kasi unaposhikilia</string>
+<string name="gest_vol" formatted="false">Telezesha kwa sauti</string>
+<string name="gest_bright" formatted="false">Telezesha kwa mwangaza</string>
+<string name="gest_seek" formatted="false">Telezesha kusogea kwenye video</string>
+<string name="gest_zoom" formatted="false">Bana kukuza</string>
+<string name="orientation" formatted="false">Mwelekeo wa skrini</string>
+<string name="auto" formatted="false">Otomatiki</string>
+<string name="landscape" formatted="false">Mlalo</string>
+<string name="portrait" formatted="false">Wima</string>
+<string name="customize" formatted="false">Chagua vitufe</string>
+<string name="preview" formatted="false">Onyesho la awali unaposogeza</string>
+<string name="boost" formatted="false">Ongeza sauti</string>
+<string name="effects" formatted="false">Madoido</string>
+<string name="surround" formatted="false">Sauti ya mzunguko</string>
+<string name="skip_silence" formatted="false">Ruka kimya</string>
+<string name="unplug" formatted="false">Sitisha vipokea sauti vikitolewa</string>
+<string name="sub_show" formatted="false">Onyesha manukuu yenyewe</string>
+<string name="sub_bg" formatted="false">Mandharinyuma ya maandishi</string>
+<string name="clear_history" formatted="false">Futa historia ya kutazama</string>
+<string name="done" formatted="false">Tayari</string>
+<string name="reset" formatted="false">Weka upya mipangilio</string>
+<string name="reset_ask" formatted="false">Uweke upya mipangilio yote? Video na muziki wako zitabaki zilivyo</string>
+<string name="stats" formatted="false">Onyesha maelezo ya video kwenye skrini</string>
+<string name="copy_info" formatted="false">Nakili maelezo ya simu na programu</string>
+<string name="copied" formatted="false">Imenakiliwa</string>
+<string name="clear_cache" formatted="false">Futa picha zilizohifadhiwa</string>
+<string name="auto_update" formatted="false">Angalia masasisho yenyewe</string>
+<string name="made_by" formatted="false">Imetengenezwa na</string>
+<string name="email" formatted="false">Barua pepe</string>
+<string name="report" formatted="false">Ripoti tatizo</string>
+<string name="license" formatted="false">Leseni</string>
+<string name="version" formatted="false">Toleo</string>
+<string name="how_to" formatted="false">Jinsi ya kutumia</string>
+<string name="faq" formatted="false">Maswali ya kawaida</string>
+<string name="check_update" formatted="false">Angalia masasisho</string>
+<string name="checking" formatted="false">Inaangalia…</string>
+<string name="latest" formatted="false">Una toleo jipya zaidi</string>
+<string name="update_ready" formatted="false">Toleo %s linapatikana</string>
+<string name="update_now" formatted="false">Pakua na usakinishe</string>
+<string name="downloading" formatted="false">Inapakua…</string>
+<string name="update_fail" formatted="false">Imeshindwa kusasisha. Angalia intaneti ujaribu tena</string>
+<string name="install_perm" formatted="false">Ruhusu Zappo isakinishe programu, kisha gusa sasisha tena</string>
+<string name="website" formatted="false">Tovuti</string>
+<string name="bin" formatted="false">Pipa la taka</string>
+<string name="bin_empty" formatted="false">Pipa la taka ni tupu</string>
+<string name="select_all" formatted="false">Chagua zote</string>
+<string name="restore" formatted="false">Rejesha</string>
+<string name="delete_forever" formatted="false">Futa kabisa</string>
+<string name="selected" formatted="false">%s zimechaguliwa</string>
+<string name="delete_n_ask" formatted="false">Ufute kabisa zilizochaguliwa?</string>
+<string name="moved_bin" formatted="false">Imehamishiwa kwenye pipa la taka</string>
+<string name="move_fail" formatted="false">Imeshindwa kuhamisha faili</string>
+<string name="restored" formatted="false">Imerejeshwa</string>
+<string name="locked" formatted="false">Folda iliyofungwa</string>
+<string name="lock_add" formatted="false">Hamishia kwenye folda iliyofungwa</string>
+<string name="lock_empty" formatted="false">Faili unazofunga zitaonekana hapa</string>
+<string name="lock_warn" formatted="false">Faili zilizofungwa huhifadhiwa ndani ya Zappo. Ukiondoa Zappo au kufuta data yake, zitapotea. PIN iliyosahaulika haiwezi kurejeshwa</string>
+<string name="pin_new" formatted="false">Chagua PIN ya angalau tarakimu 4</string>
+<string name="pin_again" formatted="false">Weka PIN tena</string>
+<string name="pin_enter" formatted="false">Weka PIN yako</string>
+<string name="pin_wrong" formatted="false">PIN si sahihi</string>
+<string name="pin_wait" formatted="false">Umejaribu mara nyingi. Subiri sekunde 30</string>
+<string name="pin_change" formatted="false">Badilisha PIN</string>
+<string name="moving" formatted="false">Inahamisha…</string>
+<string name="use_bin" formatted="false">Tumia pipa la taka</string>
+<string name="go_on" formatted="false">Endelea</string>
+<string name="add" formatted="false">Ongeza</string>
+<string name="night" formatted="false">Hali ya usiku</string>
+<string name="mute" formatted="false">Zima sauti</string>
+<string name="floating" formatted="false">Dirisha linaloelea</string>
+<string name="overlay_perm" formatted="false">Ruhusu Zappo ionekane juu ya programu nyingine, kisha ujaribu tena</string>
+<string name="bookmarks" formatted="false">Alamisho</string>
+<string name="bookmark_add" formatted="false">Weka alamisho hapa</string>
+<string name="lyrics" formatted="false">Maneno ya wimbo</string>
+<string name="lyrics_none" formatted="false">Wimbo huu hauna maneno. Unaweza kufungua faili yako ya LRC</string>
+<string name="lyrics_open" formatted="false">Fungua faili ya LRC</string>
+<string name="close" formatted="false">Funga</string>
+<string name="tools" formatted="false">Zana</string>
+<string name="network" formatted="false">Mtandao wa ndani</string>
+<string name="add_server" formatted="false">Ongeza seva</string>
+<string name="scan" formatted="false">Tafuta seva</string>
+<string name="scanning" formatted="false">Inatafuta kwenye mtandao wako…</string>
+<string name="scan_none" formatted="false">Hakuna seva iliyopatikana</string>
+<string name="address" formatted="false">Anwani ya seva</string>
+<string name="port" formatted="false">Mlango</string>
+<string name="user" formatted="false">Jina la mtumiaji</string>
+<string name="password" formatted="false">Nenosiri</string>
+<string name="anonymous" formatted="false">Ingia bila akaunti</string>
+<string name="server_name" formatted="false">Jina</string>
+<string name="path" formatted="false">Njia</string>
+<string name="mode" formatted="false">Hali</string>
+<string name="active" formatted="false">Amilifu</string>
+<string name="passive" formatted="false">Tulivu</string>
+<string name="encoding" formatted="false">Usimbaji</string>
+<string name="security" formatted="false">Hali ya usalama</string>
+<string name="explicit" formatted="false">Wazi</string>
+<string name="implicit" formatted="false">Fiche</string>
+<string name="key_login" formatted="false">Ingia kwa ufunguo</string>
+<string name="key_pick" formatted="false">Chagua faili ya ufunguo</string>
+<string name="connect" formatted="false">Unganisha</string>
+<string name="connecting" formatted="false">Inaunganisha…</string>
+<string name="net_fail" formatted="false">Imeshindwa kuunganisha. Angalia anwani na Wi-Fi</string>
+<string name="login_fail" formatted="false">Jina la mtumiaji au nenosiri si sahihi</string>
+<string name="id_changed" formatted="false">Utambulisho wa seva hii umebadilika. Unganisha tu ikiwa unajua sababu</string>
+<string name="trust" formatted="false">Amini utambulisho mpya</string>
+<string name="edit" formatted="false">Hariri</string>
+<string name="remove" formatted="false">Ondoa</string>
+<string name="empty_folder" formatted="false">Hakuna video au muziki hapa</string>
+<string name="no_servers" formatted="false">Ongeza seva ili kucheza kutoka kwenye kompyuta au NAS</string>
+<string name="h1" formatted="false">Gusa Video au Muziki juu ili kuchagua sehemu.</string>
+<string name="h2" formatted="false">Kwenye video, telezesha juu au chini upande wa kulia kwa sauti na kushoto kwa mwangaza.</string>
+<string name="h3" formatted="false">Telezesha kando kusogea kwenye video. Gusa mara mbili pembeni kuruka.</string>
+<string name="h4" formatted="false">Bana kwa vidole viwili kukuza au kupunguza picha.</string>
+<string name="h5" formatted="false">Gusa nukta tatu kando ya faili kushiriki, kufuta, kufunga au kuongeza kwenye orodha.</string>
+<string name="h6" formatted="false">Menyu ya juu ina mipangilio, pipa la taka, folda iliyofungwa na mtandao wa ndani.</string>
+<string name="q1" formatted="false">Kwa nini video yangu haipo kwenye orodha?</string>
+<string name="a1" formatted="false">Hakikisha Zappo ina ruhusa ya video na muziki, kisha gusa Onyesha upya maktaba kwenye menyu.</string>
+<string name="q2" formatted="false">Video inakwama au haina picha. Nifanye nini?</string>
+<string name="a2" formatted="false">Kwenye zana za kichezaji, badilisha kisimbuzi kati ya HW na SW.</string>
+<string name="q3" formatted="false">Faili zilizofutwa huenda wapi?</string>
+<string name="a3" formatted="false">Kwenye pipa la taka. Kwenye Android 11 na mpya zaidi, simu huzifuta baada ya siku 30.</string>
+<string name="q4" formatted="false">Nitapataje matoleo mapya?</string>
+<string name="a4" formatted="false">Gusa Angalia masasisho kwenye Mipangilio. Simu itakuomba uthibitishe usakinishaji.</string>
+<string name="q5" formatted="false">Je, Zappo hukusanya data yangu?</string>
+<string name="a5" formatted="false">Hapana. Intaneti hutumika kwa viungo unavyocheza, seva zako na kuangalia masasisho tu.</string>
+</resources>

@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="flat" formatted="false">சமம்</string>
+<string name="bass" formatted="false">பேஸ்</string>
+<string name="vocal" formatted="false">குரல்</string>
+<string name="rock" formatted="false">ராக்</string>
+<string name="pop" formatted="false">பாப்</string>
+<string name="treble" formatted="false">ட்ரெபிள்</string>
+<string name="eq" formatted="false">ஈக்வலைசர்</string>
+<string name="eq_first" formatted="false">முதலில் எதையாவது இயக்கி, பிறகு ஈக்வலைசரைத் திறக்கவும்</string>
+<string name="eq_no" formatted="false">இந்த ஃபோனில் ஈக்வலைசர் வேலை செய்யாது</string>
+<string name="storage" formatted="false">ஃபோன் சேமிப்பகம்</string>
+<string name="unknown" formatted="false">அறியாத கலைஞர்</string>
+<string name="folders" formatted="false">கோப்புறைகள்</string>
+<string name="all_videos" formatted="false">எல்லா வீடியோக்கள்</string>
+<string name="unfinished" formatted="false">முடிக்காதவை</string>
+<string name="songs" formatted="false">பாடல்கள்</string>
+<string name="albums" formatted="false">ஆல்பங்கள்</string>
+<string name="artists" formatted="false">கலைஞர்கள்</string>
+<string name="favs" formatted="false">பிடித்தவை</string>
+<string name="playlists" formatted="false">பிளேலிஸ்ட்கள்</string>
+<string name="videos" formatted="false">வீடியோக்கள்</string>
+<string name="music" formatted="false">இசை</string>
+<string name="search" formatted="false">தேடு</string>
+<string name="sort" formatted="false">வரிசைப்படுத்து</string>
+<string name="more" formatted="false">மேலும்</string>
+<string name="allow" formatted="false">அனுமதி வழங்கு</string>
+<string name="play_pause" formatted="false">இயக்கு அல்லது இடைநிறுத்து</string>
+<string name="next" formatted="false">அடுத்து</string>
+<string name="prev" formatted="false">முந்தையது</string>
+<string name="back" formatted="false">பின்செல்</string>
+<string name="new_list" formatted="false">புதிய பிளேலிஸ்ட்</string>
+<string name="shuffle_all" formatted="false">அனைத்தையும் கலைத்து இயக்கு</string>
+<string name="loading" formatted="false">ஏற்றுகிறது…</string>
+<string name="no_match" formatted="false">எதுவும் கிடைக்கவில்லை</string>
+<string name="need_perm" formatted="false">உங்கள் ஃபோனில் உள்ள வீடியோக்களையும் இசையையும் காட்ட Zappo-க்கு அனுமதி தேவை</string>
+<string name="fav_empty" formatted="false">பாடலுக்கு அருகிலுள்ள மெனுவில் இருந்து பிடித்தவையில் சேர்க்கவும்</string>
+<string name="unfin_empty" formatted="false">பாதியில் நிறுத்திய வீடியோக்கள் இங்கே தோன்றும்</string>
+<string name="no_songs" formatted="false">இந்த ஃபோனில் பாடல்கள் இல்லை</string>
+<string name="no_videos" formatted="false">இந்த ஃபோனில் வீடியோக்கள் இல்லை</string>
+<string name="about_text" formatted="false">விளம்பரங்கள் இல்லாத வீடியோ மற்றும் இசை பிளேயர். உங்கள் தரவைச் சேகரிக்காது.</string>
+<string name="newest" formatted="false">புதியவை முதலில்</string>
+<string name="name" formatted="false">பெயர்</string>
+<string name="longest" formatted="false">நீளமானவை முதலில்</string>
+<string name="largest" formatted="false">பெரியவை முதலில்</string>
+<string name="open_file" formatted="false">கோப்பைத் திற</string>
+<string name="open_link" formatted="false">இணைப்பை இயக்கு</string>
+<string name="play" formatted="false">இயக்கு</string>
+<string name="sleep" formatted="false">உறக்க டைமர்</string>
+<string name="refresh" formatted="false">நூலகத்தைப் புதுப்பி</string>
+<string name="about" formatted="false">ஆப்ஸ் பற்றி</string>
+<string name="no_fm" formatted="false">கோப்பு நிர்வாகி இல்லை</string>
+<string name="open_source" formatted="false">ஓப்பன் சோர்ஸ்</string>
+<string name="language" formatted="false">மொழி</string>
+<string name="system_lang" formatted="false">ஃபோனின் மொழி</string>
+<string name="deleted" formatted="false">நீக்கப்பட்டது</string>
+<string name="create" formatted="false">உருவாக்கு</string>
+<string name="play_next" formatted="false">அடுத்து இயக்கு</string>
+<string name="add_queue" formatted="false">வரிசையில் சேர்</string>
+<string name="fav_add" formatted="false">பிடித்தவையில் சேர்</string>
+<string name="fav_rem" formatted="false">பிடித்தவையிலிருந்து அகற்று</string>
+<string name="add_list" formatted="false">பிளேலிஸ்ட்டில் சேர்</string>
+<string name="remove_list" formatted="false">இந்த பிளேலிஸ்ட்டிலிருந்து அகற்று</string>
+<string name="delete_list" formatted="false">பிளேலிஸ்ட்டை நீக்கு</string>
+<string name="share" formatted="false">பகிர்</string>
+<string name="info" formatted="false">விவரங்கள்</string>
+<string name="delete" formatted="false">ஃபோனிலிருந்து நீக்கு</string>
+<string name="from_start" formatted="false">தொடக்கத்திலிருந்து இயக்கு</string>
+<string name="audio_only" formatted="false">ஆடியோ மட்டும் இயக்கு</string>
+<string name="added" formatted="false">சேர்க்கப்பட்டது</string>
+<string name="file" formatted="false">கோப்பு</string>
+<string name="folder" formatted="false">கோப்புறை</string>
+<string name="artist" formatted="false">கலைஞர்</string>
+<string name="album" formatted="false">ஆல்பம்</string>
+<string name="resolution" formatted="false">தெளிவுத்திறன்</string>
+<string name="length" formatted="false">நீளம்</string>
+<string name="size" formatted="false">அளவு</string>
+<string name="date" formatted="false">தேதி</string>
+<string name="delete_ask" formatted="false">“%s” ஐ நிரந்தரமாக நீக்கவா?</string>
+<string name="yes_delete" formatted="false">நீக்கு</string>
+<string name="cancel" formatted="false">ரத்துசெய்</string>
+<string name="delete_fail" formatted="false">நீக்க முடியவில்லை</string>
+<string name="cant_play" formatted="false">இந்தக் கோப்பை இயக்க முடியாது</string>
+<string name="cant_open" formatted="false">கோப்பை அல்லது இணைப்பைத் திறக்க முடியவில்லை</string>
+<string name="now_playing" formatted="false">இப்போது இயங்குகிறது</string>
+<string name="queue" formatted="false">வரிசை</string>
+<string name="shuffle" formatted="false">கலை</string>
+<string name="repeat" formatted="false">மீண்டும்</string>
+<string name="speed" formatted="false">வேகம்</string>
+<string name="timer" formatted="false">டைமர்</string>
+<string name="subtitles" formatted="false">வசனங்கள்</string>
+<string name="audio_track" formatted="false">ஆடியோ டிராக்</string>
+<string name="lock" formatted="false">பூட்டு</string>
+<string name="unlock" formatted="false">திற</string>
+<string name="rotate" formatted="false">சுழற்று</string>
+<string name="fit" formatted="false">பொருத்து</string>
+<string name="crop" formatted="false">செதுக்கு</string>
+<string name="stretch" formatted="false">நீட்டு</string>
+<string name="audio" formatted="false">ஆடியோ</string>
+<string name="popup" formatted="false">பாப்-அப்</string>
+<string name="screenshot" formatted="false">ஸ்கிரீன்ஷாட்</string>
+<string name="start_over" formatted="false">மீண்டும் தொடங்கு</string>
+<string name="ab_a" formatted="false">தொடக்கம் அமைக்கப்பட்டது. முடிவில் மீண்டும் A-B ஐத் தட்டவும்</string>
+<string name="ab_more" formatted="false">தொடக்கத்திற்குப் பிந்தைய இடத்தைத் தேர்வுசெய்யவும்</string>
+<string name="ab_on" formatted="false">இந்தப் பகுதி மீண்டும் இயங்கும்</string>
+<string name="ab_off" formatted="false">A-B மீள்இயக்கம் முடக்கப்பட்டது</string>
+<string name="sw" formatted="false">மென்பொருள் டிகோடர்</string>
+<string name="hw" formatted="false">வன்பொருள் டிகோடர்</string>
+<string name="bg_audio" formatted="false">ஆடியோ பின்னணியில் தொடர்ந்து இயங்கும்</string>
+<string name="no_pip" formatted="false">இந்த ஃபோனில் பாப்-அப் சாளரம் வேலை செய்யாது</string>
+<string name="shot_fail" formatted="false">ஸ்கிரீன்ஷாட் எடுக்க முடியவில்லை</string>
+<string name="shot_ok" formatted="false">கேலரியில் சேமிக்கப்பட்டது</string>
+<string name="auto_popup" formatted="false">வெளியேறும்போது பாப்-அப்</string>
+<string name="on" formatted="false">இயக்கத்தில்</string>
+<string name="off" formatted="false">முடக்கத்தில்</string>
+<string name="none" formatted="false">இல்லை</string>
+<string name="external" formatted="false">வெளிப்புறக் கோப்பு</string>
+<string name="track" formatted="false">டிராக்</string>
+<string name="no_audio" formatted="false">இந்த வீடியோவில் ஆடியோ இல்லை</string>
+<string name="open_sub" formatted="false">வசனக் கோப்பைத் திற</string>
+<string name="text_size" formatted="false">எழுத்து அளவு</string>
+<string name="text_color" formatted="false">எழுத்து நிறம்</string>
+<string name="sub_time" formatted="false">வசன நேரம்</string>
+<string name="white" formatted="false">வெள்ளை</string>
+<string name="yellow" formatted="false">மஞ்சள்</string>
+<string name="green" formatted="false">பச்சை</string>
+<string name="sky" formatted="false">வான நீலம்</string>
+<string name="earlier" formatted="false">முன்னதாக</string>
+<string name="later" formatted="false">தாமதமாக</string>
+<string name="pick_sub" formatted="false">SRT, ASS அல்லது VTT கோப்பைத் தேர்வுசெய்யவும்</string>
+<string name="sub_added" formatted="false">வசனம் சேர்க்கப்பட்டது</string>
+<string name="mins" formatted="false">%s நிமிடம்</string>
+<string name="settings" formatted="false">அமைப்புகள்</string>
+<string name="list" formatted="false">பட்டியல்</string>
+<string name="player" formatted="false">பிளேயர்</string>
+<string name="decoder" formatted="false">டிகோடர்</string>
+<string name="general" formatted="false">பொது</string>
+<string name="development" formatted="false">மேம்பாடு</string>
+<string name="app" formatted="false">ஆப்ஸ்</string>
+<string name="theme" formatted="false">தீம்</string>
+<string name="adaptive" formatted="false">ஃபோனைப் பின்பற்று</string>
+<string name="light" formatted="false">வெளிர்</string>
+<string name="dark" formatted="false">இருள்</string>
+<string name="classic" formatted="false">கிளாசிக்</string>
+<string name="main_color" formatted="false">முதன்மை நிறம்</string>
+<string name="thumbs" formatted="false">படங்களைக் காட்டு</string>
+<string name="details" formatted="false">கோப்பு விவரங்களைக் காட்டு</string>
+<string name="resume" formatted="false">நிறுத்திய இடத்திலிருந்து தொடர்</string>
+<string name="auto_next" formatted="false">அடுத்ததைத் தானாக இயக்கு</string>
+<string name="skip_step" formatted="false">இருமுறை தட்டினால் தாவல்</string>
+<string name="hold_speed" formatted="false">அழுத்திப் பிடிக்கும்போது வேகம்</string>
+<string name="gest_vol" formatted="false">ஒலிக்கு ஸ்வைப்</string>
+<string name="gest_bright" formatted="false">ஒளிர்வுக்கு ஸ்வைப்</string>
+<string name="gest_seek" formatted="false">வீடியோவில் நகர ஸ்வைப்</string>
+<string name="gest_zoom" formatted="false">இரு விரல் பெரிதாக்கம்</string>
+<string name="orientation" formatted="false">திரையின் திசை</string>
+<string name="auto" formatted="false">தானியங்கு</string>
+<string name="landscape" formatted="false">கிடைமட்டம்</string>
+<string name="portrait" formatted="false">செங்குத்து</string>
+<string name="customize" formatted="false">பட்டன்களைத் தேர்ந்தெடு</string>
+<string name="preview" formatted="false">நகர்த்தும்போது முன்னோட்டம்</string>
+<string name="boost" formatted="false">ஒலி பெருக்கம்</string>
+<string name="effects" formatted="false">விளைவுகள்</string>
+<string name="surround" formatted="false">சரவுண்ட்</string>
+<string name="skip_silence" formatted="false">அமைதியைத் தவிர்</string>
+<string name="unplug" formatted="false">ஹெட்ஃபோன் கழன்றால் இடைநிறுத்து</string>
+<string name="sub_show" formatted="false">வசனங்களைத் தானாகக் காட்டு</string>
+<string name="sub_bg" formatted="false">எழுத்தின் பின்னணி</string>
+<string name="clear_history" formatted="false">பார்த்த வரலாற்றை அழி</string>
+<string name="done" formatted="false">முடிந்தது</string>
+<string name="reset" formatted="false">அமைப்புகளை மீட்டமை</string>
+<string name="reset_ask" formatted="false">எல்லா அமைப்புகளையும் மீட்டமைக்கவா? உங்கள் வீடியோக்களும் இசையும் அப்படியே இருக்கும்</string>
+<string name="stats" formatted="false">திரையில் வீடியோ தகவலைக் காட்டு</string>
+<string name="copy_info" formatted="false">ஃபோன், ஆப்ஸ் தகவலை நகலெடு</string>
+<string name="copied" formatted="false">நகலெடுக்கப்பட்டது</string>
+<string name="clear_cache" formatted="false">சேமித்த படங்களை அழி</string>
+<string name="auto_update" formatted="false">புதுப்பிப்புகளைத் தானாகச் சரிபார்</string>
+<string name="made_by" formatted="false">உருவாக்கியவர்</string>
+<string name="email" formatted="false">மின்னஞ்சல்</string>
+<string name="report" formatted="false">சிக்கலைத் தெரிவி</string>
+<string name="license" formatted="false">உரிமம்</string>
+<string name="version" formatted="false">பதிப்பு</string>
+<string name="how_to" formatted="false">பயன்படுத்தும் முறை</string>
+<string name="faq" formatted="false">பொதுவான கேள்விகள்</string>
+<string name="check_update" formatted="false">புதுப்பிப்பைச் சரிபார்</string>
+<string name="checking" formatted="false">சரிபார்க்கிறது…</string>
+<string name="latest" formatted="false">உங்களிடம் சமீபத்திய பதிப்பு உள்ளது</string>
+<string name="update_ready" formatted="false">பதிப்பு %s கிடைக்கிறது</string>
+<string name="update_now" formatted="false">பதிவிறக்கி நிறுவு</string>
+<string name="downloading" formatted="false">பதிவிறக்குகிறது…</string>
+<string name="update_fail" formatted="false">புதுப்பிக்க முடியவில்லை. இணையத்தைச் சரிபார்த்து மீண்டும் முயலவும்</string>
+<string name="install_perm" formatted="false">ஆப்ஸை நிறுவ Zappo-ஐ அனுமதித்து, மீண்டும் புதுப்பிப்பைத் தட்டவும்</string>
+<string name="website" formatted="false">இணையதளம்</string>
+<string name="bin" formatted="false">குப்பைத் தொட்டி</string>
+<string name="bin_empty" formatted="false">குப்பைத் தொட்டி காலியாக உள்ளது</string>
+<string name="select_all" formatted="false">அனைத்தையும் தேர்ந்தெடு</string>
+<string name="restore" formatted="false">மீட்டெடு</string>
+<string name="delete_forever" formatted="false">நிரந்தரமாக நீக்கு</string>
+<string name="selected" formatted="false">%s தேர்ந்தெடுக்கப்பட்டன</string>
+<string name="delete_n_ask" formatted="false">தேர்ந்தெடுத்தவற்றை நிரந்தரமாக நீக்கவா?</string>
+<string name="moved_bin" formatted="false">குப்பைத் தொட்டிக்கு நகர்த்தப்பட்டது</string>
+<string name="move_fail" formatted="false">கோப்பை நகர்த்த முடியவில்லை</string>
+<string name="restored" formatted="false">மீட்டெடுக்கப்பட்டது</string>
+<string name="locked" formatted="false">பூட்டிய கோப்புறை</string>
+<string name="lock_add" formatted="false">பூட்டிய கோப்புறைக்கு நகர்த்து</string>
+<string name="lock_empty" formatted="false">நீங்கள் பூட்டும் கோப்புகள் இங்கே தோன்றும்</string>
+<string name="lock_warn" formatted="false">பூட்டிய கோப்புகள் Zappo-க்குள் இருக்கும். Zappo-ஐ நிறுவல் நீக்கினால் அல்லது அதன் தரவை அழித்தால் அவை இழக்கப்படும். மறந்த PIN-ஐ மீட்க முடியாது</string>
+<string name="pin_new" formatted="false">குறைந்தது 4 இலக்க PIN-ஐத் தேர்வுசெய்யவும்</string>
+<string name="pin_again" formatted="false">PIN-ஐ மீண்டும் உள்ளிடவும்</string>
+<string name="pin_enter" formatted="false">உங்கள் PIN-ஐ உள்ளிடவும்</string>
+<string name="pin_wrong" formatted="false">தவறான PIN</string>
+<string name="pin_wait" formatted="false">பல முயற்சிகள். 30 வினாடிகள் காத்திருக்கவும்</string>
+<string name="pin_change" formatted="false">PIN-ஐ மாற்று</string>
+<string name="moving" formatted="false">நகர்த்துகிறது…</string>
+<string name="use_bin" formatted="false">குப்பைத் தொட்டியைப் பயன்படுத்து</string>
+<string name="go_on" formatted="false">தொடர்</string>
+<string name="add" formatted="false">சேர்</string>
+<string name="night" formatted="false">இரவுப் பயன்முறை</string>
+<string name="mute" formatted="false">ஒலியடக்கு</string>
+<string name="floating" formatted="false">மிதக்கும் சாளரம்</string>
+<string name="overlay_perm" formatted="false">பிற ஆப்ஸின் மேல் தோன்ற Zappo-ஐ அனுமதித்து மீண்டும் முயலவும்</string>
+<string name="bookmarks" formatted="false">புக்மார்க்குகள்</string>
+<string name="bookmark_add" formatted="false">இங்கே புக்மார்க் சேர்</string>
+<string name="lyrics" formatted="false">பாடல் வரிகள்</string>
+<string name="lyrics_none" formatted="false">இந்தப் பாடலில் வரிகள் இல்லை. உங்கள் சொந்த LRC கோப்பைத் திறக்கலாம்</string>
+<string name="lyrics_open" formatted="false">LRC கோப்பைத் திற</string>
+<string name="close" formatted="false">மூடு</string>
+<string name="tools" formatted="false">கருவிகள்</string>
+<string name="network" formatted="false">உள்ளூர் நெட்வொர்க்</string>
+<string name="add_server" formatted="false">சர்வரைச் சேர்</string>
+<string name="scan" formatted="false">சர்வர்களைத் தேடு</string>
+<string name="scanning" formatted="false">உங்கள் நெட்வொர்க்கில் தேடுகிறது…</string>
+<string name="scan_none" formatted="false">சர்வர்கள் கிடைக்கவில்லை</string>
+<string name="address" formatted="false">சர்வர் முகவரி</string>
+<string name="port" formatted="false">போர்ட்</string>
+<string name="user" formatted="false">பயனர் பெயர்</string>
+<string name="password" formatted="false">கடவுச்சொல்</string>
+<string name="anonymous" formatted="false">கணக்கு இல்லாமல் உள்நுழை</string>
+<string name="server_name" formatted="false">பெயர்</string>
+<string name="path" formatted="false">பாதை</string>
+<string name="mode" formatted="false">பயன்முறை</string>
+<string name="active" formatted="false">ஆக்டிவ்</string>
+<string name="passive" formatted="false">பாஸிவ்</string>
+<string name="encoding" formatted="false">குறியாக்கம்</string>
+<string name="security" formatted="false">பாதுகாப்புப் பயன்முறை</string>
+<string name="explicit" formatted="false">வெளிப்படை</string>
+<string name="implicit" formatted="false">மறைமுகம்</string>
+<string name="key_login" formatted="false">விசையுடன் உள்நுழை</string>
+<string name="key_pick" formatted="false">விசைக் கோப்பைத் தேர்ந்தெடு</string>
+<string name="connect" formatted="false">இணை</string>
+<string name="connecting" formatted="false">இணைக்கிறது…</string>
+<string name="net_fail" formatted="false">இணைக்க முடியவில்லை. முகவரியையும் வைஃபையையும் சரிபார்க்கவும்</string>
+<string name="login_fail" formatted="false">பயனர் பெயர் அல்லது கடவுச்சொல் தவறு</string>
+<string name="id_changed" formatted="false">இந்தச் சர்வரின் அடையாளம் மாறியுள்ளது. காரணம் தெரிந்தால் மட்டும் இணைக்கவும்</string>
+<string name="trust" formatted="false">புதிய அடையாளத்தை நம்பு</string>
+<string name="edit" formatted="false">திருத்து</string>
+<string name="remove" formatted="false">அகற்று</string>
+<string name="empty_folder" formatted="false">இங்கே வீடியோக்களோ இசையோ இல்லை</string>
+<string name="no_servers" formatted="false">கணினி அல்லது NAS-இலிருந்து இயக்க சர்வரைச் சேர்க்கவும்</string>
+<string name="h1" formatted="false">பிரிவைத் தேர்வுசெய்ய மேலே வீடியோக்கள் அல்லது இசையைத் தட்டவும்.</string>
+<string name="h2" formatted="false">வீடியோவில் வலப்புறம் மேலே கீழே ஸ்வைப் செய்தால் ஒலியும், இடப்புறம் ஒளிர்வும் மாறும்.</string>
+<string name="h3" formatted="false">வீடியோவில் நகர பக்கவாட்டில் ஸ்வைப் செய்யவும். தாவ ஓரங்களில் இருமுறை தட்டவும்.</string>
+<string name="h4" formatted="false">இரு விரல்களால் படத்தைப் பெரிதாக்கவும் அல்லது சிறிதாக்கவும்.</string>
+<string name="h5" formatted="false">பகிர, நீக்க, பூட்ட அல்லது பிளேலிஸ்ட்டில் சேர்க்க கோப்பின் அருகிலுள்ள மூன்று புள்ளிகளைத் தட்டவும்.</string>
+<string name="h6" formatted="false">மேலே உள்ள மெனுவில் அமைப்புகள், குப்பைத் தொட்டி, பூட்டிய கோப்புறை, உள்ளூர் நெட்வொர்க் உள்ளன.</string>
+<string name="q1" formatted="false">என் வீடியோ ஏன் பட்டியலில் இல்லை?</string>
+<string name="a1" formatted="false">வீடியோக்களையும் இசையையும் அணுக Zappo-க்கு அனுமதி உள்ளதா எனப் பார்த்து, மெனுவில் நூலகத்தைப் புதுப்பி என்பதைத் தட்டவும்.</string>
+<string name="q2" formatted="false">வீடியோ தடைபடுகிறது அல்லது படம் இல்லை. என்ன செய்வது?</string>
+<string name="a2" formatted="false">பிளேயர் கருவிகளில் டிகோடரை HW, SW இடையே மாற்றவும்.</string>
+<string name="q3" formatted="false">நீக்கிய கோப்புகள் எங்கே செல்லும்?</string>
+<string name="a3" formatted="false">குப்பைத் தொட்டிக்கு. Android 11 மற்றும் புதியவற்றில், 30 நாட்களுக்குப் பிறகு ஃபோன் அவற்றை அழிக்கும்.</string>
+<string name="q4" formatted="false">புதிய பதிப்பை எப்படிப் பெறுவது?</string>
+<string name="a4" formatted="false">அமைப்புகளில் புதுப்பிப்பைச் சரிபார் என்பதைத் தட்டவும். நிறுவலை உறுதிசெய்ய ஃபோன் கேட்கும்.</string>
+<string name="q5" formatted="false">Zappo என் தரவைச் சேகரிக்கிறதா?</string>
+<string name="a5" formatted="false">இல்லை. நீங்கள் இயக்கும் இணைப்புகள், உங்கள் சர்வர்கள், புதுப்பிப்புச் சரிபார்ப்பு ஆகியவற்றுக்கு மட்டுமே இணையம் பயன்படும்.</string>
+</resources>

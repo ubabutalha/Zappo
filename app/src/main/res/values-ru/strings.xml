@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="flat" formatted="false">Ровный</string>
+<string name="bass" formatted="false">Басы</string>
+<string name="vocal" formatted="false">Вокал</string>
+<string name="rock" formatted="false">Рок</string>
+<string name="pop" formatted="false">Поп</string>
+<string name="treble" formatted="false">Высокие</string>
+<string name="eq" formatted="false">Эквалайзер</string>
+<string name="eq_first" formatted="false">Сначала включите что-нибудь, затем откройте эквалайзер</string>
+<string name="eq_no" formatted="false">Эквалайзер не работает на этом телефоне</string>
+<string name="storage" formatted="false">Память телефона</string>
+<string name="unknown" formatted="false">Неизвестный исполнитель</string>
+<string name="folders" formatted="false">Папки</string>
+<string name="all_videos" formatted="false">Все видео</string>
+<string name="unfinished" formatted="false">Недосмотренные</string>
+<string name="songs" formatted="false">Песни</string>
+<string name="albums" formatted="false">Альбомы</string>
+<string name="artists" formatted="false">Исполнители</string>
+<string name="favs" formatted="false">Избранное</string>
+<string name="playlists" formatted="false">Плейлисты</string>
+<string name="videos" formatted="false">Видео</string>
+<string name="music" formatted="false">Музыка</string>
+<string name="search" formatted="false">Поиск</string>
+<string name="sort" formatted="false">Сортировка</string>
+<string name="more" formatted="false">Ещё</string>
+<string name="allow" formatted="false">Разрешить доступ</string>
+<string name="play_pause" formatted="false">Воспроизвести или пауза</string>
+<string name="next" formatted="false">Следующее</string>
+<string name="prev" formatted="false">Предыдущее</string>
+<string name="back" formatted="false">Назад</string>
+<string name="new_list" formatted="false">Новый плейлист</string>
+<string name="shuffle_all" formatted="false">Перемешать все</string>
+<string name="loading" formatted="false">Загрузка…</string>
+<string name="no_match" formatted="false">Ничего не найдено</string>
+<string name="need_perm" formatted="false">Zappo нужен доступ, чтобы показать видео и музыку на телефоне</string>
+<string name="fav_empty" formatted="false">Добавляйте в избранное через меню рядом с песней</string>
+<string name="unfin_empty" formatted="false">Здесь появятся видео, которые вы не досмотрели</string>
+<string name="no_songs" formatted="false">На этом телефоне нет песен</string>
+<string name="no_videos" formatted="false">На этом телефоне нет видео</string>
+<string name="about_text" formatted="false">Плеер для видео и музыки без рекламы. Не собирает ваши данные.</string>
+<string name="newest" formatted="false">Сначала новые</string>
+<string name="name" formatted="false">Название</string>
+<string name="longest" formatted="false">Сначала длинные</string>
+<string name="largest" formatted="false">Сначала большие</string>
+<string name="open_file" formatted="false">Открыть файл</string>
+<string name="open_link" formatted="false">Открыть ссылку</string>
+<string name="play" formatted="false">Воспроизвести</string>
+<string name="sleep" formatted="false">Таймер сна</string>
+<string name="refresh" formatted="false">Обновить библиотеку</string>
+<string name="about" formatted="false">О приложении</string>
+<string name="no_fm" formatted="false">Файловый менеджер не найден</string>
+<string name="open_source" formatted="false">Открытый код</string>
+<string name="language" formatted="false">Язык</string>
+<string name="system_lang" formatted="false">Язык телефона</string>
+<string name="deleted" formatted="false">Удалено</string>
+<string name="create" formatted="false">Создать</string>
+<string name="play_next" formatted="false">Играть следующим</string>
+<string name="add_queue" formatted="false">Добавить в очередь</string>
+<string name="fav_add" formatted="false">Добавить в избранное</string>
+<string name="fav_rem" formatted="false">Убрать из избранного</string>
+<string name="add_list" formatted="false">Добавить в плейлист</string>
+<string name="remove_list" formatted="false">Убрать из этого плейлиста</string>
+<string name="delete_list" formatted="false">Удалить плейлист</string>
+<string name="share" formatted="false">Поделиться</string>
+<string name="info" formatted="false">Сведения</string>
+<string name="delete" formatted="false">Удалить с телефона</string>
+<string name="from_start" formatted="false">Воспроизвести с начала</string>
+<string name="audio_only" formatted="false">Только звук</string>
+<string name="added" formatted="false">Добавлено</string>
+<string name="file" formatted="false">Файл</string>
+<string name="folder" formatted="false">Папка</string>
+<string name="artist" formatted="false">Исполнитель</string>
+<string name="album" formatted="false">Альбом</string>
+<string name="resolution" formatted="false">Разрешение</string>
+<string name="length" formatted="false">Длительность</string>
+<string name="size" formatted="false">Размер</string>
+<string name="date" formatted="false">Дата</string>
+<string name="delete_ask" formatted="false">Удалить “%s” навсегда?</string>
+<string name="yes_delete" formatted="false">Удалить</string>
+<string name="cancel" formatted="false">Отмена</string>
+<string name="delete_fail" formatted="false">Не удалось удалить</string>
+<string name="cant_play" formatted="false">Этот файл нельзя воспроизвести</string>
+<string name="cant_open" formatted="false">Не удаётся открыть файл или ссылку</string>
+<string name="now_playing" formatted="false">Сейчас играет</string>
+<string name="queue" formatted="false">Очередь</string>
+<string name="shuffle" formatted="false">Перемешать</string>
+<string name="repeat" formatted="false">Повтор</string>
+<string name="speed" formatted="false">Скорость</string>
+<string name="timer" formatted="false">Таймер</string>
+<string name="subtitles" formatted="false">Субтитры</string>
+<string name="audio_track" formatted="false">Звуковая дорожка</string>
+<string name="lock" formatted="false">Блокировка</string>
+<string name="unlock" formatted="false">Разблокировать</string>
+<string name="rotate" formatted="false">Повернуть</string>
+<string name="fit" formatted="false">По размеру</string>
+<string name="crop" formatted="false">Обрезать</string>
+<string name="stretch" formatted="false">Растянуть</string>
+<string name="audio" formatted="false">Звук</string>
+<string name="popup" formatted="false">Окно</string>
+<string name="screenshot" formatted="false">Снимок</string>
+<string name="start_over" formatted="false">Начать сначала</string>
+<string name="ab_a" formatted="false">Начало отмечено. Нажмите A-B ещё раз в конечной точке</string>
+<string name="ab_more" formatted="false">Выберите точку после начала</string>
+<string name="ab_on" formatted="false">Этот фрагмент будет повторяться</string>
+<string name="ab_off" formatted="false">Повтор A-B выключен</string>
+<string name="sw" formatted="false">Программный декодер</string>
+<string name="hw" formatted="false">Аппаратный декодер</string>
+<string name="bg_audio" formatted="false">Звук продолжит играть в фоне</string>
+<string name="no_pip" formatted="false">Всплывающее окно не работает на этом телефоне</string>
+<string name="shot_fail" formatted="false">Не удалось сделать снимок</string>
+<string name="shot_ok" formatted="false">Сохранено в галерею</string>
+<string name="auto_popup" formatted="false">Окно при выходе</string>
+<string name="on" formatted="false">Вкл.</string>
+<string name="off" formatted="false">Выкл.</string>
+<string name="none" formatted="false">Нет</string>
+<string name="external" formatted="false">Внешний файл</string>
+<string name="track" formatted="false">Дорожка</string>
+<string name="no_audio" formatted="false">В этом видео нет звука</string>
+<string name="open_sub" formatted="false">Открыть файл субтитров</string>
+<string name="text_size" formatted="false">Размер текста</string>
+<string name="text_color" formatted="false">Цвет текста</string>
+<string name="sub_time" formatted="false">Сдвиг субтитров</string>
+<string name="white" formatted="false">Белый</string>
+<string name="yellow" formatted="false">Жёлтый</string>
+<string name="green" formatted="false">Зелёный</string>
+<string name="sky" formatted="false">Голубой</string>
+<string name="earlier" formatted="false">Раньше</string>
+<string name="later" formatted="false">Позже</string>
+<string name="pick_sub" formatted="false">Выберите файл SRT, ASS или VTT</string>
+<string name="sub_added" formatted="false">Субтитры добавлены</string>
+<string name="mins" formatted="false">%s мин</string>
+<string name="settings" formatted="false">Настройки</string>
+<string name="list" formatted="false">Список</string>
+<string name="player" formatted="false">Плеер</string>
+<string name="decoder" formatted="false">Декодер</string>
+<string name="general" formatted="false">Общие</string>
+<string name="development" formatted="false">Разработка</string>
+<string name="app" formatted="false">Приложение</string>
+<string name="theme" formatted="false">Тема</string>
+<string name="adaptive" formatted="false">Как в телефоне</string>
+<string name="light" formatted="false">Светлая</string>
+<string name="dark" formatted="false">Тёмная</string>
+<string name="classic" formatted="false">Классическая</string>
+<string name="main_color" formatted="false">Основной цвет</string>
+<string name="thumbs" formatted="false">Показывать картинки</string>
+<string name="details" formatted="false">Показывать сведения о файле</string>
+<string name="resume" formatted="false">Продолжать с места остановки</string>
+<string name="auto_next" formatted="false">Включать следующее автоматически</string>
+<string name="skip_step" formatted="false">Перемотка двойным касанием</string>
+<string name="hold_speed" formatted="false">Скорость при удержании</string>
+<string name="gest_vol" formatted="false">Громкость жестом</string>
+<string name="gest_bright" formatted="false">Яркость жестом</string>
+<string name="gest_seek" formatted="false">Перемотка жестом</string>
+<string name="gest_zoom" formatted="false">Масштаб двумя пальцами</string>
+<string name="orientation" formatted="false">Ориентация экрана</string>
+<string name="auto" formatted="false">Автоматически</string>
+<string name="landscape" formatted="false">Горизонтальная</string>
+<string name="portrait" formatted="false">Вертикальная</string>
+<string name="customize" formatted="false">Выбрать кнопки</string>
+<string name="preview" formatted="false">Кадр при перемотке</string>
+<string name="boost" formatted="false">Усиление громкости</string>
+<string name="effects" formatted="false">Эффекты</string>
+<string name="surround" formatted="false">Объёмный звук</string>
+<string name="skip_silence" formatted="false">Пропускать тишину</string>
+<string name="unplug" formatted="false">Пауза при отключении наушников</string>
+<string name="sub_show" formatted="false">Показывать субтитры автоматически</string>
+<string name="sub_bg" formatted="false">Фон под текстом</string>
+<string name="clear_history" formatted="false">Очистить историю</string>
+<string name="done" formatted="false">Готово</string>
+<string name="reset" formatted="false">Сбросить настройки</string>
+<string name="reset_ask" formatted="false">Сбросить все настройки? Ваши видео и музыка не изменятся</string>
+<string name="stats" formatted="false">Показывать данные видео на экране</string>
+<string name="copy_info" formatted="false">Скопировать данные телефона и приложения</string>
+<string name="copied" formatted="false">Скопировано</string>
+<string name="clear_cache" formatted="false">Удалить сохранённые картинки</string>
+<string name="auto_update" formatted="false">Проверять обновления автоматически</string>
+<string name="made_by" formatted="false">Автор</string>
+<string name="email" formatted="false">Почта</string>
+<string name="report" formatted="false">Сообщить о проблеме</string>
+<string name="license" formatted="false">Лицензия</string>
+<string name="version" formatted="false">Версия</string>
+<string name="how_to" formatted="false">Как пользоваться</string>
+<string name="faq" formatted="false">Частые вопросы</string>
+<string name="check_update" formatted="false">Проверить обновления</string>
+<string name="checking" formatted="false">Проверка…</string>
+<string name="latest" formatted="false">У вас последняя версия</string>
+<string name="update_ready" formatted="false">Доступна версия %s</string>
+<string name="update_now" formatted="false">Скачать и установить</string>
+<string name="downloading" formatted="false">Загрузка…</string>
+<string name="update_fail" formatted="false">Не удалось обновить. Проверьте интернет и повторите</string>
+<string name="install_perm" formatted="false">Разрешите Zappo устанавливать приложения и нажмите обновление ещё раз</string>
+<string name="website" formatted="false">Сайт</string>
+<string name="bin" formatted="false">Корзина</string>
+<string name="bin_empty" formatted="false">Корзина пуста</string>
+<string name="select_all" formatted="false">Выбрать все</string>
+<string name="restore" formatted="false">Восстановить</string>
+<string name="delete_forever" formatted="false">Удалить навсегда</string>
+<string name="selected" formatted="false">Выбрано: %s</string>
+<string name="delete_n_ask" formatted="false">Удалить выбранное навсегда?</string>
+<string name="moved_bin" formatted="false">Перемещено в корзину</string>
+<string name="move_fail" formatted="false">Не удалось переместить файл</string>
+<string name="restored" formatted="false">Восстановлено</string>
+<string name="locked" formatted="false">Закрытая папка</string>
+<string name="lock_add" formatted="false">Переместить в закрытую папку</string>
+<string name="lock_empty" formatted="false">Здесь появятся закрытые файлы</string>
+<string name="lock_warn" formatted="false">Закрытые файлы хранятся внутри Zappo. Если удалить Zappo или стереть его данные, они пропадут. Забытый PIN-код восстановить нельзя</string>
+<string name="pin_new" formatted="false">Придумайте PIN-код не короче 4 цифр</string>
+<string name="pin_again" formatted="false">Введите PIN-код ещё раз</string>
+<string name="pin_enter" formatted="false">Введите PIN-код</string>
+<string name="pin_wrong" formatted="false">Неверный PIN-код</string>
+<string name="pin_wait" formatted="false">Слишком много попыток. Подождите 30 секунд</string>
+<string name="pin_change" formatted="false">Сменить PIN-код</string>
+<string name="moving" formatted="false">Перемещение…</string>
+<string name="use_bin" formatted="false">Использовать корзину</string>
+<string name="go_on" formatted="false">Продолжить</string>
+<string name="add" formatted="false">Добавить</string>
+<string name="night" formatted="false">Ночной режим</string>
+<string name="mute" formatted="false">Без звука</string>
+<string name="floating" formatted="false">Плавающее окно</string>
+<string name="overlay_perm" formatted="false">Разрешите Zappo показываться поверх других приложений и повторите</string>
+<string name="bookmarks" formatted="false">Закладки</string>
+<string name="bookmark_add" formatted="false">Добавить закладку здесь</string>
+<string name="lyrics" formatted="false">Текст песни</string>
+<string name="lyrics_none" formatted="false">В этой песне нет текста. Можно открыть свой файл LRC</string>
+<string name="lyrics_open" formatted="false">Открыть файл LRC</string>
+<string name="close" formatted="false">Закрыть</string>
+<string name="tools" formatted="false">Инструменты</string>
+<string name="network" formatted="false">Локальная сеть</string>
+<string name="add_server" formatted="false">Добавить сервер</string>
+<string name="scan" formatted="false">Искать серверы</string>
+<string name="scanning" formatted="false">Поиск в вашей сети…</string>
+<string name="scan_none" formatted="false">Серверы не найдены</string>
+<string name="address" formatted="false">Адрес сервера</string>
+<string name="port" formatted="false">Порт</string>
+<string name="user" formatted="false">Имя пользователя</string>
+<string name="password" formatted="false">Пароль</string>
+<string name="anonymous" formatted="false">Войти без учётной записи</string>
+<string name="server_name" formatted="false">Название</string>
+<string name="path" formatted="false">Путь</string>
+<string name="mode" formatted="false">Режим</string>
+<string name="active" formatted="false">Активный</string>
+<string name="passive" formatted="false">Пассивный</string>
+<string name="encoding" formatted="false">Кодировка</string>
+<string name="security" formatted="false">Режим защиты</string>
+<string name="explicit" formatted="false">Явный</string>
+<string name="implicit" formatted="false">Неявный</string>
+<string name="key_login" formatted="false">Войти по ключу</string>
+<string name="key_pick" formatted="false">Выбрать файл ключа</string>
+<string name="connect" formatted="false">Подключиться</string>
+<string name="connecting" formatted="false">Подключение…</string>
+<string name="net_fail" formatted="false">Не удалось подключиться. Проверьте адрес и Wi-Fi</string>
+<string name="login_fail" formatted="false">Неверное имя пользователя или пароль</string>
+<string name="id_changed" formatted="false">Сервер теперь представляется иначе. Подключайтесь, только если знаете причину</string>
+<string name="trust" formatted="false">Доверять новым данным</string>
+<string name="edit" formatted="false">Изменить</string>
+<string name="remove" formatted="false">Убрать</string>
+<string name="empty_folder" formatted="false">Здесь нет видео и музыки</string>
+<string name="no_servers" formatted="false">Добавьте сервер, чтобы смотреть с компьютера или NAS</string>
+<string name="h1" formatted="false">Нажмите Видео или Музыка вверху, чтобы выбрать раздел.</string>
+<string name="h2" formatted="false">В видео проведите вверх или вниз справа для громкости и слева для яркости.</string>
+<string name="h3" formatted="false">Проведите в сторону, чтобы перемотать. Дважды коснитесь края, чтобы перескочить.</string>
+<string name="h4" formatted="false">Двумя пальцами увеличьте или уменьшите картинку.</string>
+<string name="h5" formatted="false">Нажмите три точки рядом с файлом, чтобы поделиться, удалить, закрыть или добавить в плейлист.</string>
+<string name="h6" formatted="false">В меню вверху есть настройки, корзина, закрытая папка и локальная сеть.</string>
+<string name="q1" formatted="false">Почему моего видео нет в списке?</string>
+<string name="a1" formatted="false">Проверьте, что Zappo разрешён доступ к видео и музыке, и нажмите в меню Обновить библиотеку.</string>
+<string name="q2" formatted="false">Видео тормозит или нет картинки. Что делать?</string>
+<string name="a2" formatted="false">В инструментах плеера переключите декодер между HW и SW.</string>
+<string name="q3" formatted="false">Куда попадают удалённые файлы?</string>
+<string name="a3" formatted="false">В корзину. На Android 11 и новее телефон стирает их через 30 дней.</string>
+<string name="q4" formatted="false">Как получить новую версию?</string>
+<string name="a4" formatted="false">Нажмите Проверить обновления в настройках. Телефон попросит подтвердить установку.</string>
+<string name="q5" formatted="false">Собирает ли Zappo мои данные?</string>
+<string name="a5" formatted="false">Нет. Интернет нужен только для ваших ссылок, ваших серверов и проверки обновлений.</string>
+</resources>

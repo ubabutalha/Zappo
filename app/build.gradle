@@ -8,13 +8,13 @@ android{
   namespace 'app.zappo'
   compileSdk 36
   buildToolsVersion '35.0.0'
-  defaultConfig{applicationId 'app.zappo.player';minSdk 26;targetSdk 34;versionCode((project.findProperty('verCode')?:'1') as int);versionName(project.findProperty('verName')?:'1.0')
+  defaultConfig{applicationId 'app.zappo.player';minSdk 26;targetSdk 34;versionCode((project.findProperty('verCode')?:'100') as int);versionName(project.findProperty('verName')?:'2.0')
     ndk{abiFilters(*(project.hasProperty('abis')?project.abis.split(','):['arm64-v8a','armeabi-v7a']))}}
   signingConfigs{if(hasKey)zappo{storeFile rootProject.file(keys.storeFile);storePassword keys.storePassword;keyAlias keys.keyAlias;keyPassword keys.keyPassword}}
   buildTypes{release{minifyEnabled true;shrinkResources true;signingConfig hasKey?signingConfigs.zappo:signingConfigs.debug
     proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'),'rules.pro'}}
   compileOptions{sourceCompatibility 17;targetCompatibility 17}
-  packaging{jniLibs{useLegacyPackaging true}}
+  packaging{jniLibs{useLegacyPackaging true};resources{excludes+=['META-INF/versions/**','META-INF/*.md','META-INF/LICENSE*','META-INF/NOTICE*','META-INF/DEPENDENCIES']}}
   lint{checkReleaseBuilds false}
 }
 dependencies{
@@ -23,5 +23,9 @@ dependencies{
   implementation "androidx.media3:media3-exoplayer-hls:$m"
   implementation "androidx.media3:media3-session:$m"
   implementation "androidx.media3:media3-ui:$m"
+  implementation 'com.hierynomus:smbj:0.14.0'
+  implementation 'com.rapid7.client:dcerpc:0.12.13'
+  implementation 'com.github.mwiede:jsch:2.28.2'
+  implementation 'commons-net:commons-net:3.13.0'
   implementation "io.github.anilbeesetti:nextlib-media3ext:1.11.1-0.19.0"
 }

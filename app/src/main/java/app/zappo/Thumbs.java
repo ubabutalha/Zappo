@@ -8,12 +8,17 @@ class Thumbs {
   // newest request first, so what is on screen loads before what was scrolled past
   static final ExecutorService ex = new ThreadPoolExecutor(3, 3, 1, TimeUnit.SECONDS, new LinkedBlockingDeque<Runnable>() { @Override public boolean offer(Runnable r) { return super.offerFirst(r); } });
   static void into(ImageView v, Item i, int px) {
-    String k = (i.video ? "v" + i.key() : "b" + i.albumId) + "_" + (px > 400 ? "L" : "S"); v.setTag(k); Bitmap b = mem.get(k);
+    if (!App.prefs.getBoolean("thumbs", true) && px < 500) { v.setTag(null); v.setImageBitmap(null); return; }
+    String k = (i.video || i.id <= 0 ? "v" + i.key() : "b" + i.albumId) + "_" + (px > 400 ? "L" : "S"); v.setTag(k); Bitmap b = mem.get(k);
     v.setImageBitmap(b); if (b != null || none.contains(k)) return;
     ex.execute(() -> { if (v.getTag() != k) return; Bitmap r = load(i, px); if (r == null) { none.add(k); return; } mem.put(k, r); App.ui.post(() -> { if (v.getTag() == k) v.setImageBitmap(r); }); });
   }
+  static Bitmap local(Item i, int px) {
+    android.media.MediaMetadataRetriever r = new android.media.MediaMetadataRetriever();
+    try { r.setDataSource(App.me, i.uri); byte[] p = r.getEmbeddedPicture(); if (p != null) return BitmapFactory.decodeByteArray(p, 0, p.length); if (!i.video) return null; Bitmap b = r.getFrameAtTime(1000000); return b == null ? null : Bitmap.createScaledBitmap(b, px, Math.max(1, px * b.getHeight() / b.getWidth()), true); } catch (Throwable e) { return null; } finally { try { r.release(); } catch (Exception e) { } }
+  }
   static Bitmap load(Item i, int px) {
-    if (i.id <= 0) return null;
+    if ("file".equals(i.uri.getScheme())) return local(i, px); if (i.id <= 0) return null;
     try {
       if (Build.VERSION.SDK_INT >= 29) return App.me.getContentResolver().loadThumbnail(i.video ? i.uri : ContentUris.withAppendedId(MediaStore.Audio.Albums.EXTERNAL_CONTENT_URI, i.albumId), new Size(px, i.video ? px * 9 / 16 : px), null);
       if (i.video) return MediaStore.Video.Thumbnails.getThumbnail(App.me.getContentResolver(), i.id, MediaStore.Video.Thumbnails.MINI_KIND, null);

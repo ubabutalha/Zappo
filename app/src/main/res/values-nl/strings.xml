@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="flat" formatted="false">Vlak</string>
+<string name="bass" formatted="false">Bas</string>
+<string name="vocal" formatted="false">Zang</string>
+<string name="rock" formatted="false">Rock</string>
+<string name="pop" formatted="false">Pop</string>
+<string name="treble" formatted="false">Hoge tonen</string>
+<string name="eq" formatted="false">Equalizer</string>
+<string name="eq_first" formatted="false">Speel eerst iets af en open dan de equalizer</string>
+<string name="eq_no" formatted="false">De equalizer werkt niet op deze telefoon</string>
+<string name="storage" formatted="false">Telefoonopslag</string>
+<string name="unknown" formatted="false">Onbekende artiest</string>
+<string name="folders" formatted="false">Mappen</string>
+<string name="all_videos" formatted="false">Alle video\'s</string>
+<string name="unfinished" formatted="false">Niet afgekeken</string>
+<string name="songs" formatted="false">Nummers</string>
+<string name="albums" formatted="false">Albums</string>
+<string name="artists" formatted="false">Artiesten</string>
+<string name="favs" formatted="false">Favorieten</string>
+<string name="playlists" formatted="false">Afspeellijsten</string>
+<string name="videos" formatted="false">Video\'s</string>
+<string name="music" formatted="false">Muziek</string>
+<string name="search" formatted="false">Zoeken</string>
+<string name="sort" formatted="false">Sorteren</string>
+<string name="more" formatted="false">Meer</string>
+<string name="allow" formatted="false">Toegang geven</string>
+<string name="play_pause" formatted="false">Afspelen of pauzeren</string>
+<string name="next" formatted="false">Volgende</string>
+<string name="prev" formatted="false">Vorige</string>
+<string name="back" formatted="false">Terug</string>
+<string name="new_list" formatted="false">Nieuwe afspeellijst</string>
+<string name="shuffle_all" formatted="false">Alles shuffelen</string>
+<string name="loading" formatted="false">Laden…</string>
+<string name="no_match" formatted="false">Niets gevonden</string>
+<string name="need_perm" formatted="false">Zappo heeft toegang nodig om de video\'s en muziek op je telefoon te tonen</string>
+<string name="fav_empty" formatted="false">Voeg favorieten toe via het menu naast een nummer</string>
+<string name="unfin_empty" formatted="false">Video\'s die je halverwege stopt, staan hier</string>
+<string name="no_songs" formatted="false">Geen nummers op deze telefoon</string>
+<string name="no_videos" formatted="false">Geen video\'s op deze telefoon</string>
+<string name="about_text" formatted="false">Een video- en muziekspeler zonder advertenties. Verzamelt je gegevens niet.</string>
+<string name="newest" formatted="false">Nieuwste eerst</string>
+<string name="name" formatted="false">Naam</string>
+<string name="longest" formatted="false">Langste eerst</string>
+<string name="largest" formatted="false">Grootste eerst</string>
+<string name="open_file" formatted="false">Bestand openen</string>
+<string name="open_link" formatted="false">Link afspelen</string>
+<string name="play" formatted="false">Afspelen</string>
+<string name="sleep" formatted="false">Slaaptimer</string>
+<string name="refresh" formatted="false">Bibliotheek vernieuwen</string>
+<string name="about" formatted="false">Over de app</string>
+<string name="no_fm" formatted="false">Geen bestandsbeheer gevonden</string>
+<string name="open_source" formatted="false">Open source</string>
+<string name="language" formatted="false">Taal</string>
+<string name="system_lang" formatted="false">Taal van telefoon</string>
+<string name="deleted" formatted="false">Verwijderd</string>
+<string name="create" formatted="false">Maken</string>
+<string name="play_next" formatted="false">Hierna afspelen</string>
+<string name="add_queue" formatted="false">Aan wachtrij toevoegen</string>
+<string name="fav_add" formatted="false">Aan favorieten toevoegen</string>
+<string name="fav_rem" formatted="false">Uit favorieten verwijderen</string>
+<string name="add_list" formatted="false">Aan afspeellijst toevoegen</string>
+<string name="remove_list" formatted="false">Uit deze afspeellijst verwijderen</string>
+<string name="delete_list" formatted="false">Afspeellijst verwijderen</string>
+<string name="share" formatted="false">Delen</string>
+<string name="info" formatted="false">Details</string>
+<string name="delete" formatted="false">Van telefoon verwijderen</string>
+<string name="from_start" formatted="false">Vanaf het begin afspelen</string>
+<string name="audio_only" formatted="false">Alleen audio afspelen</string>
+<string name="added" formatted="false">Toegevoegd</string>
+<string name="file" formatted="false">Bestand</string>
+<string name="folder" formatted="false">Map</string>
+<string name="artist" formatted="false">Artiest</string>
+<string name="album" formatted="false">Album</string>
+<string name="resolution" formatted="false">Resolutie</string>
+<string name="length" formatted="false">Duur</string>
+<string name="size" formatted="false">Grootte</string>
+<string name="date" formatted="false">Datum</string>
+<string name="delete_ask" formatted="false">“%s” definitief verwijderen?</string>
+<string name="yes_delete" formatted="false">Verwijderen</string>
+<string name="cancel" formatted="false">Annuleren</string>
+<string name="delete_fail" formatted="false">Verwijderen mislukt</string>
+<string name="cant_play" formatted="false">Dit bestand kan niet worden afgespeeld</string>
+<string name="cant_open" formatted="false">Het bestand of de link kan niet worden geopend</string>
+<string name="now_playing" formatted="false">Speelt nu</string>
+<string name="queue" formatted="false">Wachtrij</string>
+<string name="shuffle" formatted="false">Shuffle</string>
+<string name="repeat" formatted="false">Herhalen</string>
+<string name="speed" formatted="false">Snelheid</string>
+<string name="timer" formatted="false">Timer</string>
+<string name="subtitles" formatted="false">Ondertiteling</string>
+<string name="audio_track" formatted="false">Audiospoor</string>
+<string name="lock" formatted="false">Vergrendelen</string>
+<string name="unlock" formatted="false">Ontgrendelen</string>
+<string name="rotate" formatted="false">Draaien</string>
+<string name="fit" formatted="false">Passend</string>
+<string name="crop" formatted="false">Bijsnijden</string>
+<string name="stretch" formatted="false">Uitrekken</string>
+<string name="audio" formatted="false">Audio</string>
+<string name="popup" formatted="false">Pop-up</string>
+<string name="screenshot" formatted="false">Schermafbeelding</string>
+<string name="start_over" formatted="false">Opnieuw beginnen</string>
+<string name="ab_a" formatted="false">Begin ingesteld. Tik bij het eindpunt weer op A-B</string>
+<string name="ab_more" formatted="false">Kies een punt na het begin</string>
+<string name="ab_on" formatted="false">Dit deel wordt herhaald</string>
+<string name="ab_off" formatted="false">A-B-herhaling is uit</string>
+<string name="sw" formatted="false">Softwaredecoder</string>
+<string name="hw" formatted="false">Hardwaredecoder</string>
+<string name="bg_audio" formatted="false">Audio speelt door op de achtergrond</string>
+<string name="no_pip" formatted="false">Het pop-upvenster werkt niet op deze telefoon</string>
+<string name="shot_fail" formatted="false">Schermafbeelding mislukt</string>
+<string name="shot_ok" formatted="false">Opgeslagen in galerij</string>
+<string name="auto_popup" formatted="false">Pop-up bij verlaten</string>
+<string name="on" formatted="false">Aan</string>
+<string name="off" formatted="false">Uit</string>
+<string name="none" formatted="false">Geen</string>
+<string name="external" formatted="false">Extern bestand</string>
+<string name="track" formatted="false">Spoor</string>
+<string name="no_audio" formatted="false">Deze video heeft geen audio</string>
+<string name="open_sub" formatted="false">Ondertitelbestand openen</string>
+<string name="text_size" formatted="false">Tekstgrootte</string>
+<string name="text_color" formatted="false">Tekstkleur</string>
+<string name="sub_time" formatted="false">Timing ondertiteling</string>
+<string name="white" formatted="false">Wit</string>
+<string name="yellow" formatted="false">Geel</string>
+<string name="green" formatted="false">Groen</string>
+<string name="sky" formatted="false">Hemelsblauw</string>
+<string name="earlier" formatted="false">Eerder</string>
+<string name="later" formatted="false">Later</string>
+<string name="pick_sub" formatted="false">Kies een SRT-, ASS- of VTT-bestand</string>
+<string name="sub_added" formatted="false">Ondertiteling toegevoegd</string>
+<string name="mins" formatted="false">%s min</string>
+<string name="settings" formatted="false">Instellingen</string>
+<string name="list" formatted="false">Lijst</string>
+<string name="player" formatted="false">Speler</string>
+<string name="decoder" formatted="false">Decoder</string>
+<string name="general" formatted="false">Algemeen</string>
+<string name="development" formatted="false">Ontwikkeling</string>
+<string name="app" formatted="false">App</string>
+<string name="theme" formatted="false">Thema</string>
+<string name="adaptive" formatted="false">Adaptief</string>
+<string name="light" formatted="false">Licht</string>
+<string name="dark" formatted="false">Donker</string>
+<string name="classic" formatted="false">Klassiek</string>
+<string name="main_color" formatted="false">Hoofdkleur</string>
+<string name="thumbs" formatted="false">Afbeeldingen tonen</string>
+<string name="details" formatted="false">Bestandsdetails tonen</string>
+<string name="resume" formatted="false">Verdergaan waar je was</string>
+<string name="auto_next" formatted="false">Volgende automatisch afspelen</string>
+<string name="skip_step" formatted="false">Sprong bij dubbeltik</string>
+<string name="hold_speed" formatted="false">Snelheid bij vasthouden</string>
+<string name="gest_vol" formatted="false">Vegen voor volume</string>
+<string name="gest_bright" formatted="false">Vegen voor helderheid</string>
+<string name="gest_seek" formatted="false">Vegen om te spoelen</string>
+<string name="gest_zoom" formatted="false">Knijpen om te zoomen</string>
+<string name="orientation" formatted="false">Schermrichting</string>
+<string name="auto" formatted="false">Automatisch</string>
+<string name="landscape" formatted="false">Liggend</string>
+<string name="portrait" formatted="false">Staand</string>
+<string name="customize" formatted="false">Knoppen kiezen</string>
+<string name="preview" formatted="false">Voorbeeld tijdens spoelen</string>
+<string name="boost" formatted="false">Volumeversterking</string>
+<string name="effects" formatted="false">Effecten</string>
+<string name="surround" formatted="false">Surround</string>
+<string name="skip_silence" formatted="false">Stilte overslaan</string>
+<string name="unplug" formatted="false">Pauzeren als koptelefoon losgaat</string>
+<string name="sub_show" formatted="false">Ondertitels automatisch tonen</string>
+<string name="sub_bg" formatted="false">Achtergrond achter tekst</string>
+<string name="clear_history" formatted="false">Kijkgeschiedenis wissen</string>
+<string name="done" formatted="false">Klaar</string>
+<string name="reset" formatted="false">Instellingen herstellen</string>
+<string name="reset_ask" formatted="false">Alle instellingen herstellen? Je video\'s en muziek blijven zoals ze zijn</string>
+<string name="stats" formatted="false">Videogegevens op het scherm tonen</string>
+<string name="copy_info" formatted="false">Telefoon- en appgegevens kopiëren</string>
+<string name="copied" formatted="false">Gekopieerd</string>
+<string name="clear_cache" formatted="false">Opgeslagen afbeeldingen wissen</string>
+<string name="auto_update" formatted="false">Automatisch naar updates zoeken</string>
+<string name="made_by" formatted="false">Gemaakt door</string>
+<string name="email" formatted="false">E-mail</string>
+<string name="report" formatted="false">Probleem melden</string>
+<string name="license" formatted="false">Licentie</string>
+<string name="version" formatted="false">Versie</string>
+<string name="how_to" formatted="false">Zo werkt het</string>
+<string name="faq" formatted="false">Veelgestelde vragen</string>
+<string name="check_update" formatted="false">Zoeken naar updates</string>
+<string name="checking" formatted="false">Bezig met zoeken…</string>
+<string name="latest" formatted="false">Je hebt de nieuwste versie</string>
+<string name="update_ready" formatted="false">Versie %s is beschikbaar</string>
+<string name="update_now" formatted="false">Downloaden en installeren</string>
+<string name="downloading" formatted="false">Downloaden…</string>
+<string name="update_fail" formatted="false">Bijwerken mislukt. Controleer internet en probeer het opnieuw</string>
+<string name="install_perm" formatted="false">Sta Zappo toe apps te installeren en tik daarna weer op bijwerken</string>
+<string name="website" formatted="false">Website</string>
+<string name="bin" formatted="false">Prullenbak</string>
+<string name="bin_empty" formatted="false">De prullenbak is leeg</string>
+<string name="select_all" formatted="false">Alles selecteren</string>
+<string name="restore" formatted="false">Terugzetten</string>
+<string name="delete_forever" formatted="false">Definitief verwijderen</string>
+<string name="selected" formatted="false">%s geselecteerd</string>
+<string name="delete_n_ask" formatted="false">Geselecteerde items definitief verwijderen?</string>
+<string name="moved_bin" formatted="false">Naar prullenbak verplaatst</string>
+<string name="move_fail" formatted="false">Bestand kon niet worden verplaatst</string>
+<string name="restored" formatted="false">Teruggezet</string>
+<string name="locked" formatted="false">Vergrendelde map</string>
+<string name="lock_add" formatted="false">Naar vergrendelde map verplaatsen</string>
+<string name="lock_empty" formatted="false">Bestanden die je vergrendelt staan hier</string>
+<string name="lock_warn" formatted="false">Vergrendelde bestanden staan in Zappo. Als je Zappo verwijdert of de gegevens wist, ben je ze kwijt. Een vergeten pincode kan niet worden hersteld</string>
+<string name="pin_new" formatted="false">Kies een pincode van minstens 4 cijfers</string>
+<string name="pin_again" formatted="false">Voer de pincode opnieuw in</string>
+<string name="pin_enter" formatted="false">Voer je pincode in</string>
+<string name="pin_wrong" formatted="false">Onjuiste pincode</string>
+<string name="pin_wait" formatted="false">Te veel pogingen. Wacht 30 seconden</string>
+<string name="pin_change" formatted="false">Pincode wijzigen</string>
+<string name="moving" formatted="false">Verplaatsen…</string>
+<string name="use_bin" formatted="false">Prullenbak gebruiken</string>
+<string name="go_on" formatted="false">Doorgaan</string>
+<string name="add" formatted="false">Toevoegen</string>
+<string name="night" formatted="false">Nachtmodus</string>
+<string name="mute" formatted="false">Dempen</string>
+<string name="floating" formatted="false">Zwevend venster</string>
+<string name="overlay_perm" formatted="false">Sta Zappo toe boven andere apps te verschijnen en probeer het opnieuw</string>
+<string name="bookmarks" formatted="false">Bladwijzers</string>
+<string name="bookmark_add" formatted="false">Hier bladwijzer toevoegen</string>
+<string name="lyrics" formatted="false">Songtekst</string>
+<string name="lyrics_none" formatted="false">Dit nummer heeft geen songtekst. Je kunt je eigen LRC-bestand openen</string>
+<string name="lyrics_open" formatted="false">LRC-bestand openen</string>
+<string name="close" formatted="false">Sluiten</string>
+<string name="tools" formatted="false">Hulpmiddelen</string>
+<string name="network" formatted="false">Lokaal netwerk</string>
+<string name="add_server" formatted="false">Server toevoegen</string>
+<string name="scan" formatted="false">Servers zoeken</string>
+<string name="scanning" formatted="false">Je netwerk wordt doorzocht…</string>
+<string name="scan_none" formatted="false">Geen servers gevonden</string>
+<string name="address" formatted="false">Serveradres</string>
+<string name="port" formatted="false">Poort</string>
+<string name="user" formatted="false">Gebruikersnaam</string>
+<string name="password" formatted="false">Wachtwoord</string>
+<string name="anonymous" formatted="false">Inloggen zonder account</string>
+<string name="server_name" formatted="false">Naam</string>
+<string name="path" formatted="false">Pad</string>
+<string name="mode" formatted="false">Modus</string>
+<string name="active" formatted="false">Actief</string>
+<string name="passive" formatted="false">Passief</string>
+<string name="encoding" formatted="false">Codering</string>
+<string name="security" formatted="false">Beveiligingsmodus</string>
+<string name="explicit" formatted="false">Expliciet</string>
+<string name="implicit" formatted="false">Impliciet</string>
+<string name="key_login" formatted="false">Inloggen met een sleutel</string>
+<string name="key_pick" formatted="false">Sleutelbestand kiezen</string>
+<string name="connect" formatted="false">Verbinden</string>
+<string name="connecting" formatted="false">Verbinden…</string>
+<string name="net_fail" formatted="false">Verbinden mislukt. Controleer het adres en de wifi</string>
+<string name="login_fail" formatted="false">Gebruikersnaam of wachtwoord onjuist</string>
+<string name="id_changed" formatted="false">De identiteit van deze server is veranderd. Verbind alleen als je weet waarom</string>
+<string name="trust" formatted="false">Nieuwe identiteit vertrouwen</string>
+<string name="edit" formatted="false">Bewerken</string>
+<string name="remove" formatted="false">Verwijderen</string>
+<string name="empty_folder" formatted="false">Hier staan geen video\'s of muziek</string>
+<string name="no_servers" formatted="false">Voeg een server toe om vanaf je computer of NAS af te spelen</string>
+<string name="h1" formatted="false">Tik bovenaan op Video\'s of Muziek om een onderdeel te kiezen.</string>
+<string name="h2" formatted="false">Veeg in een video rechts omhoog of omlaag voor volume en links voor helderheid.</string>
+<string name="h3" formatted="false">Veeg opzij om te spoelen. Dubbeltik op de zijkanten om te springen.</string>
+<string name="h4" formatted="false">Knijp met twee vingers om het beeld groter of kleiner te maken.</string>
+<string name="h5" formatted="false">Tik op de drie puntjes naast een bestand om te delen, verwijderen, vergrendelen of aan een afspeellijst toe te voegen.</string>
+<string name="h6" formatted="false">In het menu bovenaan vind je instellingen, prullenbak, vergrendelde map en lokaal netwerk.</string>
+<string name="q1" formatted="false">Waarom staat mijn video niet in de lijst?</string>
+<string name="a1" formatted="false">Controleer of Zappo bij je video\'s en muziek mag en tik in het menu op Bibliotheek vernieuwen.</string>
+<string name="q2" formatted="false">De video hapert of heeft geen beeld. Wat nu?</string>
+<string name="a2" formatted="false">Wissel in de hulpmiddelen van de speler de decoder tussen HW en SW.</string>
+<string name="q3" formatted="false">Waar gaan verwijderde bestanden heen?</string>
+<string name="a3" formatted="false">Naar de prullenbak. Vanaf Android 11 wist de telefoon ze na 30 dagen.</string>
+<string name="q4" formatted="false">Hoe krijg ik nieuwe versies?</string>
+<string name="a4" formatted="false">Tik in Instellingen op Zoeken naar updates. Je telefoon vraagt of je wilt installeren.</string>
+<string name="q5" formatted="false">Verzamelt Zappo mijn gegevens?</string>
+<string name="a5" formatted="false">Nee. Internet wordt alleen gebruikt voor links die je afspeelt, je eigen servers en updates.</string>
+</resources>

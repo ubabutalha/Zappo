@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="flat" formatted="false">Phẳng</string>
+<string name="bass" formatted="false">Âm trầm</string>
+<string name="vocal" formatted="false">Giọng hát</string>
+<string name="rock" formatted="false">Rock</string>
+<string name="pop" formatted="false">Pop</string>
+<string name="treble" formatted="false">Âm bổng</string>
+<string name="eq" formatted="false">Bộ chỉnh âm</string>
+<string name="eq_first" formatted="false">Hãy phát nội dung trước, rồi mở bộ chỉnh âm</string>
+<string name="eq_no" formatted="false">Bộ chỉnh âm không hoạt động trên điện thoại này</string>
+<string name="storage" formatted="false">Bộ nhớ điện thoại</string>
+<string name="unknown" formatted="false">Nghệ sĩ không rõ</string>
+<string name="folders" formatted="false">Thư mục</string>
+<string name="all_videos" formatted="false">Tất cả video</string>
+<string name="unfinished" formatted="false">Xem dở</string>
+<string name="songs" formatted="false">Bài hát</string>
+<string name="albums" formatted="false">Album</string>
+<string name="artists" formatted="false">Nghệ sĩ</string>
+<string name="favs" formatted="false">Yêu thích</string>
+<string name="playlists" formatted="false">Danh sách phát</string>
+<string name="videos" formatted="false">Video</string>
+<string name="music" formatted="false">Nhạc</string>
+<string name="search" formatted="false">Tìm kiếm</string>
+<string name="sort" formatted="false">Sắp xếp</string>
+<string name="more" formatted="false">Thêm</string>
+<string name="allow" formatted="false">Cho phép truy cập</string>
+<string name="play_pause" formatted="false">Phát hoặc tạm dừng</string>
+<string name="next" formatted="false">Tiếp theo</string>
+<string name="prev" formatted="false">Trước đó</string>
+<string name="back" formatted="false">Quay lại</string>
+<string name="new_list" formatted="false">Danh sách phát mới</string>
+<string name="shuffle_all" formatted="false">Phát ngẫu nhiên tất cả</string>
+<string name="loading" formatted="false">Đang tải…</string>
+<string name="no_match" formatted="false">Không tìm thấy gì</string>
+<string name="need_perm" formatted="false">Zappo cần quyền để hiển thị video và nhạc trên điện thoại của bạn</string>
+<string name="fav_empty" formatted="false">Thêm mục yêu thích từ menu bên cạnh bài hát</string>
+<string name="unfin_empty" formatted="false">Video bạn dừng giữa chừng sẽ hiện ở đây</string>
+<string name="no_songs" formatted="false">Không có bài hát trên điện thoại này</string>
+<string name="no_videos" formatted="false">Không có video trên điện thoại này</string>
+<string name="about_text" formatted="false">Trình phát video và nhạc không quảng cáo. Không thu thập dữ liệu của bạn.</string>
+<string name="newest" formatted="false">Mới nhất trước</string>
+<string name="name" formatted="false">Tên</string>
+<string name="longest" formatted="false">Dài nhất trước</string>
+<string name="largest" formatted="false">Lớn nhất trước</string>
+<string name="open_file" formatted="false">Mở tệp</string>
+<string name="open_link" formatted="false">Phát liên kết</string>
+<string name="play" formatted="false">Phát</string>
+<string name="sleep" formatted="false">Hẹn giờ ngủ</string>
+<string name="refresh" formatted="false">Làm mới thư viện</string>
+<string name="about" formatted="false">Giới thiệu</string>
+<string name="no_fm" formatted="false">Không tìm thấy trình quản lý tệp</string>
+<string name="open_source" formatted="false">Mã nguồn mở</string>
+<string name="language" formatted="false">Ngôn ngữ</string>
+<string name="system_lang" formatted="false">Ngôn ngữ điện thoại</string>
+<string name="deleted" formatted="false">Đã xóa</string>
+<string name="create" formatted="false">Tạo</string>
+<string name="play_next" formatted="false">Phát tiếp theo</string>
+<string name="add_queue" formatted="false">Thêm vào hàng đợi</string>
+<string name="fav_add" formatted="false">Thêm vào yêu thích</string>
+<string name="fav_rem" formatted="false">Xóa khỏi yêu thích</string>
+<string name="add_list" formatted="false">Thêm vào danh sách phát</string>
+<string name="remove_list" formatted="false">Xóa khỏi danh sách phát này</string>
+<string name="delete_list" formatted="false">Xóa danh sách phát</string>
+<string name="share" formatted="false">Chia sẻ</string>
+<string name="info" formatted="false">Chi tiết</string>
+<string name="delete" formatted="false">Xóa khỏi điện thoại</string>
+<string name="from_start" formatted="false">Phát từ đầu</string>
+<string name="audio_only" formatted="false">Chỉ phát âm thanh</string>
+<string name="added" formatted="false">Đã thêm</string>
+<string name="file" formatted="false">Tệp</string>
+<string name="folder" formatted="false">Thư mục</string>
+<string name="artist" formatted="false">Nghệ sĩ</string>
+<string name="album" formatted="false">Album</string>
+<string name="resolution" formatted="false">Độ phân giải</string>
+<string name="length" formatted="false">Thời lượng</string>
+<string name="size" formatted="false">Kích thước</string>
+<string name="date" formatted="false">Ngày</string>
+<string name="delete_ask" formatted="false">Xóa vĩnh viễn “%s”?</string>
+<string name="yes_delete" formatted="false">Xóa</string>
+<string name="cancel" formatted="false">Hủy</string>
+<string name="delete_fail" formatted="false">Không thể xóa</string>
+<string name="cant_play" formatted="false">Không thể phát tệp này</string>
+<string name="cant_open" formatted="false">Không thể mở tệp hoặc liên kết</string>
+<string name="now_playing" formatted="false">Đang phát</string>
+<string name="queue" formatted="false">Hàng đợi</string>
+<string name="shuffle" formatted="false">Ngẫu nhiên</string>
+<string name="repeat" formatted="false">Lặp lại</string>
+<string name="speed" formatted="false">Tốc độ</string>
+<string name="timer" formatted="false">Hẹn giờ</string>
+<string name="subtitles" formatted="false">Phụ đề</string>
+<string name="audio_track" formatted="false">Bản âm thanh</string>
+<string name="lock" formatted="false">Khóa</string>
+<string name="unlock" formatted="false">Mở khóa</string>
+<string name="rotate" formatted="false">Xoay</string>
+<string name="fit" formatted="false">Vừa</string>
+<string name="crop" formatted="false">Cắt</string>
+<string name="stretch" formatted="false">Kéo giãn</string>
+<string name="audio" formatted="false">Âm thanh</string>
+<string name="popup" formatted="false">Cửa sổ nổi</string>
+<string name="screenshot" formatted="false">Chụp màn hình</string>
+<string name="start_over" formatted="false">Xem lại từ đầu</string>
+<string name="ab_a" formatted="false">Đã đặt điểm đầu. Chạm A-B lần nữa ở điểm cuối</string>
+<string name="ab_more" formatted="false">Chọn một điểm sau điểm đầu</string>
+<string name="ab_on" formatted="false">Đoạn này sẽ được lặp lại</string>
+<string name="ab_off" formatted="false">Đã tắt lặp A-B</string>
+<string name="sw" formatted="false">Bộ giải mã phần mềm</string>
+<string name="hw" formatted="false">Bộ giải mã phần cứng</string>
+<string name="bg_audio" formatted="false">Âm thanh sẽ tiếp tục phát trong nền</string>
+<string name="no_pip" formatted="false">Cửa sổ nổi không hoạt động trên điện thoại này</string>
+<string name="shot_fail" formatted="false">Không thể chụp màn hình</string>
+<string name="shot_ok" formatted="false">Đã lưu vào thư viện ảnh</string>
+<string name="auto_popup" formatted="false">Cửa sổ nổi khi thoát</string>
+<string name="on" formatted="false">Bật</string>
+<string name="off" formatted="false">Tắt</string>
+<string name="none" formatted="false">Không có</string>
+<string name="external" formatted="false">Tệp bên ngoài</string>
+<string name="track" formatted="false">Bản</string>
+<string name="no_audio" formatted="false">Video này không có âm thanh</string>
+<string name="open_sub" formatted="false">Mở tệp phụ đề</string>
+<string name="text_size" formatted="false">Cỡ chữ</string>
+<string name="text_color" formatted="false">Màu chữ</string>
+<string name="sub_time" formatted="false">Thời gian phụ đề</string>
+<string name="white" formatted="false">Trắng</string>
+<string name="yellow" formatted="false">Vàng</string>
+<string name="green" formatted="false">Xanh lá</string>
+<string name="sky" formatted="false">Xanh da trời</string>
+<string name="earlier" formatted="false">Sớm hơn</string>
+<string name="later" formatted="false">Muộn hơn</string>
+<string name="pick_sub" formatted="false">Chọn tệp SRT, ASS hoặc VTT</string>
+<string name="sub_added" formatted="false">Đã thêm phụ đề</string>
+<string name="mins" formatted="false">%s phút</string>
+<string name="settings" formatted="false">Cài đặt</string>
+<string name="list" formatted="false">Danh sách</string>
+<string name="player" formatted="false">Trình phát</string>
+<string name="decoder" formatted="false">Bộ giải mã</string>
+<string name="general" formatted="false">Chung</string>
+<string name="development" formatted="false">Phát triển</string>
+<string name="app" formatted="false">Ứng dụng</string>
+<string name="theme" formatted="false">Giao diện</string>
+<string name="adaptive" formatted="false">Theo điện thoại</string>
+<string name="light" formatted="false">Sáng</string>
+<string name="dark" formatted="false">Tối</string>
+<string name="classic" formatted="false">Cổ điển</string>
+<string name="main_color" formatted="false">Màu chính</string>
+<string name="thumbs" formatted="false">Hiện hình ảnh</string>
+<string name="details" formatted="false">Hiện chi tiết tệp</string>
+<string name="resume" formatted="false">Tiếp tục từ chỗ đã dừng</string>
+<string name="auto_next" formatted="false">Tự phát mục tiếp theo</string>
+<string name="skip_step" formatted="false">Tua khi chạm hai lần</string>
+<string name="hold_speed" formatted="false">Tốc độ khi giữ</string>
+<string name="gest_vol" formatted="false">Vuốt chỉnh âm lượng</string>
+<string name="gest_bright" formatted="false">Vuốt chỉnh độ sáng</string>
+<string name="gest_seek" formatted="false">Vuốt để tua video</string>
+<string name="gest_zoom" formatted="false">Chụm để thu phóng</string>
+<string name="orientation" formatted="false">Hướng màn hình</string>
+<string name="auto" formatted="false">Tự động</string>
+<string name="landscape" formatted="false">Ngang</string>
+<string name="portrait" formatted="false">Dọc</string>
+<string name="customize" formatted="false">Chọn nút</string>
+<string name="preview" formatted="false">Ảnh xem trước khi tua</string>
+<string name="boost" formatted="false">Tăng âm lượng</string>
+<string name="effects" formatted="false">Hiệu ứng</string>
+<string name="surround" formatted="false">Âm thanh vòm</string>
+<string name="skip_silence" formatted="false">Bỏ qua đoạn im lặng</string>
+<string name="unplug" formatted="false">Tạm dừng khi rút tai nghe</string>
+<string name="sub_show" formatted="false">Tự hiện phụ đề</string>
+<string name="sub_bg" formatted="false">Nền sau chữ</string>
+<string name="clear_history" formatted="false">Xóa lịch sử xem</string>
+<string name="done" formatted="false">Xong</string>
+<string name="reset" formatted="false">Đặt lại cài đặt</string>
+<string name="reset_ask" formatted="false">Đặt lại mọi cài đặt? Video và nhạc của bạn vẫn giữ nguyên</string>
+<string name="stats" formatted="false">Hiện thông tin video trên màn hình</string>
+<string name="copy_info" formatted="false">Sao chép thông tin điện thoại và ứng dụng</string>
+<string name="copied" formatted="false">Đã sao chép</string>
+<string name="clear_cache" formatted="false">Xóa hình đã lưu</string>
+<string name="auto_update" formatted="false">Tự kiểm tra bản cập nhật</string>
+<string name="made_by" formatted="false">Tác giả</string>
+<string name="email" formatted="false">Email</string>
+<string name="report" formatted="false">Báo sự cố</string>
+<string name="license" formatted="false">Giấy phép</string>
+<string name="version" formatted="false">Phiên bản</string>
+<string name="how_to" formatted="false">Cách dùng</string>
+<string name="faq" formatted="false">Câu hỏi thường gặp</string>
+<string name="check_update" formatted="false">Kiểm tra bản cập nhật</string>
+<string name="checking" formatted="false">Đang kiểm tra…</string>
+<string name="latest" formatted="false">Bạn đang dùng bản mới nhất</string>
+<string name="update_ready" formatted="false">Đã có phiên bản %s</string>
+<string name="update_now" formatted="false">Tải xuống và cài đặt</string>
+<string name="downloading" formatted="false">Đang tải xuống…</string>
+<string name="update_fail" formatted="false">Không thể cập nhật. Kiểm tra internet rồi thử lại</string>
+<string name="install_perm" formatted="false">Cho phép Zappo cài ứng dụng, rồi chạm cập nhật lần nữa</string>
+<string name="website" formatted="false">Trang web</string>
+<string name="bin" formatted="false">Thùng rác</string>
+<string name="bin_empty" formatted="false">Thùng rác trống</string>
+<string name="select_all" formatted="false">Chọn tất cả</string>
+<string name="restore" formatted="false">Khôi phục</string>
+<string name="delete_forever" formatted="false">Xóa vĩnh viễn</string>
+<string name="selected" formatted="false">Đã chọn %s</string>
+<string name="delete_n_ask" formatted="false">Xóa vĩnh viễn các mục đã chọn?</string>
+<string name="moved_bin" formatted="false">Đã chuyển vào thùng rác</string>
+<string name="move_fail" formatted="false">Không thể chuyển tệp</string>
+<string name="restored" formatted="false">Đã khôi phục</string>
+<string name="locked" formatted="false">Thư mục khóa</string>
+<string name="lock_add" formatted="false">Chuyển vào thư mục khóa</string>
+<string name="lock_empty" formatted="false">Các tệp bạn khóa sẽ hiện ở đây</string>
+<string name="lock_warn" formatted="false">Tệp khóa được giữ bên trong Zappo. Nếu bạn gỡ Zappo hoặc xóa dữ liệu của nó, các tệp sẽ mất. Không thể lấy lại mã PIN đã quên</string>
+<string name="pin_new" formatted="false">Chọn mã PIN ít nhất 4 chữ số</string>
+<string name="pin_again" formatted="false">Nhập lại mã PIN</string>
+<string name="pin_enter" formatted="false">Nhập mã PIN</string>
+<string name="pin_wrong" formatted="false">Sai mã PIN</string>
+<string name="pin_wait" formatted="false">Thử quá nhiều lần. Chờ 30 giây</string>
+<string name="pin_change" formatted="false">Đổi mã PIN</string>
+<string name="moving" formatted="false">Đang chuyển…</string>
+<string name="use_bin" formatted="false">Dùng thùng rác</string>
+<string name="go_on" formatted="false">Tiếp tục</string>
+<string name="add" formatted="false">Thêm</string>
+<string name="night" formatted="false">Chế độ ban đêm</string>
+<string name="mute" formatted="false">Tắt tiếng</string>
+<string name="floating" formatted="false">Cửa sổ nổi tự do</string>
+<string name="overlay_perm" formatted="false">Cho phép Zappo hiện trên ứng dụng khác, rồi thử lại</string>
+<string name="bookmarks" formatted="false">Dấu trang</string>
+<string name="bookmark_add" formatted="false">Thêm dấu trang tại đây</string>
+<string name="lyrics" formatted="false">Lời bài hát</string>
+<string name="lyrics_none" formatted="false">Bài này không có lời. Bạn có thể mở tệp LRC của mình</string>
+<string name="lyrics_open" formatted="false">Mở tệp LRC</string>
+<string name="close" formatted="false">Đóng</string>
+<string name="tools" formatted="false">Công cụ</string>
+<string name="network" formatted="false">Mạng nội bộ</string>
+<string name="add_server" formatted="false">Thêm máy chủ</string>
+<string name="scan" formatted="false">Tìm máy chủ</string>
+<string name="scanning" formatted="false">Đang tìm trong mạng…</string>
+<string name="scan_none" formatted="false">Không tìm thấy máy chủ</string>
+<string name="address" formatted="false">Địa chỉ máy chủ</string>
+<string name="port" formatted="false">Cổng</string>
+<string name="user" formatted="false">Tên người dùng</string>
+<string name="password" formatted="false">Mật khẩu</string>
+<string name="anonymous" formatted="false">Đăng nhập không cần tài khoản</string>
+<string name="server_name" formatted="false">Tên</string>
+<string name="path" formatted="false">Đường dẫn</string>
+<string name="mode" formatted="false">Chế độ</string>
+<string name="active" formatted="false">Chủ động</string>
+<string name="passive" formatted="false">Bị động</string>
+<string name="encoding" formatted="false">Mã hóa ký tự</string>
+<string name="security" formatted="false">Chế độ bảo mật</string>
+<string name="explicit" formatted="false">Tường minh</string>
+<string name="implicit" formatted="false">Ngầm định</string>
+<string name="key_login" formatted="false">Đăng nhập bằng khóa</string>
+<string name="key_pick" formatted="false">Chọn tệp khóa</string>
+<string name="connect" formatted="false">Kết nối</string>
+<string name="connecting" formatted="false">Đang kết nối…</string>
+<string name="net_fail" formatted="false">Không thể kết nối. Kiểm tra địa chỉ và Wi-Fi</string>
+<string name="login_fail" formatted="false">Sai tên người dùng hoặc mật khẩu</string>
+<string name="id_changed" formatted="false">Danh tính của máy chủ này đã đổi. Chỉ kết nối nếu bạn biết lý do</string>
+<string name="trust" formatted="false">Tin danh tính mới</string>
+<string name="edit" formatted="false">Sửa</string>
+<string name="remove" formatted="false">Gỡ</string>
+<string name="empty_folder" formatted="false">Không có video hay nhạc ở đây</string>
+<string name="no_servers" formatted="false">Thêm máy chủ để phát từ máy tính hoặc NAS</string>
+<string name="h1" formatted="false">Chạm Video hoặc Nhạc ở trên cùng để chọn mục.</string>
+<string name="h2" formatted="false">Trong video, vuốt lên xuống bên phải để chỉnh âm lượng, bên trái để chỉnh độ sáng.</string>
+<string name="h3" formatted="false">Vuốt ngang để tua video. Chạm hai lần ở hai bên để nhảy.</string>
+<string name="h4" formatted="false">Dùng hai ngón tay để phóng to hoặc thu nhỏ hình.</string>
+<string name="h5" formatted="false">Chạm ba chấm cạnh tệp để chia sẻ, xóa, khóa hoặc thêm vào danh sách phát.</string>
+<string name="h6" formatted="false">Menu trên cùng có cài đặt, thùng rác, thư mục khóa và mạng nội bộ.</string>
+<string name="q1" formatted="false">Sao video của tôi không có trong danh sách?</string>
+<string name="a1" formatted="false">Kiểm tra Zappo đã được quyền xem video và nhạc, rồi chạm Làm mới thư viện trong menu.</string>
+<string name="q2" formatted="false">Video bị giật hoặc không có hình. Làm sao?</string>
+<string name="a2" formatted="false">Trong công cụ của trình phát, đổi bộ giải mã giữa HW và SW.</string>
+<string name="q3" formatted="false">Tệp đã xóa đi đâu?</string>
+<string name="a3" formatted="false">Vào thùng rác. Từ Android 11, điện thoại xóa chúng sau 30 ngày.</string>
+<string name="q4" formatted="false">Làm sao có phiên bản mới?</string>
+<string name="a4" formatted="false">Chạm Kiểm tra bản cập nhật trong Cài đặt. Điện thoại sẽ hỏi bạn xác nhận cài đặt.</string>
+<string name="q5" formatted="false">Zappo có thu thập dữ liệu của tôi không?</string>
+<string name="a5" formatted="false">Không. Internet chỉ dùng cho liên kết bạn phát, máy chủ của bạn và kiểm tra cập nhật.</string>
+</resources>

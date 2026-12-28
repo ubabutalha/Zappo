@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="flat" formatted="false">ہموار</string>
+<string name="bass" formatted="false">بیس</string>
+<string name="vocal" formatted="false">آواز</string>
+<string name="rock" formatted="false">راک</string>
+<string name="pop" formatted="false">پاپ</string>
+<string name="treble" formatted="false">ٹریبل</string>
+<string name="eq" formatted="false">ایکولائزر</string>
+<string name="eq_first" formatted="false">پہلے کچھ چلائیں، پھر ایکولائزر کھولیں</string>
+<string name="eq_no" formatted="false">اس فون پر ایکولائزر کام نہیں کرتا</string>
+<string name="storage" formatted="false">فون اسٹوریج</string>
+<string name="unknown" formatted="false">نامعلوم فنکار</string>
+<string name="folders" formatted="false">فولڈرز</string>
+<string name="all_videos" formatted="false">تمام ویڈیوز</string>
+<string name="unfinished" formatted="false">ادھوری</string>
+<string name="songs" formatted="false">گانے</string>
+<string name="albums" formatted="false">البمز</string>
+<string name="artists" formatted="false">فنکار</string>
+<string name="favs" formatted="false">پسندیدہ</string>
+<string name="playlists" formatted="false">پلے لسٹس</string>
+<string name="videos" formatted="false">ویڈیوز</string>
+<string name="music" formatted="false">موسیقی</string>
+<string name="search" formatted="false">تلاش</string>
+<string name="sort" formatted="false">ترتیب</string>
+<string name="more" formatted="false">مزید</string>
+<string name="allow" formatted="false">اجازت دیں</string>
+<string name="play_pause" formatted="false">چلائیں یا روکیں</string>
+<string name="next" formatted="false">اگلا</string>
+<string name="prev" formatted="false">پچھلا</string>
+<string name="back" formatted="false">واپس</string>
+<string name="new_list" formatted="false">نئی پلے لسٹ</string>
+<string name="shuffle_all" formatted="false">سب شفل کریں</string>
+<string name="loading" formatted="false">لوڈ ہو رہا ہے…</string>
+<string name="no_match" formatted="false">کچھ نہیں ملا</string>
+<string name="need_perm" formatted="false">فون کی ویڈیوز اور گانے دکھانے کے لیے Zappo کو اجازت درکار ہے</string>
+<string name="fav_empty" formatted="false">گانے کے ساتھ والے مینو سے پسندیدہ میں شامل کریں</string>
+<string name="unfin_empty" formatted="false">درمیان میں روکی گئی ویڈیوز یہاں نظر آئیں گی</string>
+<string name="no_songs" formatted="false">اس فون میں کوئی گانا نہیں</string>
+<string name="no_videos" formatted="false">اس فون میں کوئی ویڈیو نہیں</string>
+<string name="about_text" formatted="false">اشتہارات کے بغیر ویڈیو اور میوزک پلیئر۔ یہ آپ کا ڈیٹا جمع نہیں کرتا۔</string>
+<string name="newest" formatted="false">نئی پہلے</string>
+<string name="name" formatted="false">نام</string>
+<string name="longest" formatted="false">لمبی پہلے</string>
+<string name="largest" formatted="false">بڑی پہلے</string>
+<string name="open_file" formatted="false">فائل کھولیں</string>
+<string name="open_link" formatted="false">لنک چلائیں</string>
+<string name="play" formatted="false">چلائیں</string>
+<string name="sleep" formatted="false">سلیپ ٹائمر</string>
+<string name="refresh" formatted="false">لائبریری تازہ کریں</string>
+<string name="about" formatted="false">ایپ کے بارے میں</string>
+<string name="no_fm" formatted="false">فائل مینیجر نہیں ملا</string>
+<string name="open_source" formatted="false">اوپن سورس</string>
+<string name="language" formatted="false">زبان</string>
+<string name="system_lang" formatted="false">فون کی زبان</string>
+<string name="deleted" formatted="false">حذف ہو گیا</string>
+<string name="create" formatted="false">بنائیں</string>
+<string name="play_next" formatted="false">اس کے بعد چلائیں</string>
+<string name="add_queue" formatted="false">قطار میں شامل کریں</string>
+<string name="fav_add" formatted="false">پسندیدہ میں شامل کریں</string>
+<string name="fav_rem" formatted="false">پسندیدہ سے ہٹائیں</string>
+<string name="add_list" formatted="false">پلے لسٹ میں شامل کریں</string>
+<string name="remove_list" formatted="false">اس پلے لسٹ سے ہٹائیں</string>
+<string name="delete_list" formatted="false">پلے لسٹ حذف کریں</string>
+<string name="share" formatted="false">شیئر کریں</string>
+<string name="info" formatted="false">تفصیلات</string>
+<string name="delete" formatted="false">فون سے حذف کریں</string>
+<string name="from_start" formatted="false">شروع سے چلائیں</string>
+<string name="audio_only" formatted="false">صرف آڈیو چلائیں</string>
+<string name="added" formatted="false">شامل ہو گیا</string>
+<string name="file" formatted="false">فائل</string>
+<string name="folder" formatted="false">فولڈر</string>
+<string name="artist" formatted="false">فنکار</string>
+<string name="album" formatted="false">البم</string>
+<string name="resolution" formatted="false">ریزولوشن</string>
+<string name="length" formatted="false">دورانیہ</string>
+<string name="size" formatted="false">سائز</string>
+<string name="date" formatted="false">تاریخ</string>
+<string name="delete_ask" formatted="false">“%s” ہمیشہ کے لیے حذف کریں؟</string>
+<string name="yes_delete" formatted="false">حذف کریں</string>
+<string name="cancel" formatted="false">منسوخ</string>
+<string name="delete_fail" formatted="false">حذف نہیں ہو سکا</string>
+<string name="cant_play" formatted="false">یہ فائل نہیں چل سکتی</string>
+<string name="cant_open" formatted="false">فائل یا لنک نہیں کھل رہا</string>
+<string name="now_playing" formatted="false">ابھی چل رہا ہے</string>
+<string name="queue" formatted="false">قطار</string>
+<string name="shuffle" formatted="false">شفل</string>
+<string name="repeat" formatted="false">دہرائیں</string>
+<string name="speed" formatted="false">رفتار</string>
+<string name="timer" formatted="false">ٹائمر</string>
+<string name="subtitles" formatted="false">سب ٹائٹلز</string>
+<string name="audio_track" formatted="false">آڈیو ٹریک</string>
+<string name="lock" formatted="false">لاک</string>
+<string name="unlock" formatted="false">ان لاک</string>
+<string name="rotate" formatted="false">گھمائیں</string>
+<string name="fit" formatted="false">فٹ</string>
+<string name="crop" formatted="false">کراپ</string>
+<string name="stretch" formatted="false">کھینچیں</string>
+<string name="audio" formatted="false">آڈیو</string>
+<string name="popup" formatted="false">پاپ اپ</string>
+<string name="screenshot" formatted="false">اسکرین شاٹ</string>
+<string name="start_over" formatted="false">شروع سے دیکھیں</string>
+<string name="ab_a" formatted="false">آغاز طے ہو گیا۔ اختتام پر دوبارہ A-B دبائیں</string>
+<string name="ab_more" formatted="false">آغاز کے بعد کی جگہ منتخب کریں</string>
+<string name="ab_on" formatted="false">یہ حصہ دہرایا جائے گا</string>
+<string name="ab_off" formatted="false">A-B دہرانا بند ہے</string>
+<string name="sw" formatted="false">سافٹ ویئر ڈیکوڈر</string>
+<string name="hw" formatted="false">ہارڈ ویئر ڈیکوڈر</string>
+<string name="bg_audio" formatted="false">آڈیو پس منظر میں چلتی رہے گی</string>
+<string name="no_pip" formatted="false">اس فون پر پاپ اپ ونڈو کام نہیں کرتی</string>
+<string name="shot_fail" formatted="false">اسکرین شاٹ نہیں لیا جا سکا</string>
+<string name="shot_ok" formatted="false">گیلری میں محفوظ ہو گیا</string>
+<string name="auto_popup" formatted="false">باہر جانے پر پاپ اپ</string>
+<string name="on" formatted="false">آن</string>
+<string name="off" formatted="false">آف</string>
+<string name="none" formatted="false">کوئی نہیں</string>
+<string name="external" formatted="false">بیرونی فائل</string>
+<string name="track" formatted="false">ٹریک</string>
+<string name="no_audio" formatted="false">اس ویڈیو میں آڈیو نہیں</string>
+<string name="open_sub" formatted="false">سب ٹائٹل فائل کھولیں</string>
+<string name="text_size" formatted="false">متن کا سائز</string>
+<string name="text_color" formatted="false">متن کا رنگ</string>
+<string name="sub_time" formatted="false">سب ٹائٹل کا وقت</string>
+<string name="white" formatted="false">سفید</string>
+<string name="yellow" formatted="false">پیلا</string>
+<string name="green" formatted="false">سبز</string>
+<string name="sky" formatted="false">آسمانی</string>
+<string name="earlier" formatted="false">پہلے</string>
+<string name="later" formatted="false">بعد میں</string>
+<string name="pick_sub" formatted="false">SRT، ASS یا VTT فائل منتخب کریں</string>
+<string name="sub_added" formatted="false">سب ٹائٹل شامل ہو گیا</string>
+<string name="mins" formatted="false">%s منٹ</string>
+<string name="settings" formatted="false">سیٹنگز</string>
+<string name="list" formatted="false">فہرست</string>
+<string name="player" formatted="false">پلیئر</string>
+<string name="decoder" formatted="false">ڈیکوڈر</string>
+<string name="general" formatted="false">عمومی</string>
+<string name="development" formatted="false">ڈیولپمنٹ</string>
+<string name="app" formatted="false">ایپ</string>
+<string name="theme" formatted="false">تھیم</string>
+<string name="adaptive" formatted="false">خودکار تھیم</string>
+<string name="light" formatted="false">لائٹ</string>
+<string name="dark" formatted="false">ڈارک</string>
+<string name="classic" formatted="false">کلاسک</string>
+<string name="main_color" formatted="false">مرکزی رنگ</string>
+<string name="thumbs" formatted="false">تصویریں دکھائیں</string>
+<string name="details" formatted="false">فائل کی تفصیل دکھائیں</string>
+<string name="resume" formatted="false">جہاں رکے تھے وہیں سے چلائیں</string>
+<string name="auto_next" formatted="false">اگلی خود چلائیں</string>
+<string name="skip_step" formatted="false">دو بار ٹیپ پر کتنا بڑھے</string>
+<string name="hold_speed" formatted="false">دبائے رکھنے پر رفتار</string>
+<string name="gest_vol" formatted="false">سوائپ سے آواز</string>
+<string name="gest_bright" formatted="false">سوائپ سے روشنی</string>
+<string name="gest_seek" formatted="false">سوائپ سے ویڈیو آگے پیچھے</string>
+<string name="gest_zoom" formatted="false">چٹکی سے زوم</string>
+<string name="orientation" formatted="false">اسکرین کی سمت</string>
+<string name="auto" formatted="false">خودکار</string>
+<string name="landscape" formatted="false">افقی</string>
+<string name="portrait" formatted="false">عمودی</string>
+<string name="customize" formatted="false">بٹن منتخب کریں</string>
+<string name="preview" formatted="false">آگے پیچھے کرتے وقت پیش منظر</string>
+<string name="boost" formatted="false">والیوم بوسٹ</string>
+<string name="effects" formatted="false">ایفیکٹس</string>
+<string name="surround" formatted="false">سراؤنڈ</string>
+<string name="skip_silence" formatted="false">خاموشی چھوڑ دیں</string>
+<string name="unplug" formatted="false">ہیڈفون نکلنے پر روکیں</string>
+<string name="sub_show" formatted="false">سب ٹائٹل خود دکھائیں</string>
+<string name="sub_bg" formatted="false">متن کے پیچھے پس منظر</string>
+<string name="clear_history" formatted="false">دیکھنے کی تاریخ مٹائیں</string>
+<string name="done" formatted="false">ہو گیا</string>
+<string name="reset" formatted="false">سیٹنگز ری سیٹ کریں</string>
+<string name="reset_ask" formatted="false">تمام سیٹنگز ری سیٹ کریں؟ آپ کی ویڈیوز اور گانے ویسے ہی رہیں گے</string>
+<string name="stats" formatted="false">اسکرین پر ویڈیو کی معلومات دکھائیں</string>
+<string name="copy_info" formatted="false">فون اور ایپ کی معلومات کاپی کریں</string>
+<string name="copied" formatted="false">کاپی ہو گیا</string>
+<string name="clear_cache" formatted="false">محفوظ تصویریں مٹائیں</string>
+<string name="auto_update" formatted="false">اپ ڈیٹ خود دیکھیں</string>
+<string name="made_by" formatted="false">بنانے والے</string>
+<string name="email" formatted="false">ای میل</string>
+<string name="report" formatted="false">مسئلہ بتائیں</string>
+<string name="license" formatted="false">لائسنس</string>
+<string name="version" formatted="false">ورژن</string>
+<string name="how_to" formatted="false">استعمال کا طریقہ</string>
+<string name="faq" formatted="false">عام سوالات</string>
+<string name="check_update" formatted="false">اپ ڈیٹ دیکھیں</string>
+<string name="checking" formatted="false">دیکھا جا رہا ہے…</string>
+<string name="latest" formatted="false">آپ کے پاس تازہ ترین ورژن ہے</string>
+<string name="update_ready" formatted="false">ورژن %s دستیاب ہے</string>
+<string name="update_now" formatted="false">ڈاؤن لوڈ اور انسٹال کریں</string>
+<string name="downloading" formatted="false">ڈاؤن لوڈ ہو رہا ہے…</string>
+<string name="update_fail" formatted="false">اپ ڈیٹ نہیں ہوا۔ انٹرنیٹ دیکھیں اور دوبارہ کوشش کریں</string>
+<string name="install_perm" formatted="false">Zappo کو ایپس انسٹال کرنے کی اجازت دیں، پھر اپ ڈیٹ دبائیں</string>
+<string name="website" formatted="false">ویب سائٹ</string>
+<string name="bin" formatted="false">ری سائیکل بن</string>
+<string name="bin_empty" formatted="false">ری سائیکل بن خالی ہے</string>
+<string name="select_all" formatted="false">سب منتخب کریں</string>
+<string name="restore" formatted="false">بحال کریں</string>
+<string name="delete_forever" formatted="false">ہمیشہ کے لیے حذف کریں</string>
+<string name="selected" formatted="false">%s منتخب</string>
+<string name="delete_n_ask" formatted="false">منتخب فائلیں ہمیشہ کے لیے حذف کریں؟</string>
+<string name="moved_bin" formatted="false">ری سائیکل بن میں چلا گیا</string>
+<string name="move_fail" formatted="false">فائل منتقل نہیں ہو سکی</string>
+<string name="restored" formatted="false">بحال ہو گیا</string>
+<string name="locked" formatted="false">لاک فولڈر</string>
+<string name="lock_add" formatted="false">لاک فولڈر میں رکھیں</string>
+<string name="lock_empty" formatted="false">لاک کی گئی فائلیں یہاں نظر آئیں گی</string>
+<string name="lock_warn" formatted="false">لاک فائلیں Zappo کے اندر رہتی ہیں۔ Zappo ہٹانے یا اس کا ڈیٹا مٹانے پر وہ ضائع ہو جائیں گی۔ بھولا ہوا PIN واپس نہیں مل سکتا</string>
+<string name="pin_new" formatted="false">کم از کم 4 ہندسوں کا PIN چنیں</string>
+<string name="pin_again" formatted="false">PIN دوبارہ درج کریں</string>
+<string name="pin_enter" formatted="false">اپنا PIN درج کریں</string>
+<string name="pin_wrong" formatted="false">PIN غلط ہے</string>
+<string name="pin_wait" formatted="false">بہت زیادہ کوششیں۔ 30 سیکنڈ انتظار کریں</string>
+<string name="pin_change" formatted="false">PIN بدلیں</string>
+<string name="moving" formatted="false">منتقل ہو رہا ہے…</string>
+<string name="use_bin" formatted="false">ری سائیکل بن استعمال کریں</string>
+<string name="go_on" formatted="false">جاری رکھیں</string>
+<string name="add" formatted="false">شامل کریں</string>
+<string name="night" formatted="false">نائٹ موڈ</string>
+<string name="mute" formatted="false">خاموش</string>
+<string name="floating" formatted="false">تیرتی ونڈو</string>
+<string name="overlay_perm" formatted="false">Zappo کو دوسری ایپس کے اوپر دکھنے کی اجازت دیں، پھر کوشش کریں</string>
+<string name="bookmarks" formatted="false">بک مارکس</string>
+<string name="bookmark_add" formatted="false">یہاں بک مارک لگائیں</string>
+<string name="lyrics" formatted="false">بول</string>
+<string name="lyrics_none" formatted="false">اس گانے میں بول نہیں ہیں۔ آپ اپنی LRC فائل کھول سکتے ہیں</string>
+<string name="lyrics_open" formatted="false">LRC فائل کھولیں</string>
+<string name="close" formatted="false">بند کریں</string>
+<string name="tools" formatted="false">ٹولز</string>
+<string name="network" formatted="false">مقامی نیٹ ورک</string>
+<string name="add_server" formatted="false">سرور شامل کریں</string>
+<string name="scan" formatted="false">سرور تلاش کریں</string>
+<string name="scanning" formatted="false">نیٹ ورک میں تلاش جاری ہے…</string>
+<string name="scan_none" formatted="false">کوئی سرور نہیں ملا</string>
+<string name="address" formatted="false">سرور کا پتہ</string>
+<string name="port" formatted="false">پورٹ</string>
+<string name="user" formatted="false">صارف نام</string>
+<string name="password" formatted="false">پاس ورڈ</string>
+<string name="anonymous" formatted="false">اکاؤنٹ کے بغیر لاگ ان</string>
+<string name="server_name" formatted="false">نام</string>
+<string name="path" formatted="false">پاتھ</string>
+<string name="mode" formatted="false">موڈ</string>
+<string name="active" formatted="false">ایکٹو</string>
+<string name="passive" formatted="false">پیسو</string>
+<string name="encoding" formatted="false">انکوڈنگ</string>
+<string name="security" formatted="false">سیکیورٹی موڈ</string>
+<string name="explicit" formatted="false">ایکسپلسٹ</string>
+<string name="implicit" formatted="false">امپلسٹ</string>
+<string name="key_login" formatted="false">کلید سے لاگ ان</string>
+<string name="key_pick" formatted="false">کلید فائل چنیں</string>
+<string name="connect" formatted="false">کنیکٹ کریں</string>
+<string name="connecting" formatted="false">کنیکٹ ہو رہا ہے…</string>
+<string name="net_fail" formatted="false">کنیکٹ نہیں ہوا۔ پتہ اور وائی فائی دیکھیں</string>
+<string name="login_fail" formatted="false">صارف نام یا پاس ورڈ غلط ہے</string>
+<string name="id_changed" formatted="false">اس سرور کی شناخت بدل گئی ہے۔ وجہ معلوم ہو تبھی کنیکٹ کریں</string>
+<string name="trust" formatted="false">نئی شناخت قبول کریں</string>
+<string name="edit" formatted="false">ترمیم</string>
+<string name="remove" formatted="false">ہٹائیں</string>
+<string name="empty_folder" formatted="false">یہاں کوئی ویڈیو یا گانا نہیں</string>
+<string name="no_servers" formatted="false">کمپیوٹر یا NAS سے چلانے کے لیے سرور شامل کریں</string>
+<string name="h1" formatted="false">اوپر ویڈیوز یا موسیقی دبا کر سیکشن چنیں۔</string>
+<string name="h2" formatted="false">ویڈیو میں دائیں طرف اوپر نیچے سوائپ سے آواز اور بائیں طرف سے روشنی بدلیں۔</string>
+<string name="h3" formatted="false">دائیں بائیں سوائپ سے ویڈیو آگے پیچھے کریں۔ کناروں پر دو بار ٹیپ سے آگے بڑھیں۔</string>
+<string name="h4" formatted="false">دو انگلیوں سے تصویر بڑی یا چھوٹی کریں۔</string>
+<string name="h5" formatted="false">فائل کے ساتھ تین نقطوں سے شیئر، حذف، لاک یا پلے لسٹ میں شامل کریں۔</string>
+<string name="h6" formatted="false">اوپر کے مینو میں سیٹنگز، ری سائیکل بن، لاک فولڈر اور مقامی نیٹ ورک ہیں۔</string>
+<string name="q1" formatted="false">میری ویڈیو فہرست میں کیوں نہیں؟</string>
+<string name="a1" formatted="false">دیکھیں کہ Zappo کو ویڈیوز اور موسیقی کی اجازت ہے، پھر مینو میں لائبریری تازہ کریں۔</string>
+<string name="q2" formatted="false">ویڈیو اٹکتی ہے یا تصویر نہیں آتی۔ کیا کروں؟</string>
+<string name="a2" formatted="false">پلیئر کے ٹولز میں ڈیکوڈر کو HW اور SW کے درمیان بدلیں۔</string>
+<string name="q3" formatted="false">حذف شدہ فائلیں کہاں جاتی ہیں؟</string>
+<string name="a3" formatted="false">ری سائیکل بن میں۔ Android 11 اور نئے فون انہیں 30 دن بعد مٹا دیتے ہیں۔</string>
+<string name="q4" formatted="false">نیا ورژن کیسے ملے گا؟</string>
+<string name="a4" formatted="false">سیٹنگز میں اپ ڈیٹ دیکھیں دبائیں۔ فون انسٹال کی تصدیق مانگے گا۔</string>
+<string name="q5" formatted="false">کیا Zappo میرا ڈیٹا لیتا ہے؟</string>
+<string name="a5" formatted="false">نہیں۔ انٹرنیٹ صرف آپ کے چلائے لنکس، آپ کے سرورز اور اپ ڈیٹ دیکھنے کے لیے استعمال ہوتا ہے۔</string>
+</resources>

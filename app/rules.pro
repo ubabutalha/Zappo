@@ -1,3 +1,8 @@
 -keep class io.github.anilbeesetti.nextlib.** { *; }
 -keep class androidx.media3.decoder.** { *; }
 -dontwarn **
+-keep class com.jcraft.jsch.** { *; }
+-keep class com.hierynomus.** { *; }
+-keep class com.rapid7.** { *; }
+-keep class net.engio.mbassy.** { *; }
+-keepattributes *Annotation*,Signature,InnerClasses,EnclosingMethod

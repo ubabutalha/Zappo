@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="flat" formatted="false">Рівний</string>
+<string name="bass" formatted="false">Баси</string>
+<string name="vocal" formatted="false">Вокал</string>
+<string name="rock" formatted="false">Рок</string>
+<string name="pop" formatted="false">Поп</string>
+<string name="treble" formatted="false">Високі</string>
+<string name="eq" formatted="false">Еквалайзер</string>
+<string name="eq_first" formatted="false">Спочатку увімкніть щось, потім відкрийте еквалайзер</string>
+<string name="eq_no" formatted="false">Еквалайзер не працює на цьому телефоні</string>
+<string name="storage" formatted="false">Пам\'ять телефона</string>
+<string name="unknown" formatted="false">Невідомий виконавець</string>
+<string name="folders" formatted="false">Папки</string>
+<string name="all_videos" formatted="false">Усі відео</string>
+<string name="unfinished" formatted="false">Недодивлені</string>
+<string name="songs" formatted="false">Пісні</string>
+<string name="albums" formatted="false">Альбоми</string>
+<string name="artists" formatted="false">Виконавці</string>
+<string name="favs" formatted="false">Вибране</string>
+<string name="playlists" formatted="false">Плейлисти</string>
+<string name="videos" formatted="false">Відео</string>
+<string name="music" formatted="false">Музика</string>
+<string name="search" formatted="false">Пошук</string>
+<string name="sort" formatted="false">Сортування</string>
+<string name="more" formatted="false">Ще</string>
+<string name="allow" formatted="false">Надати доступ</string>
+<string name="play_pause" formatted="false">Відтворити або пауза</string>
+<string name="next" formatted="false">Далі</string>
+<string name="prev" formatted="false">Попереднє</string>
+<string name="back" formatted="false">Назад</string>
+<string name="new_list" formatted="false">Новий плейлист</string>
+<string name="shuffle_all" formatted="false">Перемішати все</string>
+<string name="loading" formatted="false">Завантаження…</string>
+<string name="no_match" formatted="false">Нічого не знайдено</string>
+<string name="need_perm" formatted="false">Zappo потрібен доступ, щоб показати відео та музику на телефоні</string>
+<string name="fav_empty" formatted="false">Додавайте до вибраного через меню біля пісні</string>
+<string name="unfin_empty" formatted="false">Тут з\'являться відео, які ви не додивилися</string>
+<string name="no_songs" formatted="false">На цьому телефоні немає пісень</string>
+<string name="no_videos" formatted="false">На цьому телефоні немає відео</string>
+<string name="about_text" formatted="false">Програвач відео та музики без реклами. Не збирає ваші дані.</string>
+<string name="newest" formatted="false">Спочатку нові</string>
+<string name="name" formatted="false">Назва</string>
+<string name="longest" formatted="false">Спочатку довгі</string>
+<string name="largest" formatted="false">Спочатку великі</string>
+<string name="open_file" formatted="false">Відкрити файл</string>
+<string name="open_link" formatted="false">Відкрити посилання</string>
+<string name="play" formatted="false">Відтворити</string>
+<string name="sleep" formatted="false">Таймер сну</string>
+<string name="refresh" formatted="false">Оновити бібліотеку</string>
+<string name="about" formatted="false">Про застосунок</string>
+<string name="no_fm" formatted="false">Файловий менеджер не знайдено</string>
+<string name="open_source" formatted="false">Відкритий код</string>
+<string name="language" formatted="false">Мова</string>
+<string name="system_lang" formatted="false">Мова телефона</string>
+<string name="deleted" formatted="false">Видалено</string>
+<string name="create" formatted="false">Створити</string>
+<string name="play_next" formatted="false">Грати наступним</string>
+<string name="add_queue" formatted="false">Додати до черги</string>
+<string name="fav_add" formatted="false">Додати до вибраного</string>
+<string name="fav_rem" formatted="false">Прибрати з вибраного</string>
+<string name="add_list" formatted="false">Додати до плейлиста</string>
+<string name="remove_list" formatted="false">Прибрати з цього плейлиста</string>
+<string name="delete_list" formatted="false">Видалити плейлист</string>
+<string name="share" formatted="false">Поділитися</string>
+<string name="info" formatted="false">Відомості</string>
+<string name="delete" formatted="false">Видалити з телефона</string>
+<string name="from_start" formatted="false">Відтворити з початку</string>
+<string name="audio_only" formatted="false">Лише звук</string>
+<string name="added" formatted="false">Додано</string>
+<string name="file" formatted="false">Файл</string>
+<string name="folder" formatted="false">Папка</string>
+<string name="artist" formatted="false">Виконавець</string>
+<string name="album" formatted="false">Альбом</string>
+<string name="resolution" formatted="false">Роздільна здатність</string>
+<string name="length" formatted="false">Тривалість</string>
+<string name="size" formatted="false">Розмір</string>
+<string name="date" formatted="false">Дата</string>
+<string name="delete_ask" formatted="false">Видалити “%s” назавжди?</string>
+<string name="yes_delete" formatted="false">Видалити</string>
+<string name="cancel" formatted="false">Скасувати</string>
+<string name="delete_fail" formatted="false">Не вдалося видалити</string>
+<string name="cant_play" formatted="false">Цей файл неможливо відтворити</string>
+<string name="cant_open" formatted="false">Не вдається відкрити файл або посилання</string>
+<string name="now_playing" formatted="false">Зараз грає</string>
+<string name="queue" formatted="false">Черга</string>
+<string name="shuffle" formatted="false">Перемішати</string>
+<string name="repeat" formatted="false">Повтор</string>
+<string name="speed" formatted="false">Швидкість</string>
+<string name="timer" formatted="false">Таймер</string>
+<string name="subtitles" formatted="false">Субтитри</string>
+<string name="audio_track" formatted="false">Звукова доріжка</string>
+<string name="lock" formatted="false">Блокування</string>
+<string name="unlock" formatted="false">Розблокувати</string>
+<string name="rotate" formatted="false">Повернути</string>
+<string name="fit" formatted="false">За розміром</string>
+<string name="crop" formatted="false">Обрізати</string>
+<string name="stretch" formatted="false">Розтягнути</string>
+<string name="audio" formatted="false">Звук</string>
+<string name="popup" formatted="false">Вікно</string>
+<string name="screenshot" formatted="false">Знімок</string>
+<string name="start_over" formatted="false">Почати спочатку</string>
+<string name="ab_a" formatted="false">Початок позначено. Натисніть A-B ще раз у кінцевій точці</string>
+<string name="ab_more" formatted="false">Виберіть точку після початку</string>
+<string name="ab_on" formatted="false">Цей фрагмент повторюватиметься</string>
+<string name="ab_off" formatted="false">Повтор A-B вимкнено</string>
+<string name="sw" formatted="false">Програмний декодер</string>
+<string name="hw" formatted="false">Апаратний декодер</string>
+<string name="bg_audio" formatted="false">Звук гратиме у фоні</string>
+<string name="no_pip" formatted="false">Спливне вікно не працює на цьому телефоні</string>
+<string name="shot_fail" formatted="false">Не вдалося зробити знімок</string>
+<string name="shot_ok" formatted="false">Збережено в галереї</string>
+<string name="auto_popup" formatted="false">Вікно під час виходу</string>
+<string name="on" formatted="false">Увімк.</string>
+<string name="off" formatted="false">Вимк.</string>
+<string name="none" formatted="false">Немає</string>
+<string name="external" formatted="false">Зовнішній файл</string>
+<string name="track" formatted="false">Доріжка</string>
+<string name="no_audio" formatted="false">У цьому відео немає звуку</string>
+<string name="open_sub" formatted="false">Відкрити файл субтитрів</string>
+<string name="text_size" formatted="false">Розмір тексту</string>
+<string name="text_color" formatted="false">Колір тексту</string>
+<string name="sub_time" formatted="false">Зсув субтитрів</string>
+<string name="white" formatted="false">Білий</string>
+<string name="yellow" formatted="false">Жовтий</string>
+<string name="green" formatted="false">Зелений</string>
+<string name="sky" formatted="false">Блакитний</string>
+<string name="earlier" formatted="false">Раніше</string>
+<string name="later" formatted="false">Пізніше</string>
+<string name="pick_sub" formatted="false">Виберіть файл SRT, ASS або VTT</string>
+<string name="sub_added" formatted="false">Субтитри додано</string>
+<string name="mins" formatted="false">%s хв</string>
+<string name="settings" formatted="false">Налаштування</string>
+<string name="list" formatted="false">Список</string>
+<string name="player" formatted="false">Програвач</string>
+<string name="decoder" formatted="false">Декодер</string>
+<string name="general" formatted="false">Загальні</string>
+<string name="development" formatted="false">Розробка</string>
+<string name="app" formatted="false">Застосунок</string>
+<string name="theme" formatted="false">Тема</string>
+<string name="adaptive" formatted="false">Як у телефоні</string>
+<string name="light" formatted="false">Світла</string>
+<string name="dark" formatted="false">Темна</string>
+<string name="classic" formatted="false">Класична</string>
+<string name="main_color" formatted="false">Основний колір</string>
+<string name="thumbs" formatted="false">Показувати картинки</string>
+<string name="details" formatted="false">Показувати відомості про файл</string>
+<string name="resume" formatted="false">Продовжувати з місця зупинки</string>
+<string name="auto_next" formatted="false">Вмикати наступне автоматично</string>
+<string name="skip_step" formatted="false">Перемотування подвійним дотиком</string>
+<string name="hold_speed" formatted="false">Швидкість під час утримання</string>
+<string name="gest_vol" formatted="false">Гучність жестом</string>
+<string name="gest_bright" formatted="false">Яскравість жестом</string>
+<string name="gest_seek" formatted="false">Перемотування жестом</string>
+<string name="gest_zoom" formatted="false">Масштаб двома пальцями</string>
+<string name="orientation" formatted="false">Орієнтація екрана</string>
+<string name="auto" formatted="false">Автоматично</string>
+<string name="landscape" formatted="false">Горизонтальна</string>
+<string name="portrait" formatted="false">Вертикальна</string>
+<string name="customize" formatted="false">Вибрати кнопки</string>
+<string name="preview" formatted="false">Кадр під час перемотування</string>
+<string name="boost" formatted="false">Підсилення гучності</string>
+<string name="effects" formatted="false">Ефекти</string>
+<string name="surround" formatted="false">Об\'ємний звук</string>
+<string name="skip_silence" formatted="false">Пропускати тишу</string>
+<string name="unplug" formatted="false">Пауза, коли від\'єднано навушники</string>
+<string name="sub_show" formatted="false">Показувати субтитри автоматично</string>
+<string name="sub_bg" formatted="false">Тло під текстом</string>
+<string name="clear_history" formatted="false">Очистити історію</string>
+<string name="done" formatted="false">Готово</string>
+<string name="reset" formatted="false">Скинути налаштування</string>
+<string name="reset_ask" formatted="false">Скинути всі налаштування? Ваші відео й музика не зміняться</string>
+<string name="stats" formatted="false">Показувати дані відео на екрані</string>
+<string name="copy_info" formatted="false">Скопіювати дані телефона й застосунку</string>
+<string name="copied" formatted="false">Скопійовано</string>
+<string name="clear_cache" formatted="false">Видалити збережені картинки</string>
+<string name="auto_update" formatted="false">Перевіряти оновлення автоматично</string>
+<string name="made_by" formatted="false">Автор</string>
+<string name="email" formatted="false">Пошта</string>
+<string name="report" formatted="false">Повідомити про проблему</string>
+<string name="license" formatted="false">Ліцензія</string>
+<string name="version" formatted="false">Версія</string>
+<string name="how_to" formatted="false">Як користуватися</string>
+<string name="faq" formatted="false">Часті запитання</string>
+<string name="check_update" formatted="false">Перевірити оновлення</string>
+<string name="checking" formatted="false">Перевірка…</string>
+<string name="latest" formatted="false">У вас остання версія</string>
+<string name="update_ready" formatted="false">Доступна версія %s</string>
+<string name="update_now" formatted="false">Завантажити й установити</string>
+<string name="downloading" formatted="false">Завантаження…</string>
+<string name="update_fail" formatted="false">Не вдалося оновити. Перевірте інтернет і повторіть</string>
+<string name="install_perm" formatted="false">Дозвольте Zappo встановлювати застосунки й натисніть оновлення ще раз</string>
+<string name="website" formatted="false">Сайт</string>
+<string name="bin" formatted="false">Кошик</string>
+<string name="bin_empty" formatted="false">Кошик порожній</string>
+<string name="select_all" formatted="false">Вибрати все</string>
+<string name="restore" formatted="false">Відновити</string>
+<string name="delete_forever" formatted="false">Видалити назавжди</string>
+<string name="selected" formatted="false">Вибрано: %s</string>
+<string name="delete_n_ask" formatted="false">Видалити вибране назавжди?</string>
+<string name="moved_bin" formatted="false">Переміщено до кошика</string>
+<string name="move_fail" formatted="false">Не вдалося перемістити файл</string>
+<string name="restored" formatted="false">Відновлено</string>
+<string name="locked" formatted="false">Закрита папка</string>
+<string name="lock_add" formatted="false">Перемістити до закритої папки</string>
+<string name="lock_empty" formatted="false">Тут з\'являться закриті файли</string>
+<string name="lock_warn" formatted="false">Закриті файли зберігаються всередині Zappo. Якщо видалити Zappo або стерти його дані, вони зникнуть. Забутий PIN-код відновити неможливо</string>
+<string name="pin_new" formatted="false">Виберіть PIN-код щонайменше з 4 цифр</string>
+<string name="pin_again" formatted="false">Введіть PIN-код ще раз</string>
+<string name="pin_enter" formatted="false">Введіть PIN-код</string>
+<string name="pin_wrong" formatted="false">Неправильний PIN-код</string>
+<string name="pin_wait" formatted="false">Забагато спроб. Зачекайте 30 секунд</string>
+<string name="pin_change" formatted="false">Змінити PIN-код</string>
+<string name="moving" formatted="false">Переміщення…</string>
+<string name="use_bin" formatted="false">Використовувати кошик</string>
+<string name="go_on" formatted="false">Продовжити</string>
+<string name="add" formatted="false">Додати</string>
+<string name="night" formatted="false">Нічний режим</string>
+<string name="mute" formatted="false">Без звуку</string>
+<string name="floating" formatted="false">Плаваюче вікно</string>
+<string name="overlay_perm" formatted="false">Дозвольте Zappo показуватися поверх інших застосунків і повторіть</string>
+<string name="bookmarks" formatted="false">Закладки</string>
+<string name="bookmark_add" formatted="false">Додати закладку тут</string>
+<string name="lyrics" formatted="false">Текст пісні</string>
+<string name="lyrics_none" formatted="false">У цій пісні немає тексту. Можна відкрити власний файл LRC</string>
+<string name="lyrics_open" formatted="false">Відкрити файл LRC</string>
+<string name="close" formatted="false">Закрити</string>
+<string name="tools" formatted="false">Інструменти</string>
+<string name="network" formatted="false">Локальна мережа</string>
+<string name="add_server" formatted="false">Додати сервер</string>
+<string name="scan" formatted="false">Шукати сервери</string>
+<string name="scanning" formatted="false">Пошук у вашій мережі…</string>
+<string name="scan_none" formatted="false">Серверів не знайдено</string>
+<string name="address" formatted="false">Адреса сервера</string>
+<string name="port" formatted="false">Порт</string>
+<string name="user" formatted="false">Ім\'я користувача</string>
+<string name="password" formatted="false">Пароль</string>
+<string name="anonymous" formatted="false">Увійти без облікового запису</string>
+<string name="server_name" formatted="false">Назва</string>
+<string name="path" formatted="false">Шлях</string>
+<string name="mode" formatted="false">Режим</string>
+<string name="active" formatted="false">Активний</string>
+<string name="passive" formatted="false">Пасивний</string>
+<string name="encoding" formatted="false">Кодування</string>
+<string name="security" formatted="false">Режим захисту</string>
+<string name="explicit" formatted="false">Явний</string>
+<string name="implicit" formatted="false">Неявний</string>
+<string name="key_login" formatted="false">Увійти за ключем</string>
+<string name="key_pick" formatted="false">Вибрати файл ключа</string>
+<string name="connect" formatted="false">Підключитися</string>
+<string name="connecting" formatted="false">Підключення…</string>
+<string name="net_fail" formatted="false">Не вдалося підключитися. Перевірте адресу та Wi-Fi</string>
+<string name="login_fail" formatted="false">Неправильне ім\'я користувача або пароль</string>
+<string name="id_changed" formatted="false">Сервер тепер відрекомендовується інакше. Підключайтеся, лише якщо знаєте причину</string>
+<string name="trust" formatted="false">Довіряти новим даним</string>
+<string name="edit" formatted="false">Змінити</string>
+<string name="remove" formatted="false">Прибрати</string>
+<string name="empty_folder" formatted="false">Тут немає відео й музики</string>
+<string name="no_servers" formatted="false">Додайте сервер, щоб дивитися з комп\'ютера або NAS</string>
+<string name="h1" formatted="false">Натисніть Відео або Музика вгорі, щоб вибрати розділ.</string>
+<string name="h2" formatted="false">У відео проведіть угору чи вниз праворуч для гучності й ліворуч для яскравості.</string>
+<string name="h3" formatted="false">Проведіть убік, щоб перемотати. Двічі торкніться краю, щоб перескочити.</string>
+<string name="h4" formatted="false">Двома пальцями збільште або зменште зображення.</string>
+<string name="h5" formatted="false">Натисніть три крапки біля файлу, щоб поділитися, видалити, закрити або додати до плейлиста.</string>
+<string name="h6" formatted="false">У меню вгорі є налаштування, кошик, закрита папка й локальна мережа.</string>
+<string name="q1" formatted="false">Чому мого відео немає у списку?</string>
+<string name="a1" formatted="false">Перевірте, чи має Zappo доступ до відео й музики, і натисніть у меню Оновити бібліотеку.</string>
+<string name="q2" formatted="false">Відео гальмує або немає зображення. Що робити?</string>
+<string name="a2" formatted="false">В інструментах програвача перемкніть декодер між HW і SW.</string>
+<string name="q3" formatted="false">Куди потрапляють видалені файли?</string>
+<string name="a3" formatted="false">До кошика. На Android 11 і новіших телефон стирає їх через 30 днів.</string>
+<string name="q4" formatted="false">Як отримати нову версію?</string>
+<string name="a4" formatted="false">Натисніть Перевірити оновлення в налаштуваннях. Телефон попросить підтвердити встановлення.</string>
+<string name="q5" formatted="false">Чи збирає Zappo мої дані?</string>
+<string name="a5" formatted="false">Ні. Інтернет потрібен лише для ваших посилань, ваших серверів і перевірки оновлень.</string>
+</resources>

@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="flat" formatted="false">Düz</string>
+<string name="bass" formatted="false">Bas</string>
+<string name="vocal" formatted="false">Vokal</string>
+<string name="rock" formatted="false">Rock</string>
+<string name="pop" formatted="false">Pop</string>
+<string name="treble" formatted="false">Tiz</string>
+<string name="eq" formatted="false">Ekolayzer</string>
+<string name="eq_first" formatted="false">Önce bir şey çalın, sonra ekolayzeri açın</string>
+<string name="eq_no" formatted="false">Ekolayzer bu telefonda çalışmıyor</string>
+<string name="storage" formatted="false">Telefon belleği</string>
+<string name="unknown" formatted="false">Bilinmeyen sanatçı</string>
+<string name="folders" formatted="false">Klasörler</string>
+<string name="all_videos" formatted="false">Tüm videolar</string>
+<string name="unfinished" formatted="false">Yarım kalanlar</string>
+<string name="songs" formatted="false">Şarkılar</string>
+<string name="albums" formatted="false">Albümler</string>
+<string name="artists" formatted="false">Sanatçılar</string>
+<string name="favs" formatted="false">Favoriler</string>
+<string name="playlists" formatted="false">Çalma listeleri</string>
+<string name="videos" formatted="false">Videolar</string>
+<string name="music" formatted="false">Müzik</string>
+<string name="search" formatted="false">Ara</string>
+<string name="sort" formatted="false">Sırala</string>
+<string name="more" formatted="false">Diğer</string>
+<string name="allow" formatted="false">Erişime izin ver</string>
+<string name="play_pause" formatted="false">Oynat veya duraklat</string>
+<string name="next" formatted="false">Sonraki</string>
+<string name="prev" formatted="false">Önceki</string>
+<string name="back" formatted="false">Geri</string>
+<string name="new_list" formatted="false">Yeni çalma listesi</string>
+<string name="shuffle_all" formatted="false">Tümünü karıştır</string>
+<string name="loading" formatted="false">Yükleniyor…</string>
+<string name="no_match" formatted="false">Sonuç yok</string>
+<string name="need_perm" formatted="false">Zappo\'nun telefonunuzdaki video ve müzikleri göstermek için izne ihtiyacı var</string>
+<string name="fav_empty" formatted="false">Şarkının yanındaki menüden favorilere ekleyin</string>
+<string name="unfin_empty" formatted="false">Yarıda bıraktığınız videolar burada görünür</string>
+<string name="no_songs" formatted="false">Bu telefonda şarkı yok</string>
+<string name="no_videos" formatted="false">Bu telefonda video yok</string>
+<string name="about_text" formatted="false">Reklamsız video ve müzik oynatıcı. Verilerinizi toplamaz.</string>
+<string name="newest" formatted="false">Önce en yeni</string>
+<string name="name" formatted="false">Ad</string>
+<string name="longest" formatted="false">Önce en uzun</string>
+<string name="largest" formatted="false">Önce en büyük</string>
+<string name="open_file" formatted="false">Dosya aç</string>
+<string name="open_link" formatted="false">Bağlantı oynat</string>
+<string name="play" formatted="false">Oynat</string>
+<string name="sleep" formatted="false">Uyku zamanlayıcısı</string>
+<string name="refresh" formatted="false">Kitaplığı yenile</string>
+<string name="about" formatted="false">Hakkında</string>
+<string name="no_fm" formatted="false">Dosya yöneticisi bulunamadı</string>
+<string name="open_source" formatted="false">Açık kaynak</string>
+<string name="language" formatted="false">Dil</string>
+<string name="system_lang" formatted="false">Telefon dili</string>
+<string name="deleted" formatted="false">Silindi</string>
+<string name="create" formatted="false">Oluştur</string>
+<string name="play_next" formatted="false">Sonra çal</string>
+<string name="add_queue" formatted="false">Sıraya ekle</string>
+<string name="fav_add" formatted="false">Favorilere ekle</string>
+<string name="fav_rem" formatted="false">Favorilerden çıkar</string>
+<string name="add_list" formatted="false">Çalma listesine ekle</string>
+<string name="remove_list" formatted="false">Bu listeden çıkar</string>
+<string name="delete_list" formatted="false">Çalma listesini sil</string>
+<string name="share" formatted="false">Paylaş</string>
+<string name="info" formatted="false">Ayrıntılar</string>
+<string name="delete" formatted="false">Telefondan sil</string>
+<string name="from_start" formatted="false">Baştan oynat</string>
+<string name="audio_only" formatted="false">Yalnızca ses</string>
+<string name="added" formatted="false">Eklendi</string>
+<string name="file" formatted="false">Dosya</string>
+<string name="folder" formatted="false">Klasör</string>
+<string name="artist" formatted="false">Sanatçı</string>
+<string name="album" formatted="false">Albüm</string>
+<string name="resolution" formatted="false">Çözünürlük</string>
+<string name="length" formatted="false">Süre</string>
+<string name="size" formatted="false">Boyut</string>
+<string name="date" formatted="false">Tarih</string>
+<string name="delete_ask" formatted="false">“%s” kalıcı olarak silinsin mi?</string>
+<string name="yes_delete" formatted="false">Sil</string>
+<string name="cancel" formatted="false">İptal</string>
+<string name="delete_fail" formatted="false">Silinemedi</string>
+<string name="cant_play" formatted="false">Bu dosya oynatılamıyor</string>
+<string name="cant_open" formatted="false">Dosya veya bağlantı açılamıyor</string>
+<string name="now_playing" formatted="false">Şimdi çalıyor</string>
+<string name="queue" formatted="false">Sıra</string>
+<string name="shuffle" formatted="false">Karıştır</string>
+<string name="repeat" formatted="false">Tekrarla</string>
+<string name="speed" formatted="false">Hız</string>
+<string name="timer" formatted="false">Zamanlayıcı</string>
+<string name="subtitles" formatted="false">Altyazılar</string>
+<string name="audio_track" formatted="false">Ses parçası</string>
+<string name="lock" formatted="false">Kilitle</string>
+<string name="unlock" formatted="false">Kilidi aç</string>
+<string name="rotate" formatted="false">Döndür</string>
+<string name="fit" formatted="false">Sığdır</string>
+<string name="crop" formatted="false">Kırp</string>
+<string name="stretch" formatted="false">Uzat</string>
+<string name="audio" formatted="false">Ses</string>
+<string name="popup" formatted="false">Açılır pencere</string>
+<string name="screenshot" formatted="false">Ekran görüntüsü</string>
+<string name="start_over" formatted="false">Baştan başla</string>
+<string name="ab_a" formatted="false">Başlangıç ayarlandı. Bitiş noktasında A-B\'ye tekrar dokunun</string>
+<string name="ab_more" formatted="false">Başlangıçtan sonra bir nokta seçin</string>
+<string name="ab_on" formatted="false">Bu bölüm tekrarlanacak</string>
+<string name="ab_off" formatted="false">A-B tekrarı kapalı</string>
+<string name="sw" formatted="false">Yazılım kod çözücü</string>
+<string name="hw" formatted="false">Donanım kod çözücü</string>
+<string name="bg_audio" formatted="false">Ses arka planda çalmaya devam edecek</string>
+<string name="no_pip" formatted="false">Açılır pencere bu telefonda çalışmıyor</string>
+<string name="shot_fail" formatted="false">Ekran görüntüsü alınamadı</string>
+<string name="shot_ok" formatted="false">Galeriye kaydedildi</string>
+<string name="auto_popup" formatted="false">Çıkınca açılır pencere</string>
+<string name="on" formatted="false">Açık</string>
+<string name="off" formatted="false">Kapalı</string>
+<string name="none" formatted="false">Yok</string>
+<string name="external" formatted="false">Harici dosya</string>
+<string name="track" formatted="false">Parça</string>
+<string name="no_audio" formatted="false">Bu videoda ses yok</string>
+<string name="open_sub" formatted="false">Altyazı dosyası aç</string>
+<string name="text_size" formatted="false">Metin boyutu</string>
+<string name="text_color" formatted="false">Metin rengi</string>
+<string name="sub_time" formatted="false">Altyazı zamanlaması</string>
+<string name="white" formatted="false">Beyaz</string>
+<string name="yellow" formatted="false">Sarı</string>
+<string name="green" formatted="false">Yeşil</string>
+<string name="sky" formatted="false">Gök mavisi</string>
+<string name="earlier" formatted="false">Daha erken</string>
+<string name="later" formatted="false">Daha geç</string>
+<string name="pick_sub" formatted="false">Bir SRT, ASS veya VTT dosyası seçin</string>
+<string name="sub_added" formatted="false">Altyazı eklendi</string>
+<string name="mins" formatted="false">%s dk</string>
+<string name="settings" formatted="false">Ayarlar</string>
+<string name="list" formatted="false">Liste</string>
+<string name="player" formatted="false">Oynatıcı</string>
+<string name="decoder" formatted="false">Kod çözücü</string>
+<string name="general" formatted="false">Genel</string>
+<string name="development" formatted="false">Geliştirme</string>
+<string name="app" formatted="false">Uygulama</string>
+<string name="theme" formatted="false">Tema</string>
+<string name="adaptive" formatted="false">Uyarlanır</string>
+<string name="light" formatted="false">Açık renk</string>
+<string name="dark" formatted="false">Koyu renk</string>
+<string name="classic" formatted="false">Klasik</string>
+<string name="main_color" formatted="false">Ana renk</string>
+<string name="thumbs" formatted="false">Resimleri göster</string>
+<string name="details" formatted="false">Dosya ayrıntılarını göster</string>
+<string name="resume" formatted="false">Kaldığın yerden devam et</string>
+<string name="auto_next" formatted="false">Sonrakini kendiliğinden oynat</string>
+<string name="skip_step" formatted="false">Çift dokunuşla atlama</string>
+<string name="hold_speed" formatted="false">Basılı tutunca hız</string>
+<string name="gest_vol" formatted="false">Ses için kaydır</string>
+<string name="gest_bright" formatted="false">Parlaklık için kaydır</string>
+<string name="gest_seek" formatted="false">Videoda ilerlemek için kaydır</string>
+<string name="gest_zoom" formatted="false">İki parmakla yakınlaştır</string>
+<string name="orientation" formatted="false">Ekran yönü</string>
+<string name="auto" formatted="false">Otomatik</string>
+<string name="landscape" formatted="false">Yatay</string>
+<string name="portrait" formatted="false">Dikey</string>
+<string name="customize" formatted="false">Düğmeleri seç</string>
+<string name="preview" formatted="false">İlerlerken önizleme</string>
+<string name="boost" formatted="false">Ses güçlendirme</string>
+<string name="effects" formatted="false">Efektler</string>
+<string name="surround" formatted="false">Çevresel ses</string>
+<string name="skip_silence" formatted="false">Sessizliği atla</string>
+<string name="unplug" formatted="false">Kulaklık çıkınca duraklat</string>
+<string name="sub_show" formatted="false">Altyazıyı kendiliğinden göster</string>
+<string name="sub_bg" formatted="false">Metnin arkasında zemin</string>
+<string name="clear_history" formatted="false">İzleme geçmişini temizle</string>
+<string name="done" formatted="false">Tamam</string>
+<string name="reset" formatted="false">Ayarları sıfırla</string>
+<string name="reset_ask" formatted="false">Tüm ayarlar sıfırlansın mı? Videolarınız ve müzikleriniz aynı kalır</string>
+<string name="stats" formatted="false">Video bilgisini ekranda göster</string>
+<string name="copy_info" formatted="false">Telefon ve uygulama bilgisini kopyala</string>
+<string name="copied" formatted="false">Kopyalandı</string>
+<string name="clear_cache" formatted="false">Kayıtlı resimleri temizle</string>
+<string name="auto_update" formatted="false">Güncellemeleri kendiliğinden denetle</string>
+<string name="made_by" formatted="false">Yapan</string>
+<string name="email" formatted="false">E-posta</string>
+<string name="report" formatted="false">Sorun bildir</string>
+<string name="license" formatted="false">Lisans</string>
+<string name="version" formatted="false">Sürüm</string>
+<string name="how_to" formatted="false">Nasıl kullanılır</string>
+<string name="faq" formatted="false">Sık sorulanlar</string>
+<string name="check_update" formatted="false">Güncellemeleri denetle</string>
+<string name="checking" formatted="false">Denetleniyor…</string>
+<string name="latest" formatted="false">En son sürüm sizde</string>
+<string name="update_ready" formatted="false">%s sürümü hazır</string>
+<string name="update_now" formatted="false">İndir ve yükle</string>
+<string name="downloading" formatted="false">İndiriliyor…</string>
+<string name="update_fail" formatted="false">Güncellenemedi. İnterneti denetleyip yeniden deneyin</string>
+<string name="install_perm" formatted="false">Zappo\'nun uygulama yüklemesine izin verin, sonra güncellemeye yeniden dokunun</string>
+<string name="website" formatted="false">Web sitesi</string>
+<string name="bin" formatted="false">Çöp kutusu</string>
+<string name="bin_empty" formatted="false">Çöp kutusu boş</string>
+<string name="select_all" formatted="false">Tümünü seç</string>
+<string name="restore" formatted="false">Geri yükle</string>
+<string name="delete_forever" formatted="false">Kalıcı olarak sil</string>
+<string name="selected" formatted="false">%s seçildi</string>
+<string name="delete_n_ask" formatted="false">Seçilenler kalıcı olarak silinsin mi?</string>
+<string name="moved_bin" formatted="false">Çöp kutusuna taşındı</string>
+<string name="move_fail" formatted="false">Dosya taşınamadı</string>
+<string name="restored" formatted="false">Geri yüklendi</string>
+<string name="locked" formatted="false">Kilitli klasör</string>
+<string name="lock_add" formatted="false">Kilitli klasöre taşı</string>
+<string name="lock_empty" formatted="false">Kilitlediğiniz dosyalar burada görünür</string>
+<string name="lock_warn" formatted="false">Kilitli dosyalar Zappo\'nun içinde durur. Zappo\'yu kaldırırsanız veya verilerini silerseniz kaybolurlar. Unutulan PIN geri getirilemez</string>
+<string name="pin_new" formatted="false">En az 4 haneli bir PIN seçin</string>
+<string name="pin_again" formatted="false">PIN\'i yeniden girin</string>
+<string name="pin_enter" formatted="false">PIN\'inizi girin</string>
+<string name="pin_wrong" formatted="false">Yanlış PIN</string>
+<string name="pin_wait" formatted="false">Çok fazla deneme. 30 saniye bekleyin</string>
+<string name="pin_change" formatted="false">PIN\'i değiştir</string>
+<string name="moving" formatted="false">Taşınıyor…</string>
+<string name="use_bin" formatted="false">Çöp kutusunu kullan</string>
+<string name="go_on" formatted="false">Devam</string>
+<string name="add" formatted="false">Ekle</string>
+<string name="night" formatted="false">Gece modu</string>
+<string name="mute" formatted="false">Sessiz</string>
+<string name="floating" formatted="false">Kayan pencere</string>
+<string name="overlay_perm" formatted="false">Zappo\'nun diğer uygulamaların üzerinde görünmesine izin verip yeniden deneyin</string>
+<string name="bookmarks" formatted="false">Yer imleri</string>
+<string name="bookmark_add" formatted="false">Buraya yer imi ekle</string>
+<string name="lyrics" formatted="false">Şarkı sözü</string>
+<string name="lyrics_none" formatted="false">Bu şarkıda söz yok. Kendi LRC dosyanızı açabilirsiniz</string>
+<string name="lyrics_open" formatted="false">LRC dosyası aç</string>
+<string name="close" formatted="false">Kapat</string>
+<string name="tools" formatted="false">Araçlar</string>
+<string name="network" formatted="false">Yerel ağ</string>
+<string name="add_server" formatted="false">Sunucu ekle</string>
+<string name="scan" formatted="false">Sunucu ara</string>
+<string name="scanning" formatted="false">Ağınız taranıyor…</string>
+<string name="scan_none" formatted="false">Sunucu bulunamadı</string>
+<string name="address" formatted="false">Sunucu adresi</string>
+<string name="port" formatted="false">Bağlantı noktası</string>
+<string name="user" formatted="false">Kullanıcı adı</string>
+<string name="password" formatted="false">Parola</string>
+<string name="anonymous" formatted="false">Hesapsız giriş</string>
+<string name="server_name" formatted="false">Ad</string>
+<string name="path" formatted="false">Yol</string>
+<string name="mode" formatted="false">Kip</string>
+<string name="active" formatted="false">Etkin</string>
+<string name="passive" formatted="false">Edilgen</string>
+<string name="encoding" formatted="false">Kodlama</string>
+<string name="security" formatted="false">Güvenlik kipi</string>
+<string name="explicit" formatted="false">Açık</string>
+<string name="implicit" formatted="false">Örtük</string>
+<string name="key_login" formatted="false">Anahtarla giriş</string>
+<string name="key_pick" formatted="false">Anahtar dosyası seç</string>
+<string name="connect" formatted="false">Bağlan</string>
+<string name="connecting" formatted="false">Bağlanıyor…</string>
+<string name="net_fail" formatted="false">Bağlanılamadı. Adresi ve Wi-Fi\'yi denetleyin</string>
+<string name="login_fail" formatted="false">Kullanıcı adı veya parola yanlış</string>
+<string name="id_changed" formatted="false">Bu sunucunun kimliği değişti. Yalnızca nedenini biliyorsanız bağlanın</string>
+<string name="trust" formatted="false">Yeni kimliğe güven</string>
+<string name="edit" formatted="false">Düzenle</string>
+<string name="remove" formatted="false">Kaldır</string>
+<string name="empty_folder" formatted="false">Burada video veya müzik yok</string>
+<string name="no_servers" formatted="false">Bilgisayarınızdan veya NAS\'tan oynatmak için sunucu ekleyin</string>
+<string name="h1" formatted="false">Bölüm seçmek için üstte Videolar veya Müzik\'e dokunun.</string>
+<string name="h2" formatted="false">Videoda sağda yukarı veya aşağı kaydırınca ses, solda parlaklık değişir.</string>
+<string name="h3" formatted="false">Videoda ilerlemek için yana kaydırın. Atlamak için kenarlara çift dokunun.</string>
+<string name="h4" formatted="false">Görüntüyü iki parmakla büyütün veya küçültün.</string>
+<string name="h5" formatted="false">Paylaşmak, silmek, kilitlemek veya listeye eklemek için dosyanın yanındaki üç noktaya dokunun.</string>
+<string name="h6" formatted="false">Üstteki menüde ayarlar, çöp kutusu, kilitli klasör ve yerel ağ var.</string>
+<string name="q1" formatted="false">Videom neden listede yok?</string>
+<string name="a1" formatted="false">Zappo\'nun video ve müziklere erişebildiğini denetleyin, sonra menüde Kitaplığı yenile\'ye dokunun.</string>
+<string name="q2" formatted="false">Video takılıyor veya görüntü yok. Ne yapayım?</string>
+<string name="a2" formatted="false">Oynatıcının araçlarından kod çözücüyü HW ve SW arasında değiştirin.</string>
+<string name="q3" formatted="false">Silinen dosyalar nereye gider?</string>
+<string name="a3" formatted="false">Çöp kutusuna. Android 11 ve sonrasında telefon onları 30 gün sonra siler.</string>
+<string name="q4" formatted="false">Yeni sürümleri nasıl alırım?</string>
+<string name="a4" formatted="false">Ayarlar\'da Güncellemeleri denetle\'ye dokunun. Telefon yüklemeyi onaylamanızı ister.</string>
+<string name="q5" formatted="false">Zappo verilerimi toplar mı?</string>
+<string name="a5" formatted="false">Hayır. İnternet yalnızca oynattığınız bağlantılar, kendi sunucularınız ve güncellemeler için kullanılır.</string>
+</resources>

@@ -8,18 +8,25 @@
 <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
 <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
 <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"/>
+<uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+<uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
 <application android:name=".App" android:label="Zappo" android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher"
- android:theme="@style/Zappo" android:requestLegacyExternalStorage="true" android:usesCleartextTraffic="true" android:hardwareAccelerated="true" android:allowBackup="true">
-<activity android:name=".MainActivity" android:exported="true" android:launchMode="singleTop" android:windowSoftInputMode="adjustResize" android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden|uiMode">
+ android:theme="@style/Zappo" android:requestLegacyExternalStorage="true" android:usesCleartextTraffic="true" android:hardwareAccelerated="true" android:allowBackup="false" android:supportsRtl="true">
+<activity android:name=".MainActivity" android:exported="true" android:launchMode="singleTop" android:windowSoftInputMode="adjustResize" android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden">
 <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity>
 <activity android:name=".PlayerActivity" android:exported="true" android:theme="@style/Zappo.Player" android:launchMode="singleTask" android:supportsPictureInPicture="true"
  android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|density">
 <intent-filter><action android:name="android.intent.action.VIEW"/><category android:name="android.intent.category.DEFAULT"/><category android:name="android.intent.category.BROWSABLE"/>
 <data android:scheme="content"/><data android:scheme="file"/><data android:scheme="http"/><data android:scheme="https"/><data android:scheme="rtsp"/>
 <data android:mimeType="video/*"/><data android:mimeType="application/x-mpegURL"/><data android:mimeType="application/vnd.apple.mpegurl"/></intent-filter></activity>
-<activity android:name=".NowPlayingActivity" android:exported="false" android:launchMode="singleTop" android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|uiMode"/>
+<activity android:name=".NowPlayingActivity" android:exported="false" android:launchMode="singleTop" android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout"/>
 <activity android:name=".OpenAudioActivity" android:exported="true" android:theme="@android:style/Theme.Translucent.NoTitleBar">
 <intent-filter><action android:name="android.intent.action.VIEW"/><category android:name="android.intent.category.DEFAULT"/><data android:scheme="content"/><data android:scheme="file"/><data android:mimeType="audio/*"/></intent-filter></activity>
+<activity android:name=".SettingsActivity" android:exported="false" android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden"/>
+<activity android:name=".FilesActivity" android:exported="false" android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden"/>
+<activity android:name=".NetActivity" android:exported="false" android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden"/>
+<service android:name=".FloatService" android:exported="false" android:foregroundServiceType="mediaPlayback"/>
+<receiver android:name=".Update$Done" android:exported="false"/>
 <service android:name=".MusicService" android:exported="true" android:foregroundServiceType="mediaPlayback">
 <intent-filter><action android:name="androidx.media3.session.MediaSessionService"/></intent-filter></service>
 </application></manifest>
