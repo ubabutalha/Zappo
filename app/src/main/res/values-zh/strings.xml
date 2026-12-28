@@ -273,4 +273,16 @@
 <string name="a4" formatted="false">在设置中点按检查更新，手机会请您确认安装。</string>
 <string name="q5" formatted="false">Zappo 会收集我的数据吗？</string>
 <string name="a5" formatted="false">不会。网络只用于您播放的链接、您自己的服务器和检查更新。</string>
+<string name="ctl_auto" formatted="false">自动隐藏</string>
+<string name="ctl_always" formatted="false">始终显示</string>
+<string name="ctl_tap" formatted="false">点按时显示</string>
+<string name="eq_save" formatted="false">保存我的音效</string>
+<string name="eq_reset" formatted="false">重置</string>
+<string name="dance" formatted="false">舞曲</string>
+<string name="jazz" formatted="false">爵士</string>
+<string name="classical" formatted="false">古典</string>
+<string name="hiphop" formatted="false">嘻哈</string>
+<string name="electronic" formatted="false">电子</string>
+<string name="contact" formatted="false">联系方式</string>
+<string name="official" formatted="false">官方页面</string>
 </resources>

@@ -273,4 +273,16 @@
 <string name="a4" formatted="false">سیٹنگز میں اپ ڈیٹ دیکھیں دبائیں۔ فون انسٹال کی تصدیق مانگے گا۔</string>
 <string name="q5" formatted="false">کیا Zappo میرا ڈیٹا لیتا ہے؟</string>
 <string name="a5" formatted="false">نہیں۔ انٹرنیٹ صرف آپ کے چلائے لنکس، آپ کے سرورز اور اپ ڈیٹ دیکھنے کے لیے استعمال ہوتا ہے۔</string>
+<string name="ctl_auto" formatted="false">خود چھپ جائے</string>
+<string name="ctl_always" formatted="false">ہمیشہ دکھائیں</string>
+<string name="ctl_tap" formatted="false">ٹیپ پر دکھائیں</string>
+<string name="eq_save" formatted="false">اپنی آواز محفوظ کریں</string>
+<string name="eq_reset" formatted="false">ری سیٹ</string>
+<string name="dance" formatted="false">ڈانس</string>
+<string name="jazz" formatted="false">جاز</string>
+<string name="classical" formatted="false">کلاسیکی</string>
+<string name="hiphop" formatted="false">ہپ ہاپ</string>
+<string name="electronic" formatted="false">الیکٹرانک</string>
+<string name="contact" formatted="false">رابطہ</string>
+<string name="official" formatted="false">آفیشل صفحہ</string>
 </resources>

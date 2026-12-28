@@ -17,3 +17,4 @@ night|mute|floating|overlay_perm|bookmarks|bookmark_add|lyrics|lyrics_none|lyric
 network|add_server|scan|scanning|scan_none|address|port|user|password|anonymous|server_name|path|mode|active|passive|encoding|security|explicit|implicit|key_login|key_pick|connect|connecting|net_fail|login_fail|id_changed|trust|edit|remove|empty_folder|no_servers
 h1|h2|h3|h4|h5|h6
 q1|a1|q2|a2|q3|a3|q4|a4|q5|a5
+ctl_auto|ctl_always|ctl_tap|eq_save|eq_reset|dance|jazz|classical|hiphop|electronic|contact|official

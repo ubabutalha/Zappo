@@ -273,4 +273,16 @@
 <string name="a4" formatted="false">सेटिंग में अपडेट देखें दबाएँ। फ़ोन इंस्टॉल की पुष्टि माँगेगा।</string>
 <string name="q5" formatted="false">क्या Zappo मेरा डेटा लेता है?</string>
 <string name="a5" formatted="false">नहीं। इंटरनेट सिर्फ़ आपके चलाए लिंक, आपके सर्वर और अपडेट देखने के लिए लगता है।</string>
+<string name="ctl_auto" formatted="false">अपने आप छिपे</string>
+<string name="ctl_always" formatted="false">हमेशा दिखे</string>
+<string name="ctl_tap" formatted="false">टैप पर दिखे</string>
+<string name="eq_save" formatted="false">अपनी साउंड सेव करें</string>
+<string name="eq_reset" formatted="false">रीसेट</string>
+<string name="dance" formatted="false">डांस</string>
+<string name="jazz" formatted="false">जैज़</string>
+<string name="classical" formatted="false">शास्त्रीय</string>
+<string name="hiphop" formatted="false">हिप हॉप</string>
+<string name="electronic" formatted="false">इलेक्ट्रॉनिक</string>
+<string name="contact" formatted="false">संपर्क</string>
+<string name="official" formatted="false">आधिकारिक पेज</string>
 </resources>

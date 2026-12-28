@@ -28,14 +28,15 @@ class U {
     s.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener() { public void onProgressChanged(SeekBar b, int p, boolean u) { if (u) f.accept(p); } public void onStartTrackingTouch(SeekBar b) { } public void onStopTrackingTouch(SeekBar b) { } }); return s;
   }
   static void toast(String s) { Toast.makeText(App.me, s, Toast.LENGTH_SHORT).show(); }
-  static Dialog sheet(Activity a, String title, View body) {
+  static Dialog sheet(Activity a, String title, View body) { return sheet(a, title, body, 460); }
+  static Dialog sheet(Activity a, String title, View body, int wide) {
     Dialog d = new Dialog(a, T.light() ? R.style.ZappoLight : R.style.Zappo); Point p = new Point(); a.getWindowManager().getDefaultDisplay().getRealSize(p); int max = (int) (p.y * .85);
     LinearLayout l = new LinearLayout(a) { @Override protected void onMeasure(int w, int h) { super.onMeasure(w, MeasureSpec.makeMeasureSpec(Math.min(max, MeasureSpec.getSize(h) > 0 ? MeasureSpec.getSize(h) : max), MeasureSpec.AT_MOST)); } }; l.setOrientation(LinearLayout.VERTICAL); l.setPaddingRelative(0, dp(18), 0, dp(12));
     GradientDrawable g = box(CARD, 0); float r = dp(20); g.setCornerRadii(new float[]{r, r, r, r, 0, 0, 0, 0}); l.setBackground(g);
     TextView t = text(a, title, 18, TEXT); t.setMaxLines(4); t.setEllipsize(android.text.TextUtils.TruncateAt.END); t.setTypeface(MED); t.setPaddingRelative(dp(22), 0, dp(22), dp(10)); l.addView(t);
     ScrollView s = new ScrollView(a); s.addView(body); l.addView(s, lp(-1, -2, 1)); d.setContentView(l, new ViewGroup.LayoutParams(-1, -2));
     Window w = d.getWindow(); w.setBackgroundDrawable(new ColorDrawable(0));
-    w.setLayout(Math.min(p.x, dp(460)), -2); w.setGravity(Gravity.BOTTOM); w.addFlags(WindowManager.LayoutParams.FLAG_DIM_BEHIND); w.setDimAmount(.5f); w.setWindowAnimations(android.R.style.Animation_InputMethod);
+    w.setLayout(Math.min(p.x, dp(wide)), -2); w.setGravity(Gravity.BOTTOM); w.addFlags(WindowManager.LayoutParams.FLAG_DIM_BEHIND); w.setDimAmount(.5f); w.setWindowAnimations(android.R.style.Animation_InputMethod);
     if (!(a instanceof PlayerActivity)) { w.addFlags(WindowManager.LayoutParams.FLAG_DRAWS_SYSTEM_BAR_BACKGROUNDS); w.setNavigationBarColor(0xFF121212); }
     if (a instanceof PlayerActivity) { w.addFlags(WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE); d.setOnShowListener(x -> { ((PlayerActivity) a).immersive(); w.getDecorView().setSystemUiVisibility(PlayerActivity.UI); w.clearFlags(WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE); }); }
     d.setCanceledOnTouchOutside(true); d.show(); return d;
@@ -59,6 +60,15 @@ class U {
   static void sleep(Activity a) {
     int[] m = {0, 10, 15, 30, 45, 60, 90}; String[] n = new String[m.length]; for (int i = 0; i < n.length; i++) n[i] = m[i] == 0 ? T.s(R.string.off) : T.s(R.string.mins, m[i]);
     long left = App.sleepAt - android.os.SystemClock.elapsedRealtime(); choose(a, T.s(R.string.sleep) + (App.sleepAt > 0 ? " · " + time(left) : ""), n, App.sleepAt > 0 ? -1 : 0, i -> { App.sleep(m[i]); toast(T.s(R.string.sleep) + ": " + n[i]); });
+  }
+  /** A menu of icon rows, like the settings page; the rows glide in one after another. */
+  static Dialog menu(Activity a, String title, int[] icons, String[] names, IntConsumer f) {
+    LinearLayout l = col(a); Dialog[] d = new Dialog[1]; l.setPaddingRelative(dp(12), 0, dp(12), dp(4)); boolean two = a.getResources().getConfiguration().orientation == 2; LinearLayout r = null;
+    for (int i = 0; i < names.length; i++) {
+      int k = i; LinearLayout c = row(a); c.setMinimumHeight(dp(56)); c.setPaddingRelative(dp(10), dp(6), dp(10), dp(6)); c.setBackground(press(null, 14)); ImageView v = new ImageView(a); v.setImageResource(icons[i]); v.setColorFilter(HI); v.setScaleType(ImageView.ScaleType.CENTER_INSIDE); v.setPadding(dp(10), dp(10), dp(10), dp(10)); v.setBackground(box(HI & 0x00FFFFFF | 0x24000000, 13)); c.addView(v, lp(dp(44), dp(44), 0)); TextView t = text(a, names[i], 16, TEXT); t.setTypeface(MED); t.setMaxLines(2); t.setPaddingRelative(dp(16), 0, 0, 0); c.addView(t, grow());
+      c.setOnClickListener(x -> { d[0].dismiss(); f.accept(k); }); if (two) { if (i % 2 == 0) { r = row(a); l.addView(r, wide()); } r.addView(c, grow()); if (i == names.length - 1 && i % 2 == 0) r.addView(new View(a), grow()); } else l.addView(c, wide());
+      c.setAlpha(0); c.setTranslationY(dp(26)); c.animate().alpha(1).translationY(0).setStartDelay(60 + i * 28L).setDuration(240).setInterpolator(new android.view.animation.DecelerateInterpolator(1.6f)).start();
+    } d[0] = sheet(a, title, l, two ? 640 : 460); return d[0];
   }
   /** Checkbox list with "select all". */
   static void multi(Activity a, String title, String[] names, boolean[] on, String ok, Runnable done) {

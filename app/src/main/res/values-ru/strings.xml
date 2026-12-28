@@ -273,4 +273,16 @@
 <string name="a4" formatted="false">Нажмите Проверить обновления в настройках. Телефон попросит подтвердить установку.</string>
 <string name="q5" formatted="false">Собирает ли Zappo мои данные?</string>
 <string name="a5" formatted="false">Нет. Интернет нужен только для ваших ссылок, ваших серверов и проверки обновлений.</string>
+<string name="ctl_auto" formatted="false">Скрывать автоматически</string>
+<string name="ctl_always" formatted="false">Всегда показывать</string>
+<string name="ctl_tap" formatted="false">Показывать по касанию</string>
+<string name="eq_save" formatted="false">Сохранить мой звук</string>
+<string name="eq_reset" formatted="false">Сбросить</string>
+<string name="dance" formatted="false">Танцевальная</string>
+<string name="jazz" formatted="false">Джаз</string>
+<string name="classical" formatted="false">Классика</string>
+<string name="hiphop" formatted="false">Хип-хоп</string>
+<string name="electronic" formatted="false">Электроника</string>
+<string name="contact" formatted="false">Связь</string>
+<string name="official" formatted="false">Официальная страница</string>
 </resources>

@@ -1,0 +1,18 @@
+Zappo is free software under the GNU General Public License v3.0.
+Source code: https://github.com/ubabutalha/Zappo
+
+It includes these open source components:
+
+AndroidX and Media3        Apache License 2.0   https://github.com/androidx/media
+Guava                      Apache License 2.0   https://github.com/google/guava
+nextlib                    GPL 3.0              https://github.com/anilbeesetti/nextlib
+FFmpeg                     GPL / LGPL           https://ffmpeg.org
+smbj, dcerpc, asn-one      Apache / BSD / MIT   https://github.com/hierynomus/smbj  https://github.com/rapid7/smbj-rpc
+Bouncy Castle              Bouncy Castle (MIT)  https://www.bouncycastle.org
+JSch (mwiede fork)         BSD 3-Clause, ISC    https://github.com/mwiede/jsch
+Apache Commons Net         Apache License 2.0   https://commons.apache.org/net
+MBassador                  MIT                  https://github.com/bennidi/mbassador
+Material Icons             Apache License 2.0   https://github.com/google/material-design-icons
+
+The full license texts are available at the links above.
+Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0

@@ -273,4 +273,16 @@
 <string name="a4" formatted="false">அமைப்புகளில் புதுப்பிப்பைச் சரிபார் என்பதைத் தட்டவும். நிறுவலை உறுதிசெய்ய ஃபோன் கேட்கும்.</string>
 <string name="q5" formatted="false">Zappo என் தரவைச் சேகரிக்கிறதா?</string>
 <string name="a5" formatted="false">இல்லை. நீங்கள் இயக்கும் இணைப்புகள், உங்கள் சர்வர்கள், புதுப்பிப்புச் சரிபார்ப்பு ஆகியவற்றுக்கு மட்டுமே இணையம் பயன்படும்.</string>
+<string name="ctl_auto" formatted="false">தானாக மறை</string>
+<string name="ctl_always" formatted="false">எப்போதும் காட்டு</string>
+<string name="ctl_tap" formatted="false">தட்டினால் காட்டு</string>
+<string name="eq_save" formatted="false">என் ஒலியைச் சேமி</string>
+<string name="eq_reset" formatted="false">மீட்டமை</string>
+<string name="dance" formatted="false">நடனம்</string>
+<string name="jazz" formatted="false">ஜாஸ்</string>
+<string name="classical" formatted="false">செவ்வியல்</string>
+<string name="hiphop" formatted="false">ஹிப் ஹாப்</string>
+<string name="electronic" formatted="false">எலக்ட்ரானிக்</string>
+<string name="contact" formatted="false">தொடர்பு</string>
+<string name="official" formatted="false">அதிகாரப்பூர்வ பக்கம்</string>
 </resources>

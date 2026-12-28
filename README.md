@@ -11,19 +11,20 @@ Fast, lightweight video and music player for Android. Swipe, tap, watch. No ads.
   <img src="docs/floating.png" width="190" alt="Floating window over the list">
 </p>
 <p>
-  <img src="docs/controls.png" width="385" alt="Video player with its tools">
+  <img src="docs/controls.png" width="385" alt="Video player with the tools panel open">
   <img src="docs/subtitle.png" width="385" alt="A video with a Bangla subtitle">
 </p>
 <p>
   <img src="docs/settings.png" width="190" alt="Settings in the light theme">
   <img src="docs/bin.png" width="190" alt="Recycle bin with a selected video">
   <img src="docs/network.png" width="190" alt="Files on a local server">
-  <img src="docs/effects.png" width="190" alt="Volume boost, bass and surround">
+  <img src="docs/equalizer.png" width="190" alt="Ten-band equalizer with a saved preset">
 </p>
 <p>
   <img src="docs/volume.png" width="385" alt="Volume shown while swiping">
   <img src="docs/lock.png" width="190" alt="Choosing files for the locked folder">
   <img src="docs/folders.png" width="190" alt="Video folders">
+  <img src="docs/menu.png" width="190" alt="Menu with icons">
 </p>
 
 ## Features
@@ -37,14 +38,16 @@ Fast, lightweight video and music player for Android. Swipe, tap, watch. No ads.
 - **Floating window:** keep watching over other apps. Move it and change its size.
 - **Subtitles:** built-in tracks or your own SRT, ASS and VTT files, with size, color, background and timing.
 - **Bookmarks:** mark places in a long video and jump back to them.
-- **Your own buttons:** choose which tools the player shows.
+- **One tools button:** every tool opens from the top of the player, and you choose which ones it shows.
+- **Controls your way:** hide automatically, always show, or show on tap.
 - **More tools:** night mode, mute, shuffle, repeat, A-B repeat, speed, screen lock, screenshots, sleep timer, audio tracks, and hardware or software decoding.
 
 **Listen**
 
 - **Your music:** songs, albums, artists, favourites and playlists.
 - **In the background:** music keeps playing with the screen off. Any video can play as audio too.
-- **Sound:** equalizer, bass, surround, volume boost and skip silence.
+- **Equalizer:** ten bands you drag on a curve, 11 presets, and your own saved presets.
+- **Sound:** bass, treble, surround, volume boost and skip silence.
 - **Lyrics:** shown line by line from the song file or your own LRC file.
 - **Control:** speed, play next, queue, A-B repeat and sleep timer.
 
@@ -64,7 +67,7 @@ Fast, lightweight video and music player for Android. Swipe, tap, watch. No ads.
 - **30 languages,** following your phone or chosen by you.
 - **Themes:** adaptive, light, dark, and a classic theme in any color.
 - **Settings** for the list, player, decoder, audio, subtitles and more.
-- **Updates:** Zappo checks for a new version and installs it after you confirm.
+- **Updates:** Zappo checks for a new version and installs it after you confirm. You can also check from About.
 
 ## Formats
 
@@ -112,4 +115,4 @@ Every push to `main` builds a new version, adds it to Releases and updates the w
 
 Zappo is free software under the GNU General Public License v3.0. See [LICENSE](LICENSE).
 
-Built with [AndroidX Media3](https://github.com/androidx/media), [nextlib](https://github.com/anilbeesetti/nextlib), FFmpeg, [smbj](https://github.com/hierynomus/smbj), dcerpc, Bouncy Castle, [JSch](https://github.com/mwiede/jsch), Commons Net and Material Icons.
+Built with [AndroidX Media3](https://github.com/androidx/media), [nextlib](https://github.com/anilbeesetti/nextlib), FFmpeg, [smbj](https://github.com/hierynomus/smbj), dcerpc, Bouncy Castle, [JSch](https://github.com/mwiede/jsch), Commons Net and Material Icons. See [THIRD_PARTY.txt](THIRD_PARTY.txt).

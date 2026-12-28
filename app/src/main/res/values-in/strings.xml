@@ -273,4 +273,16 @@
 <string name="a4" formatted="false">Ketuk Periksa pembaruan di Setelan. Ponsel meminta konfirmasi pemasangan.</string>
 <string name="q5" formatted="false">Apakah Zappo mengumpulkan data saya?</string>
 <string name="a5" formatted="false">Tidak. Internet hanya dipakai untuk tautan yang Anda putar, server Anda, dan pembaruan.</string>
+<string name="ctl_auto" formatted="false">Sembunyikan otomatis</string>
+<string name="ctl_always" formatted="false">Selalu tampil</string>
+<string name="ctl_tap" formatted="false">Tampil saat diketuk</string>
+<string name="eq_save" formatted="false">Simpan suara saya</string>
+<string name="eq_reset" formatted="false">Setel ulang</string>
+<string name="dance" formatted="false">Dance</string>
+<string name="jazz" formatted="false">Jazz</string>
+<string name="classical" formatted="false">Klasik</string>
+<string name="hiphop" formatted="false">Hip hop</string>
+<string name="electronic" formatted="false">Elektronik</string>
+<string name="contact" formatted="false">Kontak</string>
+<string name="official" formatted="false">Halaman resmi</string>
 </resources>

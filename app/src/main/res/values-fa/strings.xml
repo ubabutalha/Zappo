@@ -273,4 +273,16 @@
 <string name="a4" formatted="false">در تنظیمات بررسی به‌روزرسانی را بزنید. گوشی از شما تأیید نصب می‌خواهد.</string>
 <string name="q5" formatted="false">آیا Zappo داده‌های من را جمع می‌کند؟</string>
 <string name="a5" formatted="false">نه. اینترنت فقط برای پیوندهایی که پخش می‌کنید، سرورهای خودتان و بررسی به‌روزرسانی است.</string>
+<string name="ctl_auto" formatted="false">پنهان شدن خودکار</string>
+<string name="ctl_always" formatted="false">نمایش همیشگی</string>
+<string name="ctl_tap" formatted="false">نمایش با ضربه</string>
+<string name="eq_save" formatted="false">ذخیرهٔ صدای من</string>
+<string name="eq_reset" formatted="false">بازنشانی</string>
+<string name="dance" formatted="false">رقص</string>
+<string name="jazz" formatted="false">جاز</string>
+<string name="classical" formatted="false">کلاسیک</string>
+<string name="hiphop" formatted="false">هیپ‌هاپ</string>
+<string name="electronic" formatted="false">الکترونیک</string>
+<string name="contact" formatted="false">تماس</string>
+<string name="official" formatted="false">صفحهٔ رسمی</string>
 </resources>

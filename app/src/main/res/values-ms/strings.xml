@@ -273,4 +273,16 @@
 <string name="a4" formatted="false">Ketik Semak kemas kini dalam Tetapan. Telefon meminta anda mengesahkan pemasangan.</string>
 <string name="q5" formatted="false">Adakah Zappo mengumpul data saya?</string>
 <string name="a5" formatted="false">Tidak. Internet hanya digunakan untuk pautan yang anda mainkan, pelayan anda dan kemas kini.</string>
+<string name="ctl_auto" formatted="false">Sembunyi secara automatik</string>
+<string name="ctl_always" formatted="false">Sentiasa tunjuk</string>
+<string name="ctl_tap" formatted="false">Tunjuk apabila diketik</string>
+<string name="eq_save" formatted="false">Simpan bunyi saya</string>
+<string name="eq_reset" formatted="false">Tetapkan semula</string>
+<string name="dance" formatted="false">Tarian</string>
+<string name="jazz" formatted="false">Jazz</string>
+<string name="classical" formatted="false">Klasik</string>
+<string name="hiphop" formatted="false">Hip hop</string>
+<string name="electronic" formatted="false">Elektronik</string>
+<string name="contact" formatted="false">Hubungi</string>
+<string name="official" formatted="false">Halaman rasmi</string>
 </resources>

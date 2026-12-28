@@ -273,4 +273,16 @@
 <string name="a4" formatted="false">Tik in Instellingen op Zoeken naar updates. Je telefoon vraagt of je wilt installeren.</string>
 <string name="q5" formatted="false">Verzamelt Zappo mijn gegevens?</string>
 <string name="a5" formatted="false">Nee. Internet wordt alleen gebruikt voor links die je afspeelt, je eigen servers en updates.</string>
+<string name="ctl_auto" formatted="false">Automatisch verbergen</string>
+<string name="ctl_always" formatted="false">Altijd tonen</string>
+<string name="ctl_tap" formatted="false">Tonen bij tikken</string>
+<string name="eq_save" formatted="false">Mijn geluid opslaan</string>
+<string name="eq_reset" formatted="false">Herstellen</string>
+<string name="dance" formatted="false">Dance</string>
+<string name="jazz" formatted="false">Jazz</string>
+<string name="classical" formatted="false">Klassiek</string>
+<string name="hiphop" formatted="false">Hiphop</string>
+<string name="electronic" formatted="false">Elektronisch</string>
+<string name="contact" formatted="false">Contact</string>
+<string name="official" formatted="false">Officiële pagina</string>
 </resources>

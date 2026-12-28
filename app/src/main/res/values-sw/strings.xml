@@ -273,4 +273,16 @@
 <string name="a4" formatted="false">Gusa Angalia masasisho kwenye Mipangilio. Simu itakuomba uthibitishe usakinishaji.</string>
 <string name="q5" formatted="false">Je, Zappo hukusanya data yangu?</string>
 <string name="a5" formatted="false">Hapana. Intaneti hutumika kwa viungo unavyocheza, seva zako na kuangalia masasisho tu.</string>
+<string name="ctl_auto" formatted="false">Ficha yenyewe</string>
+<string name="ctl_always" formatted="false">Onyesha daima</string>
+<string name="ctl_tap" formatted="false">Onyesha ukigusa</string>
+<string name="eq_save" formatted="false">Hifadhi sauti yangu</string>
+<string name="eq_reset" formatted="false">Weka upya</string>
+<string name="dance" formatted="false">Dansi</string>
+<string name="jazz" formatted="false">Jazz</string>
+<string name="classical" formatted="false">Klasiki</string>
+<string name="hiphop" formatted="false">Hip hop</string>
+<string name="electronic" formatted="false">Elektroniki</string>
+<string name="contact" formatted="false">Mawasiliano</string>
+<string name="official" formatted="false">Ukurasa rasmi</string>
 </resources>

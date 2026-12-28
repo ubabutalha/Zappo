@@ -273,4 +273,16 @@
 <string name="a4" formatted="false">แตะตรวจหาอัปเดตในการตั้งค่า โทรศัพท์จะขอให้ยืนยันการติดตั้ง</string>
 <string name="q5" formatted="false">Zappo เก็บข้อมูลของฉันไหม</string>
 <string name="a5" formatted="false">ไม่ ใช้อินเทอร์เน็ตเฉพาะลิงก์ที่คุณเล่น เซิร์ฟเวอร์ของคุณ และการตรวจหาอัปเดต</string>
+<string name="ctl_auto" formatted="false">ซ่อนอัตโนมัติ</string>
+<string name="ctl_always" formatted="false">แสดงตลอด</string>
+<string name="ctl_tap" formatted="false">แสดงเมื่อแตะ</string>
+<string name="eq_save" formatted="false">บันทึกเสียงของฉัน</string>
+<string name="eq_reset" formatted="false">รีเซ็ต</string>
+<string name="dance" formatted="false">แดนซ์</string>
+<string name="jazz" formatted="false">แจ๊ส</string>
+<string name="classical" formatted="false">คลาสสิก</string>
+<string name="hiphop" formatted="false">ฮิปฮอป</string>
+<string name="electronic" formatted="false">อิเล็กทรอนิกส์</string>
+<string name="contact" formatted="false">ติดต่อ</string>
+<string name="official" formatted="false">หน้าทางการ</string>
 </resources>

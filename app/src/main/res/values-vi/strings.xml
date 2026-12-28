@@ -273,4 +273,16 @@
 <string name="a4" formatted="false">Chạm Kiểm tra bản cập nhật trong Cài đặt. Điện thoại sẽ hỏi bạn xác nhận cài đặt.</string>
 <string name="q5" formatted="false">Zappo có thu thập dữ liệu của tôi không?</string>
 <string name="a5" formatted="false">Không. Internet chỉ dùng cho liên kết bạn phát, máy chủ của bạn và kiểm tra cập nhật.</string>
+<string name="ctl_auto" formatted="false">Tự động ẩn</string>
+<string name="ctl_always" formatted="false">Luôn hiện</string>
+<string name="ctl_tap" formatted="false">Hiện khi chạm</string>
+<string name="eq_save" formatted="false">Lưu âm thanh của tôi</string>
+<string name="eq_reset" formatted="false">Đặt lại</string>
+<string name="dance" formatted="false">Dance</string>
+<string name="jazz" formatted="false">Jazz</string>
+<string name="classical" formatted="false">Cổ điển</string>
+<string name="hiphop" formatted="false">Hip hop</string>
+<string name="electronic" formatted="false">Điện tử</string>
+<string name="contact" formatted="false">Liên hệ</string>
+<string name="official" formatted="false">Trang chính thức</string>
 </resources>

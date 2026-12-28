@@ -273,4 +273,16 @@
 <string name="a4" formatted="false">設定の「更新を確認」をタップします。インストールの確認が表示されます。</string>
 <string name="q5" formatted="false">Zappoはデータを集めますか？</string>
 <string name="a5" formatted="false">いいえ。通信するのは、再生するリンク、自分のサーバー、更新の確認だけです。</string>
+<string name="ctl_auto" formatted="false">自動で隠す</string>
+<string name="ctl_always" formatted="false">常に表示</string>
+<string name="ctl_tap" formatted="false">タップで表示</string>
+<string name="eq_save" formatted="false">自分の音を保存</string>
+<string name="eq_reset" formatted="false">リセット</string>
+<string name="dance" formatted="false">ダンス</string>
+<string name="jazz" formatted="false">ジャズ</string>
+<string name="classical" formatted="false">クラシック</string>
+<string name="hiphop" formatted="false">ヒップホップ</string>
+<string name="electronic" formatted="false">エレクトロニック</string>
+<string name="contact" formatted="false">連絡先</string>
+<string name="official" formatted="false">公式ページ</string>
 </resources>

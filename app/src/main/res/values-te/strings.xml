@@ -273,4 +273,16 @@
 <string name="a4" formatted="false">సెట్టింగ్‌లలో అప్‌డేట్ కోసం చూడండి నొక్కండి. ఇన్‌స్టాల్‌ను నిర్ధారించమని ఫోన్ అడుగుతుంది.</string>
 <string name="q5" formatted="false">Zappo నా డేటాను సేకరిస్తుందా?</string>
 <string name="a5" formatted="false">లేదు. మీరు ప్లే చేసే లింక్‌లు, మీ సర్వర్‌లు, అప్‌డేట్‌ల కోసమే ఇంటర్నెట్ వాడుతుంది.</string>
+<string name="ctl_auto" formatted="false">దానంతట అదే దాచు</string>
+<string name="ctl_always" formatted="false">ఎల్లప్పుడూ చూపించు</string>
+<string name="ctl_tap" formatted="false">నొక్కితే చూపించు</string>
+<string name="eq_save" formatted="false">నా సౌండ్ సేవ్ చేయి</string>
+<string name="eq_reset" formatted="false">రీసెట్</string>
+<string name="dance" formatted="false">డాన్స్</string>
+<string name="jazz" formatted="false">జాజ్</string>
+<string name="classical" formatted="false">శాస్త్రీయం</string>
+<string name="hiphop" formatted="false">హిప్ హాప్</string>
+<string name="electronic" formatted="false">ఎలక్ట్రానిక్</string>
+<string name="contact" formatted="false">సంప్రదించండి</string>
+<string name="official" formatted="false">అధికారిక పేజీ</string>
 </resources>

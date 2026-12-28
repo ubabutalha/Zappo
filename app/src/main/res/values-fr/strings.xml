@@ -273,4 +273,16 @@
 <string name="a4" formatted="false">Touchez Rechercher une mise à jour dans les Paramètres. Le téléphone vous demande de confirmer l\'installation.</string>
 <string name="q5" formatted="false">Zappo collecte-t-il mes données ?</string>
 <string name="a5" formatted="false">Non. Internet sert seulement aux liens que vous lisez, à vos serveurs et aux mises à jour.</string>
+<string name="ctl_auto" formatted="false">Masquer automatiquement</string>
+<string name="ctl_always" formatted="false">Toujours afficher</string>
+<string name="ctl_tap" formatted="false">Afficher au toucher</string>
+<string name="eq_save" formatted="false">Enregistrer mon son</string>
+<string name="eq_reset" formatted="false">Réinitialiser</string>
+<string name="dance" formatted="false">Dance</string>
+<string name="jazz" formatted="false">Jazz</string>
+<string name="classical" formatted="false">Classique</string>
+<string name="hiphop" formatted="false">Hip-hop</string>
+<string name="electronic" formatted="false">Électronique</string>
+<string name="contact" formatted="false">Contact</string>
+<string name="official" formatted="false">Page officielle</string>
 </resources>

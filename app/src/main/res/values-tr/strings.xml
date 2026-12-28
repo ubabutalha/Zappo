@@ -273,4 +273,16 @@
 <string name="a4" formatted="false">Ayarlar\'da Güncellemeleri denetle\'ye dokunun. Telefon yüklemeyi onaylamanızı ister.</string>
 <string name="q5" formatted="false">Zappo verilerimi toplar mı?</string>
 <string name="a5" formatted="false">Hayır. İnternet yalnızca oynattığınız bağlantılar, kendi sunucularınız ve güncellemeler için kullanılır.</string>
+<string name="ctl_auto" formatted="false">Kendiliğinden gizle</string>
+<string name="ctl_always" formatted="false">Her zaman göster</string>
+<string name="ctl_tap" formatted="false">Dokununca göster</string>
+<string name="eq_save" formatted="false">Sesimi kaydet</string>
+<string name="eq_reset" formatted="false">Sıfırla</string>
+<string name="dance" formatted="false">Dans</string>
+<string name="jazz" formatted="false">Caz</string>
+<string name="classical" formatted="false">Klasik müzik</string>
+<string name="hiphop" formatted="false">Hip hop</string>
+<string name="electronic" formatted="false">Elektronik</string>
+<string name="contact" formatted="false">İletişim</string>
+<string name="official" formatted="false">Resmî sayfa</string>
 </resources>

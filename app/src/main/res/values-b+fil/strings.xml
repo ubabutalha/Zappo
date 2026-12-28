@@ -273,4 +273,16 @@
 <string name="a4" formatted="false">I-tap ang Tingnan ang update sa Mga setting. Hihingin ng telepono na kumpirmahin mo ang pag-install.</string>
 <string name="q5" formatted="false">Kinokolekta ba ng Zappo ang data ko?</string>
 <string name="a5" formatted="false">Hindi. Ginagamit lang ang internet para sa mga link na pine-play mo, sarili mong server at update.</string>
+<string name="ctl_auto" formatted="false">Awtomatikong itago</string>
+<string name="ctl_always" formatted="false">Laging ipakita</string>
+<string name="ctl_tap" formatted="false">Ipakita kapag tinap</string>
+<string name="eq_save" formatted="false">I-save ang tunog ko</string>
+<string name="eq_reset" formatted="false">I-reset</string>
+<string name="dance" formatted="false">Dance</string>
+<string name="jazz" formatted="false">Jazz</string>
+<string name="classical" formatted="false">Klasikal</string>
+<string name="hiphop" formatted="false">Hip hop</string>
+<string name="electronic" formatted="false">Electronic</string>
+<string name="contact" formatted="false">Kontak</string>
+<string name="official" formatted="false">Opisyal na page</string>
 </resources>

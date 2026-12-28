@@ -273,4 +273,16 @@
 <string name="a4" formatted="false">Tap Check for updates in Settings. Your phone asks you to confirm the installation.</string>
 <string name="q5" formatted="false">Does Zappo collect my data?</string>
 <string name="a5" formatted="false">No. It uses the internet only for links you play, your own servers and update checks.</string>
+<string name="ctl_auto" formatted="false">Hide automatically</string>
+<string name="ctl_always" formatted="false">Always show</string>
+<string name="ctl_tap" formatted="false">Show on tap</string>
+<string name="eq_save" formatted="false">Save my sound</string>
+<string name="eq_reset" formatted="false">Reset</string>
+<string name="dance" formatted="false">Dance</string>
+<string name="jazz" formatted="false">Jazz</string>
+<string name="classical" formatted="false">Classical</string>
+<string name="hiphop" formatted="false">Hip hop</string>
+<string name="electronic" formatted="false">Electronic</string>
+<string name="contact" formatted="false">Contact</string>
+<string name="official" formatted="false">Official page</string>
 </resources>

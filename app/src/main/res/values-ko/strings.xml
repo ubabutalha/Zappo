@@ -273,4 +273,16 @@
 <string name="a4" formatted="false">설정에서 업데이트 확인을 누르세요. 휴대전화가 설치 확인을 요청합니다.</string>
 <string name="q5" formatted="false">Zappo가 내 데이터를 수집하나요?</string>
 <string name="a5" formatted="false">아니요. 인터넷은 재생하는 링크, 내 서버, 업데이트 확인에만 사용합니다.</string>
+<string name="ctl_auto" formatted="false">자동으로 숨기기</string>
+<string name="ctl_always" formatted="false">항상 표시</string>
+<string name="ctl_tap" formatted="false">탭하면 표시</string>
+<string name="eq_save" formatted="false">내 사운드 저장</string>
+<string name="eq_reset" formatted="false">초기화</string>
+<string name="dance" formatted="false">댄스</string>
+<string name="jazz" formatted="false">재즈</string>
+<string name="classical" formatted="false">클래식</string>
+<string name="hiphop" formatted="false">힙합</string>
+<string name="electronic" formatted="false">일렉트로닉</string>
+<string name="contact" formatted="false">연락처</string>
+<string name="official" formatted="false">공식 페이지</string>
 </resources>

@@ -273,4 +273,16 @@
 <string name="a4" formatted="false">Tippe in den Einstellungen auf Nach Updates suchen. Das Handy fragt, ob installiert werden soll.</string>
 <string name="q5" formatted="false">Sammelt Zappo meine Daten?</string>
 <string name="a5" formatted="false">Nein. Das Internet wird nur für deine Links, deine Server und die Suche nach Updates genutzt.</string>
+<string name="ctl_auto" formatted="false">Automatisch ausblenden</string>
+<string name="ctl_always" formatted="false">Immer anzeigen</string>
+<string name="ctl_tap" formatted="false">Bei Tippen anzeigen</string>
+<string name="eq_save" formatted="false">Meinen Klang speichern</string>
+<string name="eq_reset" formatted="false">Zurücksetzen</string>
+<string name="dance" formatted="false">Dance</string>
+<string name="jazz" formatted="false">Jazz</string>
+<string name="classical" formatted="false">Klassik</string>
+<string name="hiphop" formatted="false">Hip-Hop</string>
+<string name="electronic" formatted="false">Elektronisch</string>
+<string name="contact" formatted="false">Kontakt</string>
+<string name="official" formatted="false">Offizielle Seite</string>
 </resources>

@@ -273,4 +273,16 @@
 <string name="a4" formatted="false">Dotknij Sprawdź aktualizacje w Ustawieniach. Telefon poprosi o potwierdzenie instalacji.</string>
 <string name="q5" formatted="false">Czy Zappo zbiera moje dane?</string>
 <string name="a5" formatted="false">Nie. Internet służy tylko do twoich linków, twoich serwerów i sprawdzania aktualizacji.</string>
+<string name="ctl_auto" formatted="false">Ukrywaj automatycznie</string>
+<string name="ctl_always" formatted="false">Zawsze pokazuj</string>
+<string name="ctl_tap" formatted="false">Pokazuj po dotknięciu</string>
+<string name="eq_save" formatted="false">Zapisz mój dźwięk</string>
+<string name="eq_reset" formatted="false">Resetuj</string>
+<string name="dance" formatted="false">Dance</string>
+<string name="jazz" formatted="false">Jazz</string>
+<string name="classical" formatted="false">Klasyczna</string>
+<string name="hiphop" formatted="false">Hip-hop</string>
+<string name="electronic" formatted="false">Elektroniczna</string>
+<string name="contact" formatted="false">Kontakt</string>
+<string name="official" formatted="false">Oficjalna strona</string>
 </resources>

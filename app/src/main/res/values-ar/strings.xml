@@ -273,4 +273,16 @@
 <string name="a4" formatted="false">اضغط البحث عن تحديثات في الإعدادات. سيطلب الهاتف تأكيد التثبيت.</string>
 <string name="q5" formatted="false">هل يجمع Zappo بياناتي؟</string>
 <string name="a5" formatted="false">لا. يستخدم الإنترنت فقط للروابط التي تشغلها وخوادمك والبحث عن تحديثات.</string>
+<string name="ctl_auto" formatted="false">إخفاء تلقائي</string>
+<string name="ctl_always" formatted="false">إظهار دائم</string>
+<string name="ctl_tap" formatted="false">إظهار عند النقر</string>
+<string name="eq_save" formatted="false">حفظ إعداد الصوت</string>
+<string name="eq_reset" formatted="false">إعادة ضبط</string>
+<string name="dance" formatted="false">رقص</string>
+<string name="jazz" formatted="false">جاز</string>
+<string name="classical" formatted="false">كلاسيكية</string>
+<string name="hiphop" formatted="false">هيب هوب</string>
+<string name="electronic" formatted="false">إلكترونية</string>
+<string name="contact" formatted="false">تواصل</string>
+<string name="official" formatted="false">الصفحة الرسمية</string>
 </resources>

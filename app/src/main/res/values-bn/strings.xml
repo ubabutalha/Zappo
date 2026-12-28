@@ -273,4 +273,16 @@
 <string name="a4" formatted="false">সেটিংসে আপডেট দেখুন চাপুন। শেষে ফোন ইনস্টলের অনুমতি চাইবে।</string>
 <string name="q5" formatted="false">Zappo কি আমার ডেটা নেয়?</string>
 <string name="a5" formatted="false">না। শুধু আপনার চালানো লিংক, আপনার নিজের সার্ভার আর আপডেট দেখতে ইন্টারনেট লাগে।</string>
+<string name="ctl_auto" formatted="false">নিজে থেকে লুকাবে</string>
+<string name="ctl_always" formatted="false">সবসময় দেখাবে</string>
+<string name="ctl_tap" formatted="false">চাপলে দেখাবে</string>
+<string name="eq_save" formatted="false">নিজের সাউন্ড সেভ করুন</string>
+<string name="eq_reset" formatted="false">রিসেট</string>
+<string name="dance" formatted="false">ডান্স</string>
+<string name="jazz" formatted="false">জ্যাজ</string>
+<string name="classical" formatted="false">ক্লাসিক্যাল</string>
+<string name="hiphop" formatted="false">হিপ হপ</string>
+<string name="electronic" formatted="false">ইলেকট্রনিক</string>
+<string name="contact" formatted="false">যোগাযোগ</string>
+<string name="official" formatted="false">অফিসিয়াল পেজ</string>
 </resources>

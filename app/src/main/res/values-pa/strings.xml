@@ -273,4 +273,16 @@
 <string name="a4" formatted="false">ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਅੱਪਡੇਟ ਦੇਖੋ ਦਬਾਓ। ਫ਼ੋਨ ਇੰਸਟਾਲ ਦੀ ਪੁਸ਼ਟੀ ਮੰਗੇਗਾ।</string>
 <string name="q5" formatted="false">ਕੀ Zappo ਮੇਰਾ ਡਾਟਾ ਲੈਂਦਾ ਹੈ?</string>
 <string name="a5" formatted="false">ਨਹੀਂ। ਇੰਟਰਨੈੱਟ ਸਿਰਫ਼ ਤੁਹਾਡੇ ਚਲਾਏ ਲਿੰਕਾਂ, ਤੁਹਾਡੇ ਸਰਵਰਾਂ ਅਤੇ ਅੱਪਡੇਟ ਦੇਖਣ ਲਈ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।</string>
+<string name="ctl_auto" formatted="false">ਆਪਣੇ ਆਪ ਲੁਕਾਓ</string>
+<string name="ctl_always" formatted="false">ਹਮੇਸ਼ਾ ਦਿਖਾਓ</string>
+<string name="ctl_tap" formatted="false">ਟੈਪ ਕਰਨ \'ਤੇ ਦਿਖਾਓ</string>
+<string name="eq_save" formatted="false">ਮੇਰੀ ਸਾਊਂਡ ਸੰਭਾਲੋ</string>
+<string name="eq_reset" formatted="false">ਰੀਸੈੱਟ</string>
+<string name="dance" formatted="false">ਡਾਂਸ</string>
+<string name="jazz" formatted="false">ਜੈਜ਼</string>
+<string name="classical" formatted="false">ਸ਼ਾਸਤਰੀ</string>
+<string name="hiphop" formatted="false">ਹਿੱਪ ਹੌਪ</string>
+<string name="electronic" formatted="false">ਇਲੈਕਟ੍ਰਾਨਿਕ</string>
+<string name="contact" formatted="false">ਸੰਪਰਕ</string>
+<string name="official" formatted="false">ਅਧਿਕਾਰਤ ਪੰਨਾ</string>
 </resources>

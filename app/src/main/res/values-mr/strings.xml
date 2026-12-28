@@ -273,4 +273,16 @@
 <string name="a4" formatted="false">सेटिंग्जमध्ये अपडेट तपासा दाबा. फोन इंस्टॉलची खात्री विचारेल.</string>
 <string name="q5" formatted="false">Zappo माझा डेटा गोळा करते का?</string>
 <string name="a5" formatted="false">नाही. इंटरनेट फक्त तुम्ही प्ले केलेल्या लिंक, तुमचे सर्व्हर आणि अपडेट तपासण्यासाठी वापरले जाते.</string>
+<string name="ctl_auto" formatted="false">आपोआप लपवा</string>
+<string name="ctl_always" formatted="false">नेहमी दाखवा</string>
+<string name="ctl_tap" formatted="false">टॅप केल्यावर दाखवा</string>
+<string name="eq_save" formatted="false">माझा साउंड सेव्ह करा</string>
+<string name="eq_reset" formatted="false">रीसेट</string>
+<string name="dance" formatted="false">डान्स</string>
+<string name="jazz" formatted="false">जॅझ</string>
+<string name="classical" formatted="false">शास्त्रीय</string>
+<string name="hiphop" formatted="false">हिप हॉप</string>
+<string name="electronic" formatted="false">इलेक्ट्रॉनिक</string>
+<string name="contact" formatted="false">संपर्क</string>
+<string name="official" formatted="false">अधिकृत पेज</string>
 </resources>

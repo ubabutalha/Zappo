@@ -273,4 +273,16 @@
 <string name="a4" formatted="false">Pulsa Buscar actualizaciones en Ajustes. El teléfono te pedirá confirmar la instalación.</string>
 <string name="q5" formatted="false">¿Zappo recopila mis datos?</string>
 <string name="a5" formatted="false">No. Usa internet solo para los enlaces que reproduces, tus servidores y las actualizaciones.</string>
+<string name="ctl_auto" formatted="false">Ocultar automáticamente</string>
+<string name="ctl_always" formatted="false">Mostrar siempre</string>
+<string name="ctl_tap" formatted="false">Mostrar al tocar</string>
+<string name="eq_save" formatted="false">Guardar mi sonido</string>
+<string name="eq_reset" formatted="false">Restablecer</string>
+<string name="dance" formatted="false">Dance</string>
+<string name="jazz" formatted="false">Jazz</string>
+<string name="classical" formatted="false">Clásica</string>
+<string name="hiphop" formatted="false">Hip hop</string>
+<string name="electronic" formatted="false">Electrónica</string>
+<string name="contact" formatted="false">Contacto</string>
+<string name="official" formatted="false">Página oficial</string>
 </resources>
