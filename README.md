@@ -31,3 +31,11 @@ keyPassword=...
 - [AndroidX Media3](https://github.com/androidx/media) (Apache 2.0)
 - [nextlib](https://github.com/anilbeesetti/nextlib) and FFmpeg (GPL 3.0)
 - Material Icons (Apache 2.0)
+
+## Automatic releases
+
+Every push to `main` builds a new version (1.1, 1.2, ...), creates a GitHub release and updates the website, which is published from the `gh-pages` branch. This needs one repository secret, `ZAPPO_KEY`, which holds the signing key. Without it, only the website is updated.
+
+## License
+
+[GPL-3.0](LICENSE)

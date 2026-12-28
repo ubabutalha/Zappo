@@ -8,7 +8,7 @@ android{
   namespace 'app.zappo'
   compileSdk 36
   buildToolsVersion '35.0.0'
-  defaultConfig{applicationId 'app.zappo.player';minSdk 26;targetSdk 34;versionCode 1;versionName '1.0'
+  defaultConfig{applicationId 'app.zappo.player';minSdk 26;targetSdk 34;versionCode((project.findProperty('verCode')?:'1') as int);versionName(project.findProperty('verName')?:'1.0')
     ndk{abiFilters(*(project.hasProperty('abis')?project.abis.split(','):['arm64-v8a','armeabi-v7a']))}}
   signingConfigs{if(hasKey)zappo{storeFile rootProject.file(keys.storeFile);storePassword keys.storePassword;keyAlias keys.keyAlias;keyPassword keys.keyPassword}}
   buildTypes{release{minifyEnabled true;shrinkResources true;signingConfig hasKey?signingConfigs.zappo:signingConfigs.debug
