@@ -1,0 +1,27 @@
+plugins{id 'com.android.application'}
+// Signing key stays out of git: see keystore.properties in README
+def keyFile=rootProject.file('keystore.properties')
+def hasKey=keyFile.exists()
+def keys=new Properties()
+if(hasKey)keyFile.withInputStream{keys.load(it)}
+android{
+  namespace 'app.zappo'
+  compileSdk 36
+  buildToolsVersion '35.0.0'
+  defaultConfig{applicationId 'app.zappo.player';minSdk 26;targetSdk 34;versionCode 1;versionName '1.0'
+    ndk{abiFilters(*(project.hasProperty('abis')?project.abis.split(','):['arm64-v8a','armeabi-v7a']))}}
+  signingConfigs{if(hasKey)zappo{storeFile rootProject.file(keys.storeFile);storePassword keys.storePassword;keyAlias keys.keyAlias;keyPassword keys.keyPassword}}
+  buildTypes{release{minifyEnabled true;shrinkResources true;signingConfig hasKey?signingConfigs.zappo:signingConfigs.debug
+    proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'),'rules.pro'}}
+  compileOptions{sourceCompatibility 17;targetCompatibility 17}
+  packaging{jniLibs{useLegacyPackaging true}}
+  lint{checkReleaseBuilds false}
+}
+dependencies{
+  def m='1.11.1'
+  implementation "androidx.media3:media3-exoplayer:$m"
+  implementation "androidx.media3:media3-exoplayer-hls:$m"
+  implementation "androidx.media3:media3-session:$m"
+  implementation "androidx.media3:media3-ui:$m"
+  implementation "io.github.anilbeesetti:nextlib-media3ext:1.11.1-0.19.0"
+}
