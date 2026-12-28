@@ -29,5 +29,5 @@ class Eq {
       U.sheet(a, "ইকুয়ালাইজার", l);
     } catch (Throwable x) { U.toast("এই ফোনে ইকুয়ালাইজার চলছে না"); }
   }
-  static void add(Activity a, LinearLayout l, String n, View s) { LinearLayout r = U.row(a); r.addView(U.text(a, n, 14, U.DIM), U.lp(U.dp(64), -2, 0)); r.addView(s, U.grow()); l.addView(r, U.wide()); }
+  static void add(Activity a, LinearLayout l, String n, View s) { LinearLayout r = U.row(a); r.addView(U.text(a, n, 14, U.DIM), U.lp(U.dp(64), -2, 0)); r.addView(s, U.lp(0, U.dp(44), 1)); l.addView(r, U.wide()); }
 }
